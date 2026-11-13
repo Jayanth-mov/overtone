@@ -1,0 +1,233 @@
+/* Interpretation panel: an Essential-Sound-style column of big choices. */
+
+.ot-interp {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--ot-bg-panel);
+  min-width: 0;
+}
+.ot-interp-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--ot-space-5) var(--ot-space-5) var(--ot-space-6);
+}
+.ot-interp-lead {
+  margin: var(--ot-space-2) 0 var(--ot-space-5);
+  color: var(--ot-text-dim);
+  text-align: center;
+  font-size: var(--ot-font-size);
+}
+
+.ot-interp-instruments {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ot-space-3);
+  margin-bottom: var(--ot-space-5);
+}
+.ot-interp-inst {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ot-space-4);
+  height: 40px;
+  border-radius: var(--ot-radius);
+  border: 1px solid var(--ot-border-subtle);
+  background: var(--ot-bg-panel-alt);
+  color: var(--ot-text);
+  font-size: var(--ot-font-size-lg);
+  transition: background var(--ot-transition), border-color var(--ot-transition), color var(--ot-transition);
+}
+.ot-interp-inst svg {
+  color: var(--ot-text-dim);
+}
+.ot-interp-inst:hover {
+  background: var(--ot-bg-control-hover);
+  color: var(--ot-text-strong);
+}
+.ot-interp-inst.is-on {
+  background: var(--ot-accent-bg);
+  border-color: var(--ot-accent);
+  color: var(--ot-text-strong);
+}
+.ot-interp-inst.is-on svg {
+  color: var(--ot-accent-hover);
+}
+
+.ot-interp-sec {
+  padding: var(--ot-space-4) 0 var(--ot-space-3);
+  border-top: 1px solid var(--ot-border-subtle);
+}
+.ot-interp-sec h4 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 var(--ot-space-3);
+  color: var(--ot-text-strong);
+  font-size: var(--ot-font-size);
+  font-weight: var(--ot-weight-medium);
+}
+.ot-interp-help {
+  margin: var(--ot-space-3) 0 0;
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-sm);
+  line-height: 1.45;
+}
+
+.ot-interp-link {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--ot-border-subtle);
+  background: transparent;
+  color: var(--ot-text-dim);
+  height: var(--ot-control-h-sm);
+  padding: 0 var(--ot-space-3);
+  border-radius: var(--ot-radius);
+  font-size: var(--ot-font-size-xs);
+  font-weight: var(--ot-weight-normal);
+}
+.ot-interp-link.is-on {
+  color: var(--ot-accent-hover);
+  border-color: var(--ot-accent-dim);
+  background: var(--ot-accent-bg);
+}
+
+.ot-interp-key {
+  display: flex;
+  align-items: stretch;
+  gap: var(--ot-space-2);
+}
+.ot-interp-step {
+  appearance: none;
+  flex: none;
+  width: 30px;
+  border: 1px solid var(--ot-border-subtle);
+  border-radius: var(--ot-radius);
+  background: var(--ot-bg-control);
+  color: var(--ot-text);
+  display: grid;
+  place-items: center;
+}
+.ot-interp-step.is-small {
+  width: 24px;
+  background: transparent;
+  color: var(--ot-text-dim);
+}
+.ot-interp-step:hover:not(:disabled) {
+  background: var(--ot-bg-control-hover);
+  color: var(--ot-text-strong);
+}
+.ot-interp-step:disabled {
+  color: var(--ot-text-faint);
+}
+.ot-interp-keyval {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--ot-space-2) 0;
+  background: var(--ot-bg-inset);
+  border: 1px solid var(--ot-border-subtle);
+  border-radius: var(--ot-radius);
+}
+.ot-interp-keyname {
+  color: var(--ot-timecode);
+  font-size: 18px;
+  font-weight: var(--ot-weight-medium);
+  white-space: nowrap;
+}
+.ot-interp-semis {
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-xs);
+}
+
+.ot-interp-capo {
+  display: flex;
+  width: 100%;
+}
+.ot-interp-capo .ot-seg-btn {
+  flex: 1 1 0;
+  padding: 0;
+  min-width: 0;
+}
+.ot-interp-capo .ot-seg-btn:first-child {
+  flex: 2 1 0;
+}
+
+.ot-interp-range {
+  display: flex;
+  gap: var(--ot-space-3);
+  flex-wrap: wrap;
+}
+.ot-interp-select {
+  flex: 1 1 140px;
+  min-width: 0;
+  height: var(--ot-control-h);
+  background: var(--ot-bg-inset);
+  color: var(--ot-text);
+  border: 1px solid var(--ot-border);
+  border-radius: var(--ot-radius);
+  padding: 0 var(--ot-space-3);
+}
+.ot-interp-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ot-space-2);
+  height: var(--ot-control-h);
+  padding: 0 var(--ot-space-4);
+  border: 1px solid var(--ot-border-subtle);
+  border-radius: var(--ot-radius);
+  background: var(--ot-bg-control);
+  color: var(--ot-text);
+  white-space: nowrap;
+}
+.ot-interp-btn:hover:not(:disabled) {
+  background: var(--ot-bg-control-hover);
+  color: var(--ot-text-strong);
+}
+.ot-interp-btn:disabled {
+  color: var(--ot-text-faint);
+}
+
+.ot-interp-toggles {
+  display: grid;
+  gap: var(--ot-space-2);
+  margin-top: var(--ot-space-4);
+}
+
+.ot-interp-warnings ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--ot-space-2);
+}
+.ot-interp-warnings li {
+  display: flex;
+  gap: var(--ot-space-3);
+  align-items: baseline;
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-sm);
+  line-height: 1.4;
+}
+.ot-interp-warnings li svg {
+  flex: none;
+  color: var(--ot-warn);
+  transform: translateY(1px);
+}
+
+.ot-interp-footer {
+  flex: none;
+  display: flex;
+  justify-content: flex-end;
+  padding: var(--ot-space-3) var(--ot-space-5);
+  border-top: 1px solid var(--ot-border-subtle);
+  background: var(--ot-bg-panel);
+}

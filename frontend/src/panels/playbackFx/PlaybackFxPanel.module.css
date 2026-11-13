@@ -1,0 +1,110 @@
+.root {
+  height: 100%;
+  width: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: var(--ot-bg-panel);
+  padding: var(--ot-space-4) var(--ot-space-4) var(--ot-space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ot-space-3);
+  min-height: 0;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ot-space-3);
+  padding-top: var(--ot-space-3);
+  border-top: 1px solid var(--ot-border-subtle);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-3);
+  height: 16px;
+}
+.sectionIcon {
+  display: inline-flex;
+  color: var(--ot-text-dim);
+}
+.sectionTitle {
+  margin: 0;
+  font-size: var(--ot-font-size-sm);
+  font-weight: var(--ot-weight-medium);
+  color: var(--ot-text-strong);
+}
+.sectionAside {
+  margin-left: auto;
+}
+.status {
+  font-size: var(--ot-font-size-xs);
+  color: var(--ot-text-faint);
+}
+
+.sectionBody {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ot-space-3);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 66px minmax(0, 1fr);
+  align-items: center;
+  gap: var(--ot-space-3);
+  min-height: var(--ot-control-h);
+}
+.rowLabel {
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-sm);
+  white-space: nowrap;
+}
+.rowControl {
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-3);
+  min-width: 0;
+  flex-wrap: wrap;
+}
+.rowControl > :global(*) {
+  min-width: 0;
+}
+
+.presets {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(25px, 1fr));
+  gap: var(--ot-space-1);
+}
+.presets > button {
+  min-width: 0;
+  padding: 0;
+}
+
+.keyText {
+  color: var(--ot-text);
+  font-size: var(--ot-font-size-sm);
+}
+.keyText strong {
+  color: var(--ot-text-strong);
+  font-weight: var(--ot-weight-medium);
+}
+.arrow {
+  margin: 0 var(--ot-space-2);
+  color: var(--ot-text-faint);
+}
+
+.hint {
+  color: var(--ot-text-faint);
+  font-size: var(--ot-font-size-xs);
+}
+
+.error {
+  margin-top: var(--ot-space-3);
+  padding: var(--ot-space-3) var(--ot-space-4);
+  border-left: 2px solid var(--ot-warn);
+  background: var(--ot-bg-inset);
+  color: var(--ot-text);
+  font-size: var(--ot-font-size-sm);
+}

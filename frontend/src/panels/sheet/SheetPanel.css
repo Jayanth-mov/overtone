@@ -1,0 +1,149 @@
+/* Sheet panel: toolbar + scrollable alphaTab surface with our own playback cursor. */
+
+.ot-sheet {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--ot-bg-panel);
+  min-width: 0;
+}
+
+.ot-sheet-toolbar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-3);
+  height: 30px;
+  padding: 0 var(--ot-space-3) 0 var(--ot-space-4);
+  background: var(--ot-bg-header);
+  border-bottom: 1px solid var(--ot-divider);
+  overflow: hidden;
+}
+.ot-sheet-label {
+  color: var(--ot-text);
+  font-size: var(--ot-font-size-sm);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+  flex: 0 1 auto;
+}
+.ot-sheet-spacer {
+  flex: 1 1 auto;
+}
+.ot-sheet-zoom {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+}
+.ot-sheet-zoom-value {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--ot-text);
+  font-size: var(--ot-font-size-sm);
+  width: 40px;
+  text-align: center;
+  padding: 0;
+  height: var(--ot-control-h);
+  border-radius: var(--ot-radius);
+}
+.ot-sheet-zoom-value:hover {
+  background: var(--ot-bg-control-hover);
+}
+.ot-sheet-status {
+  min-width: 52px;
+  text-align: right;
+  color: var(--ot-text-faint);
+  font-size: var(--ot-font-size-xs);
+  display: inline-flex;
+  justify-content: flex-end;
+}
+.ot-sheet-warn {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--ot-warn);
+  font-size: var(--ot-font-size-xs);
+}
+
+.ot-sheet-scroll {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  background: var(--ot-bg-panel-alt);
+}
+.ot-sheet-page {
+  position: relative;
+  min-height: 100%;
+}
+.ot-sheet-host {
+  position: relative;
+  width: 100%;
+  cursor: pointer;
+}
+/* alphaTab draws into absolutely positioned SVG chunks; keep them on our dark page. */
+.ot-sheet-host .at-surface {
+  background: transparent;
+}
+
+/*
+ * The overlay spans the page box, which is only as wide as the viewport; in the
+ * horizontal layout the notation is much wider, so the overlay must not clip
+ * (the cursor and highlight always lie inside the rendered notation).
+ */
+.ot-sheet-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+.ot-sheet-bar,
+.ot-sheet-cursor {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: none;
+  will-change: transform;
+}
+.ot-sheet-bar {
+  background: var(--ot-accent-bg);
+  border-left: 1px solid var(--ot-accent-dim);
+  border-radius: var(--ot-radius);
+}
+.ot-sheet-cursor {
+  width: 2px;
+  background: var(--ot-playhead);
+  box-shadow: 0 0 6px var(--ot-playhead);
+  opacity: 0.85;
+}
+
+.ot-spin {
+  animation: ot-sheet-spin 0.9s linear infinite;
+}
+@keyframes ot-sheet-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Narrow panels: drop the text label first (the sheet header shows it), then the layout switch. */
+.ot-sheet {
+  container-type: inline-size;
+}
+@container (max-width: 560px) {
+  .ot-sheet-label,
+  .ot-sheet-spacer {
+    display: none;
+  }
+  .ot-sheet-toolbar {
+    justify-content: flex-end;
+  }
+}
+@container (max-width: 400px) {
+  .ot-sheet-status {
+    display: none;
+  }
+}

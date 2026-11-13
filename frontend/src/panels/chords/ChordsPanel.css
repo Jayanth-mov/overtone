@@ -1,0 +1,275 @@
+/* Chords & Lyrics panel: chord chart with diagram strip. */
+
+.ot-chart {
+  --ot-chart-font: 15px;
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--ot-bg-panel);
+  min-width: 0;
+  container-type: inline-size;
+}
+
+.ot-chart-toolbar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-3);
+  height: 30px;
+  padding: 0 var(--ot-space-3) 0 var(--ot-space-4);
+  background: var(--ot-bg-header);
+  border-bottom: 1px solid var(--ot-divider);
+  overflow: hidden;
+  white-space: nowrap;
+}
+.ot-chart-info {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--ot-space-4);
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-sm);
+}
+.ot-chart-info b {
+  color: var(--ot-text-strong);
+  font-weight: var(--ot-weight-bold);
+  font-size: var(--ot-font-size);
+}
+.ot-chart-capo {
+  color: var(--ot-accent-hover);
+}
+.ot-chart-spacer {
+  flex: 1 1 auto;
+}
+.ot-chart-font {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+}
+.ot-chart-font-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  min-width: 40px;
+  justify-content: center;
+  color: var(--ot-text);
+  font-size: var(--ot-font-size-sm);
+}
+.ot-chart-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ot-space-2);
+  height: var(--ot-control-h);
+  padding: 0 var(--ot-space-4);
+  border-radius: var(--ot-radius);
+  background: var(--ot-bg-control);
+  border: 1px solid var(--ot-border-subtle);
+  color: var(--ot-text);
+  text-decoration: none;
+  font-size: var(--ot-font-size-sm);
+}
+.ot-chart-btn:hover {
+  background: var(--ot-bg-control-hover);
+  color: var(--ot-text-strong);
+}
+
+/* ---- diagram strip ---- */
+.ot-chart-strip {
+  flex: none;
+  display: flex;
+  gap: var(--ot-space-5);
+  align-items: flex-end;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: var(--ot-space-4) var(--ot-space-5) var(--ot-space-3);
+  background: var(--ot-bg-panel-alt);
+  border-bottom: 1px solid var(--ot-border-subtle);
+}
+.ot-chart-gdiag {
+  flex: none;
+  width: 64px;
+  color: var(--ot-text); /* svguitar's currentColor fallback */
+}
+.ot-chart-gdiag svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ot-chart-pdiag {
+  flex: none;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+.ot-chart-pdiag figcaption {
+  color: var(--ot-text-strong);
+  font-weight: var(--ot-weight-bold);
+  font-size: var(--ot-font-size);
+}
+.ot-chart-pdiag .key-white {
+  fill: var(--ot-text);
+  stroke: var(--ot-gutter);
+  stroke-width: 1;
+}
+.ot-chart-pdiag .key-black {
+  fill: var(--ot-gutter);
+  stroke: var(--ot-gutter);
+}
+.ot-chart-pdiag .is-on {
+  fill: var(--ot-accent);
+}
+.ot-chart-pdiag .is-root {
+  fill: var(--ot-accent-hover);
+  stroke: var(--ot-text-on-accent);
+}
+.ot-chart-chip {
+  flex: none;
+  padding: 3px var(--ot-space-4);
+  border-radius: var(--ot-radius);
+  background: var(--ot-lane-chord);
+  color: var(--ot-lane-chord-text);
+  font-weight: var(--ot-weight-bold);
+  font-size: var(--ot-font-size-lg);
+}
+
+/* ---- chart ---- */
+.ot-chart-body {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  padding: var(--ot-space-4) var(--ot-space-6) 40vh;
+  font-size: var(--ot-chart-font);
+  line-height: 1.2;
+  user-select: text;
+}
+.ot-chart-section {
+  margin-bottom: calc(var(--ot-chart-font) * 0.9);
+}
+.ot-chart-heading {
+  display: inline-block;
+  margin: calc(var(--ot-chart-font) * 0.6) 0 calc(var(--ot-chart-font) * 0.3);
+  padding: 1px var(--ot-space-4);
+  border-radius: var(--ot-radius);
+  background: var(--ot-lane-section);
+  color: var(--ot-text-strong);
+  font-size: max(11px, calc(var(--ot-chart-font) * 0.72));
+  font-weight: var(--ot-weight-bold);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.ot-chart-row {
+  position: relative;
+  border-radius: var(--ot-radius-lg);
+  padding: 2px var(--ot-space-3) 3px;
+  margin: 0 calc(var(--ot-space-3) * -1);
+  cursor: pointer;
+  transition: background var(--ot-transition);
+}
+.ot-chart-row:hover {
+  background: var(--ot-bg-hover);
+}
+.ot-chart-row.is-current {
+  background: var(--ot-accent-bg);
+  box-shadow: inset 2px 0 0 var(--ot-accent);
+}
+.ot-chart-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  row-gap: 2px;
+}
+.ot-chart-tok {
+  display: inline-flex;
+  flex-direction: column;
+  margin-right: 0.3em;
+}
+.ot-chart-tok.is-joined {
+  margin-right: 0;
+}
+.ot-chart-tok.is-gap {
+  min-width: 1.5em;
+}
+.ot-chart-tok-chords {
+  display: flex;
+  gap: 0.45em;
+  min-height: 1.25em;
+  padding-right: 0.35em;
+}
+.ot-chart-tok-text {
+  color: var(--ot-text);
+  white-space: pre;
+}
+/* A syllable stretched by a wide chord: a hyphen bridges the gap to the rest of the word. */
+.ot-chart-tok.is-stretched .ot-chart-tok-text {
+  display: flex;
+}
+.ot-chart-tok.is-stretched .ot-chart-tok-text::after {
+  content: '-';
+  flex: 1 1 auto;
+  text-align: center;
+  color: var(--ot-text-faint);
+  padding: 0 0.15em;
+}
+.ot-chart-row.is-current .ot-chart-tok-text {
+  color: var(--ot-text-strong);
+}
+.ot-chart-chord {
+  color: var(--ot-accent-hover);
+  font-weight: var(--ot-weight-bold);
+  font-size: 0.92em;
+  white-space: nowrap;
+  border-radius: var(--ot-radius);
+}
+.ot-chart-chord:hover {
+  color: var(--ot-text-strong);
+  text-decoration: underline;
+}
+.ot-chart-chord.is-nc {
+  color: var(--ot-text-dim);
+  font-weight: var(--ot-weight-normal);
+  font-style: italic;
+}
+
+.ot-chart-bars {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  margin-top: 2px;
+  margin-bottom: 4px;
+}
+.ot-chart-cell {
+  position: relative;
+  display: flex;
+  gap: 0.6em;
+  align-items: baseline;
+  padding: 0.35em 0.6em 0.3em;
+  border-left: 1px solid var(--ot-border-strong);
+  min-height: 1.9em;
+}
+.ot-chart-cell:last-child {
+  border-right: 1px solid var(--ot-border-strong);
+}
+.ot-chart-barno {
+  position: absolute;
+  top: 0;
+  left: 3px;
+  font-size: max(9px, calc(var(--ot-chart-font) * 0.5));
+  color: var(--ot-text-faint);
+}
+.ot-chart-carry {
+  color: var(--ot-text-faint);
+}
+
+@container (max-width: 420px) {
+  .ot-chart-info {
+    display: none;
+  }
+  .ot-chart-body {
+    padding-left: var(--ot-space-4);
+    padding-right: var(--ot-space-4);
+  }
+}

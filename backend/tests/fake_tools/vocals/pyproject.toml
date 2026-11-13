@@ -1,0 +1,6 @@
+[project]
+name = "overtone-vocals-fake"
+version = "0.0.0"
+description = "Fake 'vocals' tool for the Overtone backend tests (speaks the JSON-lines protocol)"
+requires-python = ">=3.12"
+dependencies = []

@@ -1,0 +1,6 @@
+[project]
+name = "overtone-harmony-fake"
+version = "0.0.0"
+description = "Fake 'harmony' tool for the Overtone backend tests (speaks the JSON-lines protocol)"
+requires-python = ">=3.12"
+dependencies = []

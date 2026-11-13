@@ -1,0 +1,739 @@
+/* Practice panel. Dense pro-audio look; every colour comes from theme tokens. */
+
+.otp {
+  container: otp / inline-size;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--ot-bg-panel);
+  color: var(--ot-text);
+  font-size: var(--ot-font-size);
+  overflow: hidden;
+}
+
+/* ---- bars ------------------------------------------------------------- */
+.otp-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--ot-space-2) var(--ot-space-4);
+  padding: var(--ot-space-2) var(--ot-space-4);
+  min-height: 32px;
+  border-bottom: 1px solid var(--ot-divider);
+  flex: none;
+}
+.otp-bar--setup {
+  background: var(--ot-bg-panel-alt);
+  min-height: 28px;
+  gap: var(--ot-space-2) var(--ot-space-5);
+}
+.otp-group {
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-3);
+  min-width: 0;
+}
+.otp-spacer {
+  flex: 1;
+}
+.otp-sep {
+  width: 1px;
+  height: 16px;
+  background: var(--ot-border);
+  flex: none;
+}
+.otp-label {
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-sm);
+  white-space: nowrap;
+}
+.otp-value {
+  color: var(--ot-text-strong);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.otp-dim {
+  color: var(--ot-text-dim);
+}
+.otp-warn {
+  color: var(--ot-warn);
+}
+.otp-error {
+  color: var(--ot-error);
+}
+.otp-ok {
+  color: var(--ot-ok);
+}
+
+/* ---- controls ------------------------------------------------------------ */
+.otp-btn {
+  height: var(--ot-control-h);
+  padding: 0 var(--ot-space-4);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--ot-bg-control);
+  border: 1px solid var(--ot-border);
+  border-radius: var(--ot-radius);
+  color: var(--ot-text);
+  white-space: nowrap;
+  transition: background var(--ot-transition);
+}
+.otp-btn:hover:not(:disabled) {
+  background: var(--ot-bg-control-hover);
+}
+.otp-btn:active:not(:disabled) {
+  background: var(--ot-bg-control-active);
+}
+.otp-btn:disabled {
+  opacity: 0.45;
+}
+.otp-btn--icon {
+  width: var(--ot-control-h);
+  padding: 0;
+  justify-content: center;
+}
+.otp-btn--small {
+  height: var(--ot-control-h-sm);
+  padding: 0 var(--ot-space-3);
+  font-size: var(--ot-font-size-sm);
+}
+.otp-btn[aria-pressed='true'] {
+  color: var(--ot-text-strong);
+  border-color: var(--ot-accent-dim);
+  background: var(--ot-accent-bg);
+}
+.otp-btn--record .otp-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--ot-record);
+}
+.otp-btn--record.is-live {
+  background: var(--ot-record);
+  border-color: var(--ot-record);
+  color: var(--ot-text-on-accent);
+}
+.otp-btn--record.is-live .otp-dot {
+  border-radius: 1px;
+  background: var(--ot-text-on-accent);
+}
+.otp-btn--accent {
+  background: var(--ot-accent-dim);
+  border-color: var(--ot-accent);
+  color: var(--ot-text-on-accent);
+}
+.otp-btn--accent:hover:not(:disabled) {
+  background: var(--ot-accent);
+}
+
+.otp-seg {
+  display: inline-flex;
+  border: 1px solid var(--ot-border);
+  border-radius: var(--ot-radius);
+  overflow: hidden;
+  flex: none;
+}
+.otp-seg > button {
+  height: calc(var(--ot-control-h) - 2px);
+  padding: 0 var(--ot-space-4);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--ot-bg-control);
+  border: 0;
+  border-right: 1px solid var(--ot-border);
+  color: var(--ot-text-dim);
+  white-space: nowrap;
+}
+.otp-seg > button:last-child {
+  border-right: 0;
+}
+.otp-seg > button:hover:not([aria-pressed='true']) {
+  background: var(--ot-bg-control-hover);
+  color: var(--ot-text);
+}
+.otp-seg > button[aria-pressed='true'] {
+  background: var(--ot-bg-control-active);
+  color: var(--ot-text-strong);
+  box-shadow: inset 0 -2px 0 var(--ot-accent);
+}
+.otp-seg--mode > button {
+  font-weight: var(--ot-weight-medium);
+}
+
+.otp-select {
+  height: var(--ot-control-h);
+  background: var(--ot-bg-inset);
+  border: 1px solid var(--ot-border);
+  border-radius: var(--ot-radius);
+  color: var(--ot-text);
+  padding: 0 var(--ot-space-3);
+  max-width: 210px;
+  min-width: 0;
+  text-overflow: ellipsis;
+}
+.otp-select--section {
+  max-width: 170px;
+}
+.otp-select:focus-visible {
+  outline: 1px solid var(--ot-focus-ring);
+}
+
+.otp-range {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 84px;
+  height: 14px;
+  background: transparent;
+  margin: 0;
+}
+.otp-range::-webkit-slider-runnable-track {
+  height: 3px;
+  background: var(--ot-border-strong);
+  border-radius: 2px;
+}
+.otp-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 9px;
+  height: 13px;
+  margin-top: -5px;
+  border-radius: 2px;
+  background: var(--ot-text);
+  border: 1px solid var(--ot-bg-inset);
+}
+.otp-range:hover::-webkit-slider-thumb {
+  background: var(--ot-text-strong);
+}
+.otp-range::-moz-range-track {
+  height: 3px;
+  background: var(--ot-border-strong);
+}
+.otp-range::-moz-range-thumb {
+  width: 9px;
+  height: 13px;
+  border-radius: 2px;
+  background: var(--ot-text);
+  border: 0;
+}
+
+/* ---- level meter ------------------------------------------------------------ */
+.otp-meter {
+  position: relative;
+  width: 112px;
+  height: 10px;
+  background: var(--ot-meter-bg);
+  border: 1px solid var(--ot-border-subtle);
+  flex: none;
+}
+.otp-meter canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.otp-meter-db {
+  width: 46px;
+  text-align: right;
+  font-family: var(--ot-font-mono);
+  font-size: var(--ot-font-size-xs);
+  color: var(--ot-text-dim);
+}
+
+/* ---- badges ------------------------------------------------------------------ */
+.otp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: var(--ot-control-h-sm);
+  padding: 0 var(--ot-space-3);
+  border-radius: var(--ot-radius);
+  font-size: var(--ot-font-size-sm);
+  white-space: nowrap;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ot-text-dim);
+}
+button.otp-badge:hover {
+  background: var(--ot-bg-hover);
+}
+.otp-badge--warn {
+  color: var(--ot-warn);
+  border-color: color-mix(in srgb, var(--ot-warn) 40%, transparent);
+}
+.otp-badge--ok {
+  color: var(--ot-ok);
+}
+.otp-led {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ot-border-strong);
+  flex: none;
+}
+.otp-led.is-on {
+  background: var(--ot-ok);
+  box-shadow: 0 0 4px var(--ot-ok);
+}
+.otp-led.is-warn {
+  background: var(--ot-warn);
+}
+.otp-led.is-error {
+  background: var(--ot-error);
+}
+
+/* ---- readout (live accuracy) ------------------------------------------------------- */
+.otp-readout {
+  display: flex;
+  align-items: baseline;
+  gap: var(--ot-space-3);
+}
+.otp-readout-big {
+  font-family: var(--ot-font-mono);
+  font-size: 20px;
+  line-height: 1;
+  color: var(--ot-timecode);
+  min-width: 52px;
+  text-align: right;
+}
+.otp-readout-big.is-empty {
+  color: var(--ot-text-faint);
+}
+.otp-readout-sub {
+  font-size: var(--ot-font-size-sm);
+  color: var(--ot-text-dim);
+  white-space: nowrap;
+}
+
+/* ---- body -------------------------------------------------------------------- */
+.otp-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+.otp-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.otp-lane {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  background: var(--ot-editor-bg);
+  overflow: hidden;
+}
+.otp-lane > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.otp-overlay {
+  position: absolute;
+  pointer-events: none;
+  font-size: var(--ot-font-size-sm);
+}
+.otp-zoom {
+  position: absolute;
+  right: var(--ot-space-3);
+  bottom: var(--ot-space-3);
+  display: flex;
+  gap: 2px;
+  pointer-events: auto;
+}
+.otp-zoom .otp-btn {
+  background: color-mix(in srgb, var(--ot-bg-control) 85%, transparent);
+}
+.otp-banner {
+  position: absolute;
+  left: 50%;
+  top: 28px;
+  transform: translateX(-50%);
+  padding: var(--ot-space-2) var(--ot-space-5);
+  border-radius: var(--ot-radius-lg);
+  background: var(--ot-bg-menu);
+  border: 1px solid var(--ot-accent);
+  color: var(--ot-text-strong);
+  box-shadow: var(--ot-shadow-menu);
+  white-space: nowrap;
+}
+
+.otp-empty {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  padding: var(--ot-space-6);
+  text-align: center;
+  color: var(--ot-text-dim);
+  background: var(--ot-editor-bg);
+}
+.otp-empty-inner {
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--ot-space-4);
+}
+.otp-empty-title {
+  color: var(--ot-text);
+  font-size: var(--ot-font-size-lg);
+}
+
+/* ---- guitar ------------------------------------------------------------------ */
+.otp-guitar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.otp-strip {
+  flex: none;
+  display: flex;
+  gap: var(--ot-space-3);
+  padding: var(--ot-space-4);
+  background: var(--ot-bg-panel-alt);
+  border-bottom: 1px solid var(--ot-divider);
+  overflow: hidden;
+}
+.otp-chordcard {
+  flex: none;
+  width: 108px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: var(--ot-space-3) var(--ot-space-3) var(--ot-space-2);
+  border-radius: var(--ot-radius-lg);
+  background: var(--ot-bg-inset);
+  border: 1px solid var(--ot-border-subtle);
+  opacity: 0.75;
+}
+.otp-chordcard.is-current {
+  opacity: 1;
+  width: 132px;
+  border-color: var(--ot-accent);
+  box-shadow: inset 0 0 0 1px var(--ot-accent-dim);
+}
+.otp-chordcard.is-pass {
+  border-color: var(--ot-note-hit);
+}
+.otp-chordcard.is-fail {
+  border-color: var(--ot-note-miss);
+}
+.otp-chordcard-name {
+  font-size: var(--ot-font-size-xl);
+  font-weight: var(--ot-weight-bold);
+  color: var(--ot-text-strong);
+  line-height: 1.1;
+}
+.otp-chordcard.is-current .otp-chordcard-name {
+  font-size: 19px;
+}
+.otp-guitar.is-compact .otp-strip {
+  padding: var(--ot-space-2) var(--ot-space-4);
+  gap: var(--ot-space-2);
+}
+.otp-guitar.is-compact .otp-chordcard {
+  width: 76px;
+  padding: var(--ot-space-1) var(--ot-space-2);
+}
+.otp-guitar.is-compact .otp-chordcard.is-current {
+  width: 90px;
+}
+.otp-guitar.is-compact .otp-chordcard-name {
+  font-size: var(--ot-font-size-lg);
+}
+.otp-guitar.is-compact .otp-chordcard.is-current .otp-chordcard-name {
+  font-size: var(--ot-font-size-xl);
+}
+.otp-guitar.is-compact .otp-chordcard-sub {
+  display: none;
+}
+.otp-guitar.is-compact .otp-chroma {
+  width: 200px;
+}
+.otp-chordcard-sub {
+  font-size: var(--ot-font-size-xs);
+  color: var(--ot-text-dim);
+  white-space: nowrap;
+}
+.otp-chordcard-status {
+  font-size: var(--ot-font-size-xs);
+  height: 13px;
+}
+.otp-guitar-main {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+.otp-chroma {
+  flex: none;
+  width: 232px;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid var(--ot-divider);
+  background: var(--ot-bg-panel-alt);
+}
+.otp-chroma-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--ot-space-3) var(--ot-space-4);
+  border-bottom: 1px solid var(--ot-border-subtle);
+}
+.otp-chroma-verdict {
+  font-size: var(--ot-font-size-lg);
+  min-height: 18px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.otp-chroma-body {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+.otp-chroma-body > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---- results ------------------------------------------------------------------ */
+.otp-results {
+  flex: none;
+  width: 308px;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid var(--ot-divider);
+  background: var(--ot-bg-panel);
+  min-height: 0;
+}
+.otp-results-head {
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-3);
+  height: var(--ot-tab-h);
+  padding: 0 var(--ot-space-2) 0 var(--ot-space-4);
+  background: var(--ot-bg-header);
+  border-bottom: 1px solid var(--ot-divider);
+  color: var(--ot-text-strong);
+  flex: none;
+}
+.otp-results-body {
+  overflow: auto;
+  flex: 1;
+  min-height: 0;
+  padding: var(--ot-space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ot-space-5);
+}
+.otp-best {
+  white-space: normal;
+  line-height: 1.5;
+}
+.otp-section-title {
+  font-size: var(--ot-font-size-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ot-text-dim);
+  margin-bottom: var(--ot-space-2);
+}
+.otp-score {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--ot-space-5);
+}
+.otp-score-big {
+  font-family: var(--ot-font-mono);
+  font-size: 40px;
+  line-height: 0.95;
+  color: var(--ot-timecode);
+}
+.otp-score-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--ot-font-size-sm);
+  color: var(--ot-text-dim);
+}
+.otp-newbest {
+  color: var(--ot-solo);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.otp-counts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(78px, 1fr));
+  gap: var(--ot-space-2);
+}
+.otp-count {
+  display: flex;
+  flex-direction: column;
+  padding: var(--ot-space-2) var(--ot-space-3);
+  background: var(--ot-bg-inset);
+  border-radius: var(--ot-radius);
+  border-left: 2px solid var(--ot-border-strong);
+}
+.otp-count.is-ok {
+  border-left-color: var(--ot-note-hit);
+}
+.otp-count.is-good {
+  border-left-color: var(--ot-meter-yellow);
+}
+.otp-count.is-bad {
+  border-left-color: var(--ot-note-miss);
+}
+.otp-count-value {
+  font-family: var(--ot-font-mono);
+  font-size: var(--ot-font-size-lg);
+  color: var(--ot-text-strong);
+}
+.otp-count-label {
+  font-size: var(--ot-font-size-xs);
+  color: var(--ot-text-dim);
+}
+.otp-hist {
+  display: block;
+  width: 100%;
+  height: 92px;
+  background: var(--ot-bg-inset);
+  border-radius: var(--ot-radius);
+}
+.otp-hist-caption {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--ot-font-size-xs);
+  color: var(--ot-text-dim);
+  margin-top: 3px;
+}
+.otp-suggest {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ot-space-3);
+  padding: var(--ot-space-3) var(--ot-space-4);
+  border-radius: var(--ot-radius);
+  background: var(--ot-accent-bg);
+  font-size: var(--ot-font-size-sm);
+}
+.otp-sections {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--ot-font-size-sm);
+}
+.otp-sections th {
+  padding: 0 4px 3px;
+  font-weight: var(--ot-weight-normal);
+  font-size: var(--ot-font-size-xs);
+  color: var(--ot-text-faint);
+  text-align: right;
+}
+.otp-sections th:first-child {
+  text-align: left;
+}
+.otp-sections td {
+  padding: 3px 4px;
+  border-bottom: 1px solid var(--ot-border-subtle);
+  white-space: nowrap;
+}
+.otp-sections tr.is-looped td {
+  background: var(--ot-loop);
+}
+.otp-sections td.otp-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--ot-text-dim);
+}
+.otp-bar-cell {
+  width: 100%;
+}
+.otp-acc-bar {
+  position: relative;
+  height: 6px;
+  background: var(--ot-meter-bg);
+  border-radius: 1px;
+  min-width: 40px;
+}
+.otp-acc-bar > span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  border-radius: 1px;
+  background: var(--ot-note-hit);
+}
+.otp-acc-bar > span.is-mid {
+  background: var(--ot-meter-yellow);
+}
+.otp-acc-bar > span.is-low {
+  background: var(--ot-note-miss);
+}
+
+/* ---- status line ------------------------------------------------------------------ */
+.otp-status {
+  flex: none;
+  height: var(--ot-statusbar-h);
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-5);
+  padding: 0 var(--ot-space-4);
+  background: var(--ot-bg-panel-alt);
+  border-top: 1px solid var(--ot-divider);
+  font-size: var(--ot-font-size-sm);
+  color: var(--ot-text-dim);
+  white-space: nowrap;
+  overflow: hidden;
+}
+.otp-status-main {
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-3);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.otp-notice {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.otp-status .otp-mono {
+  font-family: var(--ot-font-mono);
+  color: var(--ot-text);
+}
+
+@keyframes otp-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.otp-spin {
+  animation: otp-spin 0.9s linear infinite;
+}
+
+/* ---- narrow docks: icon-only modes, fewer labels --------------------------- */
+@container otp (max-width: 900px) {
+  .otp-seg--mode .otp-seg-label,
+  .otp-hide-narrow {
+    display: none;
+  }
+  .otp-select {
+    max-width: 118px;
+  }
+  .otp-range {
+    width: 58px;
+  }
+  .otp-bar {
+    gap: var(--ot-space-2) var(--ot-space-3);
+  }
+  .otp-meter {
+    width: 72px;
+  }
+}

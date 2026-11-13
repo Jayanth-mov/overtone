@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#161616" />
+    <meta name="description" content="Overtone: stems, readable notation and practice feedback for any song, locally." />
+    <title>Overtone</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Paint the app's gutter colour (--ot-gutter) before the stylesheets load, so there is no white flash. -->
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #0e0e0e;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript style="display: block; padding: 24px; color: #c4c4c4; font: 13px -apple-system, sans-serif">
+      Overtone needs JavaScript. Open it in Chrome.
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

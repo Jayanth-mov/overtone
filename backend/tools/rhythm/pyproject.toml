@@ -1,0 +1,30 @@
+[project]
+name = "overtone-rhythm"
+version = "0.1.0"
+description = "Overtone ML tool: beats, downbeats (Beat This!) and song sections (spectral clustering)"
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = [
+    "beat-this==1.1.0",
+    "torch>=2.6",
+    "torchaudio>=2.6",
+    "numpy>=2",
+    "scipy>=1.13",
+    "soundfile>=0.12",
+    "soxr>=0.5",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "mir_eval>=0.8"]
+
+[tool.uv]
+# Run as `python -m overtone_rhythm` from this folder; the project itself is not installed.
+package = false
+# Overtone targets Apple Silicon Macs (PyTorch MPS); resolve for that platform only.
+environments = ["sys_platform == 'darwin' and platform_machine == 'arm64'"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+# exFAT: macOS writes "._*" AppleDouble files next to every file; never collect them.
+addopts = "-p no:cacheprovider --ignore-glob=**/._*"

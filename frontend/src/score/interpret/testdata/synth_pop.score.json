@@ -1,0 +1,6882 @@
+{
+ "version": 1,
+ "song_id": "synth-pop",
+ "title": "Synth Pop",
+ "duration_s": 57.0,
+ "ppq": 480,
+ "time_signature": {
+  "numerator": 4,
+  "denominator": 4
+ },
+ "tempo_bpm": 96.0,
+ "key": {
+  "tonic": "G",
+  "mode": "major",
+  "fifths": 1,
+  "confidence": 0.8
+ },
+ "bars": [
+  {
+   "index": 0,
+   "tick": 0,
+   "ticks": 1920,
+   "start_s": 0.5,
+   "end_s": 3.0,
+   "beats_s": [
+    0.5,
+    1.125,
+    1.75,
+    2.375
+   ],
+   "pickup": false
+  },
+  {
+   "index": 1,
+   "tick": 1920,
+   "ticks": 1920,
+   "start_s": 3.0,
+   "end_s": 5.5,
+   "beats_s": [
+    3.0,
+    3.625,
+    4.25,
+    4.875
+   ],
+   "pickup": false
+  },
+  {
+   "index": 2,
+   "tick": 3840,
+   "ticks": 1920,
+   "start_s": 5.5,
+   "end_s": 8.0,
+   "beats_s": [
+    5.5,
+    6.125,
+    6.75,
+    7.375
+   ],
+   "pickup": false
+  },
+  {
+   "index": 3,
+   "tick": 5760,
+   "ticks": 1920,
+   "start_s": 8.0,
+   "end_s": 10.5,
+   "beats_s": [
+    8.0,
+    8.625,
+    9.25,
+    9.875
+   ],
+   "pickup": false
+  },
+  {
+   "index": 4,
+   "tick": 7680,
+   "ticks": 1920,
+   "start_s": 10.5,
+   "end_s": 13.0,
+   "beats_s": [
+    10.5,
+    11.125,
+    11.75,
+    12.375
+   ],
+   "pickup": false
+  },
+  {
+   "index": 5,
+   "tick": 9600,
+   "ticks": 1920,
+   "start_s": 13.0,
+   "end_s": 15.5,
+   "beats_s": [
+    13.0,
+    13.625,
+    14.25,
+    14.875
+   ],
+   "pickup": false
+  },
+  {
+   "index": 6,
+   "tick": 11520,
+   "ticks": 1920,
+   "start_s": 15.5,
+   "end_s": 18.0,
+   "beats_s": [
+    15.5,
+    16.125,
+    16.75,
+    17.375
+   ],
+   "pickup": false
+  },
+  {
+   "index": 7,
+   "tick": 13440,
+   "ticks": 1920,
+   "start_s": 18.0,
+   "end_s": 20.5,
+   "beats_s": [
+    18.0,
+    18.625,
+    19.25,
+    19.875
+   ],
+   "pickup": false
+  },
+  {
+   "index": 8,
+   "tick": 15360,
+   "ticks": 1920,
+   "start_s": 20.5,
+   "end_s": 23.0,
+   "beats_s": [
+    20.5,
+    21.125,
+    21.75,
+    22.375
+   ],
+   "pickup": false
+  },
+  {
+   "index": 9,
+   "tick": 17280,
+   "ticks": 1920,
+   "start_s": 23.0,
+   "end_s": 25.5,
+   "beats_s": [
+    23.0,
+    23.625,
+    24.25,
+    24.875
+   ],
+   "pickup": false
+  },
+  {
+   "index": 10,
+   "tick": 19200,
+   "ticks": 1920,
+   "start_s": 25.5,
+   "end_s": 28.0,
+   "beats_s": [
+    25.5,
+    26.125,
+    26.75,
+    27.375
+   ],
+   "pickup": false
+  },
+  {
+   "index": 11,
+   "tick": 21120,
+   "ticks": 1920,
+   "start_s": 28.0,
+   "end_s": 30.5,
+   "beats_s": [
+    28.0,
+    28.625,
+    29.25,
+    29.875
+   ],
+   "pickup": false
+  },
+  {
+   "index": 12,
+   "tick": 23040,
+   "ticks": 1920,
+   "start_s": 30.5,
+   "end_s": 33.0,
+   "beats_s": [
+    30.5,
+    31.125,
+    31.75,
+    32.375
+   ],
+   "pickup": false
+  },
+  {
+   "index": 13,
+   "tick": 24960,
+   "ticks": 1920,
+   "start_s": 33.0,
+   "end_s": 35.5,
+   "beats_s": [
+    33.0,
+    33.625,
+    34.25,
+    34.875
+   ],
+   "pickup": false
+  },
+  {
+   "index": 14,
+   "tick": 26880,
+   "ticks": 1920,
+   "start_s": 35.5,
+   "end_s": 38.0,
+   "beats_s": [
+    35.5,
+    36.125,
+    36.75,
+    37.375
+   ],
+   "pickup": false
+  },
+  {
+   "index": 15,
+   "tick": 28800,
+   "ticks": 1920,
+   "start_s": 38.0,
+   "end_s": 40.5,
+   "beats_s": [
+    38.0,
+    38.625,
+    39.25,
+    39.875
+   ],
+   "pickup": false
+  },
+  {
+   "index": 16,
+   "tick": 30720,
+   "ticks": 1920,
+   "start_s": 40.5,
+   "end_s": 43.0,
+   "beats_s": [
+    40.5,
+    41.125,
+    41.75,
+    42.375
+   ],
+   "pickup": false
+  },
+  {
+   "index": 17,
+   "tick": 32640,
+   "ticks": 1920,
+   "start_s": 43.0,
+   "end_s": 45.5,
+   "beats_s": [
+    43.0,
+    43.625,
+    44.25,
+    44.875
+   ],
+   "pickup": false
+  },
+  {
+   "index": 18,
+   "tick": 34560,
+   "ticks": 1920,
+   "start_s": 45.5,
+   "end_s": 48.0,
+   "beats_s": [
+    45.5,
+    46.125,
+    46.75,
+    47.375
+   ],
+   "pickup": false
+  },
+  {
+   "index": 19,
+   "tick": 36480,
+   "ticks": 1920,
+   "start_s": 48.0,
+   "end_s": 50.5,
+   "beats_s": [
+    48.0,
+    48.625,
+    49.25,
+    49.875
+   ],
+   "pickup": false
+  },
+  {
+   "index": 20,
+   "tick": 38400,
+   "ticks": 1920,
+   "start_s": 50.5,
+   "end_s": 53.0,
+   "beats_s": [
+    50.5,
+    51.125,
+    51.75,
+    52.375
+   ],
+   "pickup": false
+  },
+  {
+   "index": 21,
+   "tick": 40320,
+   "ticks": 1920,
+   "start_s": 53.0,
+   "end_s": 55.5,
+   "beats_s": [
+    53.0,
+    53.625,
+    54.25,
+    54.875
+   ],
+   "pickup": false
+  },
+  {
+   "index": 22,
+   "tick": 42240,
+   "ticks": 1920,
+   "start_s": 55.5,
+   "end_s": 58.0,
+   "beats_s": [
+    55.5,
+    56.125,
+    56.75,
+    57.375
+   ],
+   "pickup": false
+  }
+ ],
+ "sections": [
+  {
+   "label": "Intro",
+   "start_bar": 0,
+   "end_bar": 4,
+   "start_s": 0.5,
+   "end_s": 10.5
+  },
+  {
+   "label": "Verse",
+   "start_bar": 4,
+   "end_bar": 12,
+   "start_s": 10.5,
+   "end_s": 30.5
+  },
+  {
+   "label": "Chorus",
+   "start_bar": 12,
+   "end_bar": 20,
+   "start_s": 30.5,
+   "end_s": 50.5
+  },
+  {
+   "label": "Outro",
+   "start_bar": 20,
+   "end_bar": 23,
+   "start_s": 50.5,
+   "end_s": 58.0
+  }
+ ],
+ "chords": [
+  {
+   "tick": 0,
+   "dur": 1920,
+   "start_s": 0.5,
+   "end_s": 3.0,
+   "symbol": "G",
+   "root": "G",
+   "quality": "maj",
+   "bass": null,
+   "simple": "G",
+   "confidence": 0.9
+  },
+  {
+   "tick": 1920,
+   "dur": 1920,
+   "start_s": 3.0,
+   "end_s": 5.5,
+   "symbol": "Em",
+   "root": "E",
+   "quality": "min",
+   "bass": null,
+   "simple": "Em",
+   "confidence": 0.9
+  },
+  {
+   "tick": 3840,
+   "dur": 1920,
+   "start_s": 5.5,
+   "end_s": 8.0,
+   "symbol": "C",
+   "root": "C",
+   "quality": "maj",
+   "bass": null,
+   "simple": "C",
+   "confidence": 0.9
+  },
+  {
+   "tick": 5760,
+   "dur": 1920,
+   "start_s": 8.0,
+   "end_s": 10.5,
+   "symbol": "D",
+   "root": "D",
+   "quality": "maj",
+   "bass": null,
+   "simple": "D",
+   "confidence": 0.9
+  },
+  {
+   "tick": 7680,
+   "dur": 1920,
+   "start_s": 10.5,
+   "end_s": 13.0,
+   "symbol": "G",
+   "root": "G",
+   "quality": "maj",
+   "bass": null,
+   "simple": "G",
+   "confidence": 0.9
+  },
+  {
+   "tick": 9600,
+   "dur": 1920,
+   "start_s": 13.0,
+   "end_s": 15.5,
+   "symbol": "Em",
+   "root": "E",
+   "quality": "min",
+   "bass": null,
+   "simple": "Em",
+   "confidence": 0.9
+  },
+  {
+   "tick": 11520,
+   "dur": 1920,
+   "start_s": 15.5,
+   "end_s": 18.0,
+   "symbol": "C",
+   "root": "C",
+   "quality": "maj",
+   "bass": null,
+   "simple": "C",
+   "confidence": 0.9
+  },
+  {
+   "tick": 13440,
+   "dur": 1920,
+   "start_s": 18.0,
+   "end_s": 20.5,
+   "symbol": "D",
+   "root": "D",
+   "quality": "maj",
+   "bass": null,
+   "simple": "D",
+   "confidence": 0.9
+  },
+  {
+   "tick": 15360,
+   "dur": 1920,
+   "start_s": 20.5,
+   "end_s": 23.0,
+   "symbol": "G",
+   "root": "G",
+   "quality": "maj",
+   "bass": null,
+   "simple": "G",
+   "confidence": 0.9
+  },
+  {
+   "tick": 17280,
+   "dur": 1920,
+   "start_s": 23.0,
+   "end_s": 25.5,
+   "symbol": "Em",
+   "root": "E",
+   "quality": "min",
+   "bass": null,
+   "simple": "Em",
+   "confidence": 0.9
+  },
+  {
+   "tick": 19200,
+   "dur": 1920,
+   "start_s": 25.5,
+   "end_s": 28.0,
+   "symbol": "C",
+   "root": "C",
+   "quality": "maj",
+   "bass": null,
+   "simple": "C",
+   "confidence": 0.9
+  },
+  {
+   "tick": 21120,
+   "dur": 1920,
+   "start_s": 28.0,
+   "end_s": 30.5,
+   "symbol": "D",
+   "root": "D",
+   "quality": "maj",
+   "bass": null,
+   "simple": "D",
+   "confidence": 0.9
+  },
+  {
+   "tick": 23040,
+   "dur": 1920,
+   "start_s": 30.5,
+   "end_s": 33.0,
+   "symbol": "C",
+   "root": "C",
+   "quality": "maj",
+   "bass": null,
+   "simple": "C",
+   "confidence": 0.9
+  },
+  {
+   "tick": 24960,
+   "dur": 1920,
+   "start_s": 33.0,
+   "end_s": 35.5,
+   "symbol": "G",
+   "root": "G",
+   "quality": "maj",
+   "bass": null,
+   "simple": "G",
+   "confidence": 0.9
+  },
+  {
+   "tick": 26880,
+   "dur": 1920,
+   "start_s": 35.5,
+   "end_s": 38.0,
+   "symbol": "D",
+   "root": "D",
+   "quality": "maj",
+   "bass": null,
+   "simple": "D",
+   "confidence": 0.9
+  },
+  {
+   "tick": 28800,
+   "dur": 1920,
+   "start_s": 38.0,
+   "end_s": 40.5,
+   "symbol": "Em",
+   "root": "E",
+   "quality": "min",
+   "bass": null,
+   "simple": "Em",
+   "confidence": 0.9
+  },
+  {
+   "tick": 30720,
+   "dur": 1920,
+   "start_s": 40.5,
+   "end_s": 43.0,
+   "symbol": "C",
+   "root": "C",
+   "quality": "maj",
+   "bass": null,
+   "simple": "C",
+   "confidence": 0.9
+  },
+  {
+   "tick": 32640,
+   "dur": 1920,
+   "start_s": 43.0,
+   "end_s": 45.5,
+   "symbol": "G",
+   "root": "G",
+   "quality": "maj",
+   "bass": null,
+   "simple": "G",
+   "confidence": 0.9
+  },
+  {
+   "tick": 34560,
+   "dur": 1920,
+   "start_s": 45.5,
+   "end_s": 48.0,
+   "symbol": "D7",
+   "root": "D",
+   "quality": "7",
+   "bass": null,
+   "simple": "D",
+   "confidence": 0.9
+  },
+  {
+   "tick": 36480,
+   "dur": 1920,
+   "start_s": 48.0,
+   "end_s": 50.5,
+   "symbol": "Em",
+   "root": "E",
+   "quality": "min",
+   "bass": null,
+   "simple": "Em",
+   "confidence": 0.9
+  },
+  {
+   "tick": 38400,
+   "dur": 1920,
+   "start_s": 50.5,
+   "end_s": 53.0,
+   "symbol": "Cmaj7",
+   "root": "C",
+   "quality": "maj7",
+   "bass": null,
+   "simple": "C",
+   "confidence": 0.9
+  },
+  {
+   "tick": 40320,
+   "dur": 1920,
+   "start_s": 53.0,
+   "end_s": 55.5,
+   "symbol": "G",
+   "root": "G",
+   "quality": "maj",
+   "bass": null,
+   "simple": "G",
+   "confidence": 0.9
+  }
+ ],
+ "melody": [
+  {
+   "tick": 7920,
+   "dur": 240,
+   "midi": 62,
+   "start_s": 10.82487,
+   "end_s": 11.070312,
+   "cents": 0.0,
+   "lyric": "Hold",
+   "confidence": 0.9
+  },
+  {
+   "tick": 8160,
+   "dur": 240,
+   "midi": 67,
+   "start_s": 11.127604,
+   "end_s": 11.389323,
+   "cents": 0.0,
+   "lyric": "on",
+   "confidence": 0.9
+  },
+  {
+   "tick": 8400,
+   "dur": 240,
+   "midi": 67,
+   "start_s": 11.455078,
+   "end_s": 11.700521,
+   "cents": 0.0,
+   "lyric": "to",
+   "confidence": 0.9
+  },
+  {
+   "tick": 8640,
+   "dur": 240,
+   "midi": 69,
+   "start_s": 11.755208,
+   "end_s": 12.011068,
+   "cents": 0.0,
+   "lyric": "the",
+   "confidence": 0.9
+  },
+  {
+   "tick": 8880,
+   "dur": 480,
+   "midi": 71,
+   "start_s": 12.054688,
+   "end_s": 12.638672,
+   "cents": 0.0,
+   "lyric": "light",
+   "confidence": 0.9
+  },
+  {
+   "tick": 9360,
+   "dur": 240,
+   "midi": 69,
+   "start_s": 12.692708,
+   "end_s": 12.951823,
+   "cents": 0.0,
+   "lyric": "we",
+   "confidence": 0.9
+  },
+  {
+   "tick": 9600,
+   "dur": 480,
+   "midi": 67,
+   "start_s": 12.998047,
+   "end_s": 13.569661,
+   "cents": 0.0,
+   "lyric": "are",
+   "confidence": 0.9
+  },
+  {
+   "tick": 10080,
+   "dur": 720,
+   "midi": 64,
+   "start_s": 13.615234,
+   "end_s": 14.516276,
+   "cents": 0.0,
+   "lyric": "run-",
+   "confidence": 0.9
+  },
+  {
+   "tick": 11760,
+   "dur": 240,
+   "midi": 64,
+   "start_s": 15.8125,
+   "end_s": 16.07487,
+   "cents": 0.0,
+   "lyric": "ning",
+   "confidence": 0.9
+  },
+  {
+   "tick": 12000,
+   "dur": 240,
+   "midi": 67,
+   "start_s": 16.126953,
+   "end_s": 16.384766,
+   "cents": 0.0,
+   "lyric": "home",
+   "confidence": 0.9
+  },
+  {
+   "tick": 12240,
+   "dur": 240,
+   "midi": 67,
+   "start_s": 16.439453,
+   "end_s": 16.695312,
+   "cents": 0.0,
+   "lyric": "a-",
+   "confidence": 0.9
+  },
+  {
+   "tick": 12480,
+   "dur": 240,
+   "midi": 69,
+   "start_s": 16.730469,
+   "end_s": 17.013021,
+   "cents": 0.0,
+   "lyric": "gain",
+   "confidence": 0.9
+  },
+  {
+   "tick": 12720,
+   "dur": 480,
+   "midi": 72,
+   "start_s": 17.066406,
+   "end_s": 17.63151,
+   "cents": 0.0,
+   "lyric": "and",
+   "confidence": 0.9
+  },
+  {
+   "tick": 13200,
+   "dur": 240,
+   "midi": 71,
+   "start_s": 17.681641,
+   "end_s": 17.948568,
+   "cents": 0.0,
+   "lyric": "the",
+   "confidence": 0.9
+  },
+  {
+   "tick": 13440,
+   "dur": 720,
+   "midi": 69,
+   "start_s": 18.011068,
+   "end_s": 18.891276,
+   "cents": 0.0,
+   "lyric": "night",
+   "confidence": 0.9
+  },
+  {
+   "tick": 14160,
+   "dur": 240,
+   "midi": 66,
+   "start_s": 18.946615,
+   "end_s": 19.190755,
+   "cents": 0.0,
+   "lyric": "is",
+   "confidence": 0.9
+  },
+  {
+   "tick": 14400,
+   "dur": 480,
+   "midi": 62,
+   "start_s": 19.248047,
+   "end_s": 19.818359,
+   "cents": 0.0,
+   "lyric": "young",
+   "confidence": 0.9
+  },
+  {
+   "tick": 15600,
+   "dur": 240,
+   "midi": 62,
+   "start_s": 20.822917,
+   "end_s": 21.08138,
+   "cents": 0.0,
+   "lyric": "ev-",
+   "confidence": 0.9
+  },
+  {
+   "tick": 15840,
+   "dur": 240,
+   "midi": 67,
+   "start_s": 21.119792,
+   "end_s": 21.395182,
+   "cents": 0.0,
+   "lyric": "ery",
+   "confidence": 0.9
+  },
+  {
+   "tick": 16080,
+   "dur": 240,
+   "midi": 71,
+   "start_s": 21.426432,
+   "end_s": 21.70638,
+   "cents": 0.0,
+   "lyric": "heart",
+   "confidence": 0.9
+  },
+  {
+   "tick": 16320,
+   "dur": 480,
+   "midi": 74,
+   "start_s": 21.748047,
+   "end_s": 22.321615,
+   "cents": 0.0,
+   "lyric": "beats",
+   "confidence": 0.9
+  },
+  {
+   "tick": 16800,
+   "dur": 240,
+   "midi": 71,
+   "start_s": 22.361328,
+   "end_s": 22.634766,
+   "cents": 0.0,
+   "lyric": "slow",
+   "confidence": 0.9
+  },
+  {
+   "tick": 17040,
+   "dur": 240,
+   "midi": 69,
+   "start_s": 22.701823,
+   "end_s": 22.955729,
+   "cents": 0.0,
+   "lyric": "when",
+   "confidence": 0.9
+  },
+  {
+   "tick": 17280,
+   "dur": 240,
+   "midi": 67,
+   "start_s": 23.010417,
+   "end_s": 23.264974,
+   "cents": 0.0,
+   "lyric": "you",
+   "confidence": 0.9
+  },
+  {
+   "tick": 17520,
+   "dur": 480,
+   "midi": 64,
+   "start_s": 23.323568,
+   "end_s": 23.88737,
+   "cents": 0.0,
+   "lyric": "sing",
+   "confidence": 0.9
+  },
+  {
+   "tick": 18000,
+   "dur": 480,
+   "midi": 67,
+   "start_s": 23.923177,
+   "end_s": 24.511719,
+   "cents": 0.0,
+   "lyric": "a-",
+   "confidence": 0.9
+  },
+  {
+   "tick": 19440,
+   "dur": 240,
+   "midi": 64,
+   "start_s": 25.802734,
+   "end_s": 26.078125,
+   "cents": 0.0,
+   "lyric": "long",
+   "confidence": 0.9
+  },
+  {
+   "tick": 19680,
+   "dur": 240,
+   "midi": 62,
+   "start_s": 26.141927,
+   "end_s": 26.379557,
+   "cents": 0.0,
+   "lyric": "with",
+   "confidence": 0.9
+  },
+  {
+   "tick": 19920,
+   "dur": 240,
+   "midi": 60,
+   "start_s": 26.445964,
+   "end_s": 26.702474,
+   "cents": 0.0,
+   "lyric": "me",
+   "confidence": 0.9
+  },
+  {
+   "tick": 20160,
+   "dur": 480,
+   "midi": 55,
+   "start_s": 26.740234,
+   "end_s": 27.32487,
+   "cents": 0.0,
+   "lyric": "to-",
+   "confidence": 0.9
+  },
+  {
+   "tick": 20640,
+   "dur": 240,
+   "midi": 57,
+   "start_s": 27.363281,
+   "end_s": 27.634766,
+   "cents": 0.0,
+   "lyric": "night",
+   "confidence": 0.9
+  },
+  {
+   "tick": 20880,
+   "dur": 240,
+   "midi": 60,
+   "start_s": 27.690104,
+   "end_s": 27.94987,
+   "cents": 0.0,
+   "lyric": "Hold",
+   "confidence": 0.9
+  },
+  {
+   "tick": 21120,
+   "dur": 720,
+   "midi": 62,
+   "start_s": 28.009115,
+   "end_s": 28.894531,
+   "cents": 0.0,
+   "lyric": "on",
+   "confidence": 0.9
+  },
+  {
+   "tick": 21840,
+   "dur": 240,
+   "midi": 64,
+   "start_s": 28.953125,
+   "end_s": 29.210286,
+   "cents": 0.0,
+   "lyric": "to",
+   "confidence": 0.9
+  },
+  {
+   "tick": 22080,
+   "dur": 480,
+   "midi": 66,
+   "start_s": 29.263672,
+   "end_s": 29.817057,
+   "cents": 0.0,
+   "lyric": "the",
+   "confidence": 0.9
+  },
+  {
+   "tick": 23040,
+   "dur": 480,
+   "midi": 76,
+   "start_s": 30.503255,
+   "end_s": 31.08138,
+   "cents": 0.0,
+   "lyric": "light",
+   "confidence": 0.9
+  },
+  {
+   "tick": 23520,
+   "dur": 240,
+   "midi": 74,
+   "start_s": 31.11849,
+   "end_s": 31.391276,
+   "cents": 0.0,
+   "lyric": "we",
+   "confidence": 0.9
+  },
+  {
+   "tick": 23760,
+   "dur": 480,
+   "midi": 72,
+   "start_s": 31.433594,
+   "end_s": 32.011068,
+   "cents": 0.0,
+   "lyric": "are",
+   "confidence": 0.9
+  },
+  {
+   "tick": 24240,
+   "dur": 240,
+   "midi": 71,
+   "start_s": 32.059896,
+   "end_s": 32.322266,
+   "cents": 0.0,
+   "lyric": "run-",
+   "confidence": 0.9
+  },
+  {
+   "tick": 24480,
+   "dur": 480,
+   "midi": 72,
+   "start_s": 32.376953,
+   "end_s": 32.945964,
+   "cents": 0.0,
+   "lyric": "ning",
+   "confidence": 0.9
+  },
+  {
+   "tick": 24960,
+   "dur": 720,
+   "midi": 74,
+   "start_s": 32.996094,
+   "end_s": 33.891927,
+   "cents": 0.0,
+   "lyric": "home",
+   "confidence": 0.9
+  },
+  {
+   "tick": 25680,
+   "dur": 240,
+   "midi": 71,
+   "start_s": 33.944661,
+   "end_s": 34.192708,
+   "cents": 0.0,
+   "lyric": "a-",
+   "confidence": 0.9
+  },
+  {
+   "tick": 25920,
+   "dur": 480,
+   "midi": 67,
+   "start_s": 34.247396,
+   "end_s": 34.835938,
+   "cents": 0.0,
+   "lyric": "gain",
+   "confidence": 0.9
+  },
+  {
+   "tick": 26640,
+   "dur": 240,
+   "midi": 67,
+   "start_s": 35.201172,
+   "end_s": 35.449219,
+   "cents": 0.0,
+   "lyric": "and",
+   "confidence": 0.9
+  },
+  {
+   "tick": 26880,
+   "dur": 240,
+   "midi": 69,
+   "start_s": 35.495443,
+   "end_s": 35.763021,
+   "cents": 0.0,
+   "lyric": "the",
+   "confidence": 0.9
+  },
+  {
+   "tick": 27120,
+   "dur": 240,
+   "midi": 71,
+   "start_s": 35.796875,
+   "end_s": 36.066406,
+   "cents": 0.0,
+   "lyric": "night",
+   "confidence": 0.9
+  },
+  {
+   "tick": 27360,
+   "dur": 240,
+   "midi": 69,
+   "start_s": 36.130208,
+   "end_s": 36.385417,
+   "cents": 0.0,
+   "lyric": "is",
+   "confidence": 0.9
+  },
+  {
+   "tick": 27600,
+   "dur": 480,
+   "midi": 66,
+   "start_s": 36.451172,
+   "end_s": 37.007812,
+   "cents": 0.0,
+   "lyric": "young",
+   "confidence": 0.9
+  },
+  {
+   "tick": 28080,
+   "dur": 240,
+   "midi": 62,
+   "start_s": 37.054688,
+   "end_s": 37.326172,
+   "cents": 0.0,
+   "lyric": "ev-",
+   "confidence": 0.9
+  },
+  {
+   "tick": 28320,
+   "dur": 480,
+   "midi": 69,
+   "start_s": 37.376302,
+   "end_s": 37.954427,
+   "cents": 0.0,
+   "lyric": "ery",
+   "confidence": 0.9
+  },
+  {
+   "tick": 28800,
+   "dur": 480,
+   "midi": 71,
+   "start_s": 38.01888,
+   "end_s": 38.574219,
+   "cents": 0.0,
+   "lyric": "heart",
+   "confidence": 0.9
+  },
+  {
+   "tick": 29280,
+   "dur": 480,
+   "midi": 67,
+   "start_s": 38.625,
+   "end_s": 39.20638,
+   "cents": 0.0,
+   "lyric": "beats",
+   "confidence": 0.9
+  },
+  {
+   "tick": 29760,
+   "dur": 480,
+   "midi": 64,
+   "start_s": 39.248698,
+   "end_s": 39.830078,
+   "cents": 0.0,
+   "lyric": "slow",
+   "confidence": 0.9
+  },
+  {
+   "tick": 30720,
+   "dur": 480,
+   "midi": 76,
+   "start_s": 40.485026,
+   "end_s": 41.08138,
+   "cents": 0.0,
+   "lyric": "when",
+   "confidence": 0.9
+  },
+  {
+   "tick": 31200,
+   "dur": 240,
+   "midi": 74,
+   "start_s": 41.127604,
+   "end_s": 41.382812,
+   "cents": 0.0,
+   "lyric": "you",
+   "confidence": 0.9
+  },
+  {
+   "tick": 31440,
+   "dur": 480,
+   "midi": 72,
+   "start_s": 41.433594,
+   "end_s": 42.009766,
+   "cents": 0.0,
+   "lyric": "sing",
+   "confidence": 0.9
+  },
+  {
+   "tick": 31920,
+   "dur": 240,
+   "midi": 74,
+   "start_s": 42.0625,
+   "end_s": 42.324219,
+   "cents": 0.0,
+   "lyric": "a-",
+   "confidence": 0.9
+  },
+  {
+   "tick": 32160,
+   "dur": 480,
+   "midi": 76,
+   "start_s": 42.366536,
+   "end_s": 42.945312,
+   "cents": 0.0,
+   "lyric": "long",
+   "confidence": 0.9
+  },
+  {
+   "tick": 32640,
+   "dur": 480,
+   "midi": 74,
+   "start_s": 43.013672,
+   "end_s": 43.583333,
+   "cents": 0.0,
+   "lyric": "with",
+   "confidence": 0.9
+  },
+  {
+   "tick": 33120,
+   "dur": 240,
+   "midi": 71,
+   "start_s": 43.608073,
+   "end_s": 43.886719,
+   "cents": 0.0,
+   "lyric": "me",
+   "confidence": 0.9
+  },
+  {
+   "tick": 33360,
+   "dur": 720,
+   "midi": 74,
+   "start_s": 43.922526,
+   "end_s": 44.830078,
+   "cents": 0.0,
+   "lyric": "to-",
+   "confidence": 0.9
+  },
+  {
+   "tick": 34320,
+   "dur": 240,
+   "midi": 71,
+   "start_s": 45.189453,
+   "end_s": 45.455729,
+   "cents": 0.0,
+   "lyric": "night",
+   "confidence": 0.9
+  },
+  {
+   "tick": 34560,
+   "dur": 480,
+   "midi": 72,
+   "start_s": 45.496094,
+   "end_s": 46.080078,
+   "cents": 0.0,
+   "lyric": "Hold",
+   "confidence": 0.9
+  },
+  {
+   "tick": 35040,
+   "dur": 240,
+   "midi": 69,
+   "start_s": 46.143229,
+   "end_s": 46.375,
+   "cents": 0.0,
+   "lyric": "on",
+   "confidence": 0.9
+  },
+  {
+   "tick": 35280,
+   "dur": 480,
+   "midi": 66,
+   "start_s": 46.438802,
+   "end_s": 47.018229,
+   "cents": 0.0,
+   "lyric": "to",
+   "confidence": 0.9
+  },
+  {
+   "tick": 35760,
+   "dur": 240,
+   "midi": 69,
+   "start_s": 47.082031,
+   "end_s": 47.328776,
+   "cents": 0.0,
+   "lyric": "the",
+   "confidence": 0.9
+  },
+  {
+   "tick": 36000,
+   "dur": 480,
+   "midi": 72,
+   "start_s": 47.36849,
+   "end_s": 47.953776,
+   "cents": 0.0,
+   "lyric": "light",
+   "confidence": 0.9
+  },
+  {
+   "tick": 36480,
+   "dur": 1440,
+   "midi": 71,
+   "start_s": 48.009115,
+   "end_s": 49.826172,
+   "cents": 0.0,
+   "lyric": "we",
+   "confidence": 0.9
+  }
+ ],
+ "lyrics": [
+  {
+   "start_s": 10.82487,
+   "end_s": 16.384766,
+   "text": "Hold on to the light we are running home",
+   "words": [
+    {
+     "text": "Hold",
+     "start_s": 10.82487,
+     "end_s": 11.070312,
+     "tick": 7920,
+     "confidence": 0.9
+    },
+    {
+     "text": "on",
+     "start_s": 11.127604,
+     "end_s": 11.389323,
+     "tick": 8160,
+     "confidence": 0.9
+    },
+    {
+     "text": "to",
+     "start_s": 11.455078,
+     "end_s": 11.700521,
+     "tick": 8400,
+     "confidence": 0.9
+    },
+    {
+     "text": "the",
+     "start_s": 11.755208,
+     "end_s": 12.011068,
+     "tick": 8640,
+     "confidence": 0.9
+    },
+    {
+     "text": "light",
+     "start_s": 12.054688,
+     "end_s": 12.638672,
+     "tick": 8880,
+     "confidence": 0.9
+    },
+    {
+     "text": "we",
+     "start_s": 12.692708,
+     "end_s": 12.951823,
+     "tick": 9360,
+     "confidence": 0.9
+    },
+    {
+     "text": "are",
+     "start_s": 12.998047,
+     "end_s": 13.569661,
+     "tick": 9600,
+     "confidence": 0.9
+    },
+    {
+     "text": "running",
+     "start_s": 13.615234,
+     "end_s": 16.07487,
+     "tick": 10080,
+     "confidence": 0.9
+    },
+    {
+     "text": "home",
+     "start_s": 16.126953,
+     "end_s": 16.384766,
+     "tick": 12000,
+     "confidence": 0.9
+    }
+   ]
+  },
+  {
+   "start_s": 16.439453,
+   "end_s": 19.818359,
+   "text": "again and the night is young",
+   "words": [
+    {
+     "text": "again",
+     "start_s": 16.439453,
+     "end_s": 17.013021,
+     "tick": 12240,
+     "confidence": 0.9
+    },
+    {
+     "text": "and",
+     "start_s": 17.066406,
+     "end_s": 17.63151,
+     "tick": 12720,
+     "confidence": 0.9
+    },
+    {
+     "text": "the",
+     "start_s": 17.681641,
+     "end_s": 17.948568,
+     "tick": 13200,
+     "confidence": 0.9
+    },
+    {
+     "text": "night",
+     "start_s": 18.011068,
+     "end_s": 18.891276,
+     "tick": 13440,
+     "confidence": 0.9
+    },
+    {
+     "text": "is",
+     "start_s": 18.946615,
+     "end_s": 19.190755,
+     "tick": 14160,
+     "confidence": 0.9
+    },
+    {
+     "text": "young",
+     "start_s": 19.248047,
+     "end_s": 19.818359,
+     "tick": 14400,
+     "confidence": 0.9
+    }
+   ]
+  },
+  {
+   "start_s": 20.822917,
+   "end_s": 26.379557,
+   "text": "every heart beats slow when you sing along with",
+   "words": [
+    {
+     "text": "every",
+     "start_s": 20.822917,
+     "end_s": 21.395182,
+     "tick": 15600,
+     "confidence": 0.9
+    },
+    {
+     "text": "heart",
+     "start_s": 21.426432,
+     "end_s": 21.70638,
+     "tick": 16080,
+     "confidence": 0.9
+    },
+    {
+     "text": "beats",
+     "start_s": 21.748047,
+     "end_s": 22.321615,
+     "tick": 16320,
+     "confidence": 0.9
+    },
+    {
+     "text": "slow",
+     "start_s": 22.361328,
+     "end_s": 22.634766,
+     "tick": 16800,
+     "confidence": 0.9
+    },
+    {
+     "text": "when",
+     "start_s": 22.701823,
+     "end_s": 22.955729,
+     "tick": 17040,
+     "confidence": 0.9
+    },
+    {
+     "text": "you",
+     "start_s": 23.010417,
+     "end_s": 23.264974,
+     "tick": 17280,
+     "confidence": 0.9
+    },
+    {
+     "text": "sing",
+     "start_s": 23.323568,
+     "end_s": 23.88737,
+     "tick": 17520,
+     "confidence": 0.9
+    },
+    {
+     "text": "along",
+     "start_s": 23.923177,
+     "end_s": 26.078125,
+     "tick": 18000,
+     "confidence": 0.9
+    },
+    {
+     "text": "with",
+     "start_s": 26.141927,
+     "end_s": 26.379557,
+     "tick": 19680,
+     "confidence": 0.9
+    }
+   ]
+  },
+  {
+   "start_s": 26.445964,
+   "end_s": 29.817057,
+   "text": "me tonight Hold on to the",
+   "words": [
+    {
+     "text": "me",
+     "start_s": 26.445964,
+     "end_s": 26.702474,
+     "tick": 19920,
+     "confidence": 0.9
+    },
+    {
+     "text": "tonight",
+     "start_s": 26.740234,
+     "end_s": 27.634766,
+     "tick": 20160,
+     "confidence": 0.9
+    },
+    {
+     "text": "Hold",
+     "start_s": 27.690104,
+     "end_s": 27.94987,
+     "tick": 20880,
+     "confidence": 0.9
+    },
+    {
+     "text": "on",
+     "start_s": 28.009115,
+     "end_s": 28.894531,
+     "tick": 21120,
+     "confidence": 0.9
+    },
+    {
+     "text": "to",
+     "start_s": 28.953125,
+     "end_s": 29.210286,
+     "tick": 21840,
+     "confidence": 0.9
+    },
+    {
+     "text": "the",
+     "start_s": 29.263672,
+     "end_s": 29.817057,
+     "tick": 22080,
+     "confidence": 0.9
+    }
+   ]
+  },
+  {
+   "start_s": 30.503255,
+   "end_s": 32.011068,
+   "text": "light we are",
+   "words": [
+    {
+     "text": "light",
+     "start_s": 30.503255,
+     "end_s": 31.08138,
+     "tick": 23040,
+     "confidence": 0.9
+    },
+    {
+     "text": "we",
+     "start_s": 31.11849,
+     "end_s": 31.391276,
+     "tick": 23520,
+     "confidence": 0.9
+    },
+    {
+     "text": "are",
+     "start_s": 31.433594,
+     "end_s": 32.011068,
+     "tick": 23760,
+     "confidence": 0.9
+    }
+   ]
+  },
+  {
+   "start_s": 32.059896,
+   "end_s": 37.954427,
+   "text": "running home again and the night is young every",
+   "words": [
+    {
+     "text": "running",
+     "start_s": 32.059896,
+     "end_s": 32.945964,
+     "tick": 24240,
+     "confidence": 0.9
+    },
+    {
+     "text": "home",
+     "start_s": 32.996094,
+     "end_s": 33.891927,
+     "tick": 24960,
+     "confidence": 0.9
+    },
+    {
+     "text": "again",
+     "start_s": 33.944661,
+     "end_s": 34.835938,
+     "tick": 25680,
+     "confidence": 0.9
+    },
+    {
+     "text": "and",
+     "start_s": 35.201172,
+     "end_s": 35.449219,
+     "tick": 26640,
+     "confidence": 0.9
+    },
+    {
+     "text": "the",
+     "start_s": 35.495443,
+     "end_s": 35.763021,
+     "tick": 26880,
+     "confidence": 0.9
+    },
+    {
+     "text": "night",
+     "start_s": 35.796875,
+     "end_s": 36.066406,
+     "tick": 27120,
+     "confidence": 0.9
+    },
+    {
+     "text": "is",
+     "start_s": 36.130208,
+     "end_s": 36.385417,
+     "tick": 27360,
+     "confidence": 0.9
+    },
+    {
+     "text": "young",
+     "start_s": 36.451172,
+     "end_s": 37.007812,
+     "tick": 27600,
+     "confidence": 0.9
+    },
+    {
+     "text": "every",
+     "start_s": 37.054688,
+     "end_s": 37.954427,
+     "tick": 28080,
+     "confidence": 0.9
+    }
+   ]
+  },
+  {
+   "start_s": 38.01888,
+   "end_s": 43.886719,
+   "text": "heart beats slow when you sing along with me",
+   "words": [
+    {
+     "text": "heart",
+     "start_s": 38.01888,
+     "end_s": 38.574219,
+     "tick": 28800,
+     "confidence": 0.9
+    },
+    {
+     "text": "beats",
+     "start_s": 38.625,
+     "end_s": 39.20638,
+     "tick": 29280,
+     "confidence": 0.9
+    },
+    {
+     "text": "slow",
+     "start_s": 39.248698,
+     "end_s": 39.830078,
+     "tick": 29760,
+     "confidence": 0.9
+    },
+    {
+     "text": "when",
+     "start_s": 40.485026,
+     "end_s": 41.08138,
+     "tick": 30720,
+     "confidence": 0.9
+    },
+    {
+     "text": "you",
+     "start_s": 41.127604,
+     "end_s": 41.382812,
+     "tick": 31200,
+     "confidence": 0.9
+    },
+    {
+     "text": "sing",
+     "start_s": 41.433594,
+     "end_s": 42.009766,
+     "tick": 31440,
+     "confidence": 0.9
+    },
+    {
+     "text": "along",
+     "start_s": 42.0625,
+     "end_s": 42.945312,
+     "tick": 31920,
+     "confidence": 0.9
+    },
+    {
+     "text": "with",
+     "start_s": 43.013672,
+     "end_s": 43.583333,
+     "tick": 32640,
+     "confidence": 0.9
+    },
+    {
+     "text": "me",
+     "start_s": 43.608073,
+     "end_s": 43.886719,
+     "tick": 33120,
+     "confidence": 0.9
+    }
+   ]
+  },
+  {
+   "start_s": 43.922526,
+   "end_s": 49.826172,
+   "text": "tonight Hold on to the light we",
+   "words": [
+    {
+     "text": "tonight",
+     "start_s": 43.922526,
+     "end_s": 45.455729,
+     "tick": 33360,
+     "confidence": 0.9
+    },
+    {
+     "text": "Hold",
+     "start_s": 45.496094,
+     "end_s": 46.080078,
+     "tick": 34560,
+     "confidence": 0.9
+    },
+    {
+     "text": "on",
+     "start_s": 46.143229,
+     "end_s": 46.375,
+     "tick": 35040,
+     "confidence": 0.9
+    },
+    {
+     "text": "to",
+     "start_s": 46.438802,
+     "end_s": 47.018229,
+     "tick": 35280,
+     "confidence": 0.9
+    },
+    {
+     "text": "the",
+     "start_s": 47.082031,
+     "end_s": 47.328776,
+     "tick": 35760,
+     "confidence": 0.9
+    },
+    {
+     "text": "light",
+     "start_s": 47.36849,
+     "end_s": 47.953776,
+     "tick": 36000,
+     "confidence": 0.9
+    },
+    {
+     "text": "we",
+     "start_s": 48.009115,
+     "end_s": 49.826172,
+     "tick": 36480,
+     "confidence": 0.9
+    }
+   ]
+  }
+ ],
+ "parts": {
+  "piano": [
+   {
+    "tick": 0,
+    "dur": 1920,
+    "midi": 43,
+    "velocity": 69,
+    "start_s": 0.501302,
+    "end_s": 2.963542
+   },
+   {
+    "tick": 240,
+    "dur": 960,
+    "midi": 59,
+    "velocity": 61,
+    "start_s": 0.800781,
+    "end_s": 2.053385
+   },
+   {
+    "tick": 480,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 60,
+    "start_s": 1.122396,
+    "end_s": 1.747396
+   },
+   {
+    "tick": 720,
+    "dur": 960,
+    "midi": 67,
+    "velocity": 52,
+    "start_s": 1.447266,
+    "end_s": 2.676432
+   },
+   {
+    "tick": 960,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 60,
+    "start_s": 1.757161,
+    "end_s": 2.357422
+   },
+   {
+    "tick": 1200,
+    "dur": 720,
+    "midi": 59,
+    "velocity": 52,
+    "start_s": 2.063151,
+    "end_s": 2.960938
+   },
+   {
+    "tick": 1440,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 59,
+    "start_s": 2.367188,
+    "end_s": 2.957031
+   },
+   {
+    "tick": 1680,
+    "dur": 240,
+    "midi": 67,
+    "velocity": 61,
+    "start_s": 2.686198,
+    "end_s": 2.960286
+   },
+   {
+    "tick": 1920,
+    "dur": 1920,
+    "midi": 52,
+    "velocity": 69,
+    "start_s": 2.999349,
+    "end_s": 5.461589
+   },
+   {
+    "tick": 2160,
+    "dur": 960,
+    "midi": 59,
+    "velocity": 55,
+    "start_s": 3.311198,
+    "end_s": 4.551432
+   },
+   {
+    "tick": 2400,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 66,
+    "start_s": 3.63151,
+    "end_s": 4.233724
+   },
+   {
+    "tick": 2640,
+    "dur": 960,
+    "midi": 67,
+    "velocity": 61,
+    "start_s": 3.932292,
+    "end_s": 5.179688
+   },
+   {
+    "tick": 2880,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 67,
+    "start_s": 4.24349,
+    "end_s": 4.854818
+   },
+   {
+    "tick": 3120,
+    "dur": 720,
+    "midi": 59,
+    "velocity": 48,
+    "start_s": 4.561198,
+    "end_s": 5.46224
+   },
+   {
+    "tick": 3360,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 61,
+    "start_s": 4.864583,
+    "end_s": 5.457682
+   },
+   {
+    "tick": 3600,
+    "dur": 240,
+    "midi": 67,
+    "velocity": 60,
+    "start_s": 5.189453,
+    "end_s": 5.458984
+   },
+   {
+    "tick": 3840,
+    "dur": 1920,
+    "midi": 48,
+    "velocity": 65,
+    "start_s": 5.498047,
+    "end_s": 7.957682
+   },
+   {
+    "tick": 4080,
+    "dur": 960,
+    "midi": 60,
+    "velocity": 59,
+    "start_s": 5.810547,
+    "end_s": 7.058594
+   },
+   {
+    "tick": 4320,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 61,
+    "start_s": 6.120443,
+    "end_s": 6.742188
+   },
+   {
+    "tick": 4560,
+    "dur": 960,
+    "midi": 67,
+    "velocity": 48,
+    "start_s": 6.429688,
+    "end_s": 7.685547
+   },
+   {
+    "tick": 4800,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 61,
+    "start_s": 6.751953,
+    "end_s": 7.376302
+   },
+   {
+    "tick": 5040,
+    "dur": 720,
+    "midi": 60,
+    "velocity": 57,
+    "start_s": 7.068359,
+    "end_s": 7.960286
+   },
+   {
+    "tick": 5280,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 68,
+    "start_s": 7.386068,
+    "end_s": 7.96224
+   },
+   {
+    "tick": 5520,
+    "dur": 240,
+    "midi": 67,
+    "velocity": 52,
+    "start_s": 7.695312,
+    "end_s": 7.957031
+   },
+   {
+    "tick": 5760,
+    "dur": 1920,
+    "midi": 50,
+    "velocity": 59,
+    "start_s": 7.996094,
+    "end_s": 10.463542
+   },
+   {
+    "tick": 6000,
+    "dur": 960,
+    "midi": 57,
+    "velocity": 56,
+    "start_s": 8.309896,
+    "end_s": 9.547526
+   },
+   {
+    "tick": 6240,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 72,
+    "start_s": 8.63151,
+    "end_s": 9.239583
+   },
+   {
+    "tick": 6480,
+    "dur": 960,
+    "midi": 66,
+    "velocity": 65,
+    "start_s": 8.938151,
+    "end_s": 10.177083
+   },
+   {
+    "tick": 6720,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 65,
+    "start_s": 9.249349,
+    "end_s": 9.863281
+   },
+   {
+    "tick": 6960,
+    "dur": 720,
+    "midi": 57,
+    "velocity": 54,
+    "start_s": 9.557292,
+    "end_s": 10.460938
+   },
+   {
+    "tick": 7200,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 64,
+    "start_s": 9.873047,
+    "end_s": 10.46224
+   },
+   {
+    "tick": 7440,
+    "dur": 240,
+    "midi": 66,
+    "velocity": 61,
+    "start_s": 10.186849,
+    "end_s": 10.46224
+   },
+   {
+    "tick": 7680,
+    "dur": 1800,
+    "midi": 43,
+    "velocity": 71,
+    "start_s": 10.5,
+    "end_s": 12.852214
+   },
+   {
+    "tick": 7680,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 67,
+    "start_s": 10.498698,
+    "end_s": 11.125651
+   },
+   {
+    "tick": 7680,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 66,
+    "start_s": 10.501953,
+    "end_s": 11.128255
+   },
+   {
+    "tick": 7680,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 63,
+    "start_s": 10.495443,
+    "end_s": 11.123698
+   },
+   {
+    "tick": 8400,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 63,
+    "start_s": 11.444661,
+    "end_s": 12.063151
+   },
+   {
+    "tick": 8400,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 67,
+    "start_s": 11.435547,
+    "end_s": 12.064453
+   },
+   {
+    "tick": 8400,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 60,
+    "start_s": 11.429688,
+    "end_s": 12.061849
+   },
+   {
+    "tick": 9120,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 68,
+    "start_s": 12.380859,
+    "end_s": 12.938802
+   },
+   {
+    "tick": 9120,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 57,
+    "start_s": 12.373047,
+    "end_s": 12.938802
+   },
+   {
+    "tick": 9120,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 65,
+    "start_s": 12.378906,
+    "end_s": 12.936198
+   },
+   {
+    "tick": 9600,
+    "dur": 1800,
+    "midi": 52,
+    "velocity": 67,
+    "start_s": 12.998047,
+    "end_s": 15.358073
+   },
+   {
+    "tick": 9600,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 67,
+    "start_s": 13.001302,
+    "end_s": 13.621745
+   },
+   {
+    "tick": 9600,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 64,
+    "start_s": 13.007812,
+    "end_s": 13.626302
+   },
+   {
+    "tick": 9600,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 62,
+    "start_s": 12.997396,
+    "end_s": 13.624349
+   },
+   {
+    "tick": 10320,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 63,
+    "start_s": 13.933594,
+    "end_s": 14.559896
+   },
+   {
+    "tick": 10320,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 63,
+    "start_s": 13.935547,
+    "end_s": 14.5625
+   },
+   {
+    "tick": 10320,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 60,
+    "start_s": 13.934896,
+    "end_s": 14.559896
+   },
+   {
+    "tick": 11040,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 68,
+    "start_s": 14.86849,
+    "end_s": 15.435547
+   },
+   {
+    "tick": 11040,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 67,
+    "start_s": 14.867188,
+    "end_s": 15.438151
+   },
+   {
+    "tick": 11040,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 63,
+    "start_s": 14.877604,
+    "end_s": 15.435547
+   },
+   {
+    "tick": 11520,
+    "dur": 1800,
+    "midi": 48,
+    "velocity": 66,
+    "start_s": 15.503255,
+    "end_s": 17.854167
+   },
+   {
+    "tick": 11520,
+    "dur": 480,
+    "midi": 60,
+    "velocity": 70,
+    "start_s": 15.500651,
+    "end_s": 16.125651
+   },
+   {
+    "tick": 11520,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 66,
+    "start_s": 15.501302,
+    "end_s": 16.127604
+   },
+   {
+    "tick": 11520,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 67,
+    "start_s": 15.498698,
+    "end_s": 16.125651
+   },
+   {
+    "tick": 12240,
+    "dur": 480,
+    "midi": 60,
+    "velocity": 72,
+    "start_s": 16.438151,
+    "end_s": 17.061198
+   },
+   {
+    "tick": 12240,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 66,
+    "start_s": 16.433594,
+    "end_s": 17.065755
+   },
+   {
+    "tick": 12240,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 61,
+    "start_s": 16.440755,
+    "end_s": 17.063802
+   },
+   {
+    "tick": 12960,
+    "dur": 480,
+    "midi": 60,
+    "velocity": 65,
+    "start_s": 17.373698,
+    "end_s": 17.936849
+   },
+   {
+    "tick": 12960,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 66,
+    "start_s": 17.380859,
+    "end_s": 17.935547
+   },
+   {
+    "tick": 12960,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 71,
+    "start_s": 17.380208,
+    "end_s": 17.9375
+   },
+   {
+    "tick": 13440,
+    "dur": 1800,
+    "midi": 50,
+    "velocity": 66,
+    "start_s": 17.999349,
+    "end_s": 20.357422
+   },
+   {
+    "tick": 13440,
+    "dur": 480,
+    "midi": 57,
+    "velocity": 65,
+    "start_s": 17.997396,
+    "end_s": 18.622396
+   },
+   {
+    "tick": 13440,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 56,
+    "start_s": 18.0,
+    "end_s": 18.625651
+   },
+   {
+    "tick": 13440,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 69,
+    "start_s": 17.992188,
+    "end_s": 18.621745
+   },
+   {
+    "tick": 14160,
+    "dur": 480,
+    "midi": 57,
+    "velocity": 59,
+    "start_s": 18.936198,
+    "end_s": 19.561849
+   },
+   {
+    "tick": 14160,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 71,
+    "start_s": 18.936849,
+    "end_s": 19.563151
+   },
+   {
+    "tick": 14160,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 67,
+    "start_s": 18.942708,
+    "end_s": 19.566406
+   },
+   {
+    "tick": 14880,
+    "dur": 480,
+    "midi": 57,
+    "velocity": 62,
+    "start_s": 19.870443,
+    "end_s": 20.434896
+   },
+   {
+    "tick": 14880,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 64,
+    "start_s": 19.873047,
+    "end_s": 20.436198
+   },
+   {
+    "tick": 14880,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 70,
+    "start_s": 19.873698,
+    "end_s": 20.438802
+   },
+   {
+    "tick": 15360,
+    "dur": 1800,
+    "midi": 43,
+    "velocity": 71,
+    "start_s": 20.496094,
+    "end_s": 22.85612
+   },
+   {
+    "tick": 15360,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 66,
+    "start_s": 20.495443,
+    "end_s": 21.121745
+   },
+   {
+    "tick": 15360,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 64,
+    "start_s": 20.499349,
+    "end_s": 21.121745
+   },
+   {
+    "tick": 15360,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 65,
+    "start_s": 20.505859,
+    "end_s": 21.126302
+   },
+   {
+    "tick": 16080,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 70,
+    "start_s": 21.446615,
+    "end_s": 22.059245
+   },
+   {
+    "tick": 16080,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 70,
+    "start_s": 21.4375,
+    "end_s": 22.061849
+   },
+   {
+    "tick": 16080,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 66,
+    "start_s": 21.435547,
+    "end_s": 22.061198
+   },
+   {
+    "tick": 16800,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 71,
+    "start_s": 22.373047,
+    "end_s": 22.9375
+   },
+   {
+    "tick": 16800,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 65,
+    "start_s": 22.376302,
+    "end_s": 22.940104
+   },
+   {
+    "tick": 16800,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 69,
+    "start_s": 22.372396,
+    "end_s": 22.934896
+   },
+   {
+    "tick": 17280,
+    "dur": 1800,
+    "midi": 52,
+    "velocity": 72,
+    "start_s": 22.991536,
+    "end_s": 25.352214
+   },
+   {
+    "tick": 17280,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 60,
+    "start_s": 23.004557,
+    "end_s": 23.623047
+   },
+   {
+    "tick": 17280,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 64,
+    "start_s": 22.998047,
+    "end_s": 23.627604
+   },
+   {
+    "tick": 17280,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 65,
+    "start_s": 23.000651,
+    "end_s": 23.622396
+   },
+   {
+    "tick": 18000,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 71,
+    "start_s": 23.940104,
+    "end_s": 24.5625
+   },
+   {
+    "tick": 18000,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 67,
+    "start_s": 23.936198,
+    "end_s": 24.561198
+   },
+   {
+    "tick": 18000,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 61,
+    "start_s": 23.944661,
+    "end_s": 24.564453
+   },
+   {
+    "tick": 18720,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 61,
+    "start_s": 24.873698,
+    "end_s": 25.440104
+   },
+   {
+    "tick": 18720,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 71,
+    "start_s": 24.871094,
+    "end_s": 25.434245
+   },
+   {
+    "tick": 18720,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 57,
+    "start_s": 24.869141,
+    "end_s": 25.440104
+   },
+   {
+    "tick": 19200,
+    "dur": 1800,
+    "midi": 48,
+    "velocity": 71,
+    "start_s": 25.505859,
+    "end_s": 27.852865
+   },
+   {
+    "tick": 19200,
+    "dur": 480,
+    "midi": 60,
+    "velocity": 72,
+    "start_s": 25.503255,
+    "end_s": 26.123047
+   },
+   {
+    "tick": 19200,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 69,
+    "start_s": 25.505208,
+    "end_s": 26.129557
+   },
+   {
+    "tick": 19200,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 66,
+    "start_s": 25.505208,
+    "end_s": 26.128906
+   },
+   {
+    "tick": 19920,
+    "dur": 480,
+    "midi": 60,
+    "velocity": 65,
+    "start_s": 26.4375,
+    "end_s": 27.063802
+   },
+   {
+    "tick": 19920,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 67,
+    "start_s": 26.445964,
+    "end_s": 27.063802
+   },
+   {
+    "tick": 19920,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 64,
+    "start_s": 26.434896,
+    "end_s": 27.0625
+   },
+   {
+    "tick": 20640,
+    "dur": 480,
+    "midi": 60,
+    "velocity": 65,
+    "start_s": 27.379557,
+    "end_s": 27.939453
+   },
+   {
+    "tick": 20640,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 69,
+    "start_s": 27.373047,
+    "end_s": 27.936849
+   },
+   {
+    "tick": 20640,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 59,
+    "start_s": 27.375,
+    "end_s": 27.936849
+   },
+   {
+    "tick": 21120,
+    "dur": 1800,
+    "midi": 50,
+    "velocity": 75,
+    "start_s": 27.998698,
+    "end_s": 30.355469
+   },
+   {
+    "tick": 21120,
+    "dur": 480,
+    "midi": 57,
+    "velocity": 68,
+    "start_s": 27.994792,
+    "end_s": 28.626302
+   },
+   {
+    "tick": 21120,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 65,
+    "start_s": 28.004557,
+    "end_s": 28.624349
+   },
+   {
+    "tick": 21120,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 63,
+    "start_s": 27.994141,
+    "end_s": 28.622396
+   },
+   {
+    "tick": 21840,
+    "dur": 480,
+    "midi": 57,
+    "velocity": 67,
+    "start_s": 28.939453,
+    "end_s": 29.561198
+   },
+   {
+    "tick": 21840,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 63,
+    "start_s": 28.936198,
+    "end_s": 29.563802
+   },
+   {
+    "tick": 21840,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 71,
+    "start_s": 28.942057,
+    "end_s": 29.565755
+   },
+   {
+    "tick": 22560,
+    "dur": 480,
+    "midi": 57,
+    "velocity": 73,
+    "start_s": 29.876302,
+    "end_s": 30.438151
+   },
+   {
+    "tick": 22560,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 73,
+    "start_s": 29.882161,
+    "end_s": 30.4375
+   },
+   {
+    "tick": 22560,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 61,
+    "start_s": 29.879557,
+    "end_s": 30.436849
+   },
+   {
+    "tick": 23040,
+    "dur": 960,
+    "midi": 36,
+    "velocity": 72,
+    "start_s": 30.501953,
+    "end_s": 31.688151
+   },
+   {
+    "tick": 23040,
+    "dur": 960,
+    "midi": 48,
+    "velocity": 83,
+    "start_s": 30.492839,
+    "end_s": 31.685547
+   },
+   {
+    "tick": 23040,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 73,
+    "start_s": 30.505208,
+    "end_s": 31.060547
+   },
+   {
+    "tick": 23040,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 80,
+    "start_s": 30.497396,
+    "end_s": 31.065104
+   },
+   {
+    "tick": 23040,
+    "dur": 480,
+    "midi": 72,
+    "velocity": 74,
+    "start_s": 30.509766,
+    "end_s": 31.066406
+   },
+   {
+    "tick": 23520,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 75,
+    "start_s": 31.121745,
+    "end_s": 31.683594
+   },
+   {
+    "tick": 23520,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 67,
+    "start_s": 31.125,
+    "end_s": 31.688151
+   },
+   {
+    "tick": 23520,
+    "dur": 480,
+    "midi": 72,
+    "velocity": 79,
+    "start_s": 31.128906,
+    "end_s": 31.684245
+   },
+   {
+    "tick": 24000,
+    "dur": 960,
+    "midi": 36,
+    "velocity": 83,
+    "start_s": 31.75651,
+    "end_s": 32.941406
+   },
+   {
+    "tick": 24000,
+    "dur": 960,
+    "midi": 48,
+    "velocity": 78,
+    "start_s": 31.745443,
+    "end_s": 32.939453
+   },
+   {
+    "tick": 24000,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 77,
+    "start_s": 31.751302,
+    "end_s": 32.314453
+   },
+   {
+    "tick": 24000,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 71,
+    "start_s": 31.753906,
+    "end_s": 32.311849
+   },
+   {
+    "tick": 24000,
+    "dur": 480,
+    "midi": 72,
+    "velocity": 74,
+    "start_s": 31.751302,
+    "end_s": 32.313151
+   },
+   {
+    "tick": 24480,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 78,
+    "start_s": 32.374349,
+    "end_s": 32.941406
+   },
+   {
+    "tick": 24480,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 62,
+    "start_s": 32.375,
+    "end_s": 32.936198
+   },
+   {
+    "tick": 24480,
+    "dur": 480,
+    "midi": 72,
+    "velocity": 70,
+    "start_s": 32.376302,
+    "end_s": 32.941406
+   },
+   {
+    "tick": 24960,
+    "dur": 960,
+    "midi": 31,
+    "velocity": 77,
+    "start_s": 33.002604,
+    "end_s": 34.184245
+   },
+   {
+    "tick": 24960,
+    "dur": 960,
+    "midi": 43,
+    "velocity": 83,
+    "start_s": 33.004557,
+    "end_s": 34.188151
+   },
+   {
+    "tick": 24960,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 77,
+    "start_s": 33.005859,
+    "end_s": 33.5625
+   },
+   {
+    "tick": 24960,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 84,
+    "start_s": 32.999349,
+    "end_s": 33.558594
+   },
+   {
+    "tick": 24960,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 75,
+    "start_s": 32.994141,
+    "end_s": 33.564453
+   },
+   {
+    "tick": 25440,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 71,
+    "start_s": 33.630208,
+    "end_s": 34.183594
+   },
+   {
+    "tick": 25440,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 74,
+    "start_s": 33.622396,
+    "end_s": 34.1875
+   },
+   {
+    "tick": 25440,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 67,
+    "start_s": 33.622396,
+    "end_s": 34.189453
+   },
+   {
+    "tick": 25920,
+    "dur": 960,
+    "midi": 31,
+    "velocity": 83,
+    "start_s": 34.246745,
+    "end_s": 35.436198
+   },
+   {
+    "tick": 25920,
+    "dur": 960,
+    "midi": 43,
+    "velocity": 81,
+    "start_s": 34.251953,
+    "end_s": 35.436849
+   },
+   {
+    "tick": 25920,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 72,
+    "start_s": 34.248047,
+    "end_s": 34.810547
+   },
+   {
+    "tick": 25920,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 70,
+    "start_s": 34.248698,
+    "end_s": 34.811849
+   },
+   {
+    "tick": 25920,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 73,
+    "start_s": 34.253255,
+    "end_s": 34.811198
+   },
+   {
+    "tick": 26400,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 72,
+    "start_s": 34.878906,
+    "end_s": 35.438802
+   },
+   {
+    "tick": 26400,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 69,
+    "start_s": 34.872396,
+    "end_s": 35.438151
+   },
+   {
+    "tick": 26400,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 70,
+    "start_s": 34.877604,
+    "end_s": 35.438151
+   },
+   {
+    "tick": 26880,
+    "dur": 960,
+    "midi": 38,
+    "velocity": 80,
+    "start_s": 35.503906,
+    "end_s": 36.688802
+   },
+   {
+    "tick": 26880,
+    "dur": 960,
+    "midi": 50,
+    "velocity": 77,
+    "start_s": 35.501302,
+    "end_s": 36.6875
+   },
+   {
+    "tick": 26880,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 77,
+    "start_s": 35.498698,
+    "end_s": 36.064453
+   },
+   {
+    "tick": 26880,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 79,
+    "start_s": 35.495443,
+    "end_s": 36.067057
+   },
+   {
+    "tick": 26880,
+    "dur": 480,
+    "midi": 69,
+    "velocity": 82,
+    "start_s": 35.49349,
+    "end_s": 36.0625
+   },
+   {
+    "tick": 27360,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 74,
+    "start_s": 36.132161,
+    "end_s": 36.688151
+   },
+   {
+    "tick": 27360,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 69,
+    "start_s": 36.123047,
+    "end_s": 36.688151
+   },
+   {
+    "tick": 27360,
+    "dur": 480,
+    "midi": 69,
+    "velocity": 69,
+    "start_s": 36.127604,
+    "end_s": 36.685547
+   },
+   {
+    "tick": 27840,
+    "dur": 960,
+    "midi": 38,
+    "velocity": 86,
+    "start_s": 36.748698,
+    "end_s": 37.933594
+   },
+   {
+    "tick": 27840,
+    "dur": 960,
+    "midi": 50,
+    "velocity": 79,
+    "start_s": 36.751302,
+    "end_s": 37.938802
+   },
+   {
+    "tick": 27840,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 69,
+    "start_s": 36.751953,
+    "end_s": 37.311849
+   },
+   {
+    "tick": 27840,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 74,
+    "start_s": 36.755859,
+    "end_s": 37.313802
+   },
+   {
+    "tick": 27840,
+    "dur": 480,
+    "midi": 69,
+    "velocity": 75,
+    "start_s": 36.748047,
+    "end_s": 37.315104
+   },
+   {
+    "tick": 28320,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 80,
+    "start_s": 37.373047,
+    "end_s": 37.9375
+   },
+   {
+    "tick": 28320,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 71,
+    "start_s": 37.371745,
+    "end_s": 37.936198
+   },
+   {
+    "tick": 28320,
+    "dur": 480,
+    "midi": 69,
+    "velocity": 73,
+    "start_s": 37.373698,
+    "end_s": 37.938802
+   },
+   {
+    "tick": 28800,
+    "dur": 960,
+    "midi": 40,
+    "velocity": 79,
+    "start_s": 38.001953,
+    "end_s": 39.189453
+   },
+   {
+    "tick": 28800,
+    "dur": 960,
+    "midi": 52,
+    "velocity": 72,
+    "start_s": 37.996094,
+    "end_s": 39.184245
+   },
+   {
+    "tick": 28800,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 78,
+    "start_s": 37.997396,
+    "end_s": 38.560547
+   },
+   {
+    "tick": 28800,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 88,
+    "start_s": 38.001953,
+    "end_s": 38.561198
+   },
+   {
+    "tick": 28800,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 83,
+    "start_s": 38.003255,
+    "end_s": 38.560547
+   },
+   {
+    "tick": 29280,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 72,
+    "start_s": 38.619141,
+    "end_s": 39.189453
+   },
+   {
+    "tick": 29280,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 80,
+    "start_s": 38.628255,
+    "end_s": 39.186849
+   },
+   {
+    "tick": 29280,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 68,
+    "start_s": 38.622396,
+    "end_s": 39.188802
+   },
+   {
+    "tick": 29760,
+    "dur": 960,
+    "midi": 40,
+    "velocity": 78,
+    "start_s": 39.259115,
+    "end_s": 40.438802
+   },
+   {
+    "tick": 29760,
+    "dur": 960,
+    "midi": 52,
+    "velocity": 82,
+    "start_s": 39.244792,
+    "end_s": 40.438151
+   },
+   {
+    "tick": 29760,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 71,
+    "start_s": 39.253906,
+    "end_s": 39.815755
+   },
+   {
+    "tick": 29760,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 71,
+    "start_s": 39.25,
+    "end_s": 39.813802
+   },
+   {
+    "tick": 29760,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 67,
+    "start_s": 39.259766,
+    "end_s": 39.810547
+   },
+   {
+    "tick": 30240,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 69,
+    "start_s": 39.869792,
+    "end_s": 40.440104
+   },
+   {
+    "tick": 30240,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 77,
+    "start_s": 39.86849,
+    "end_s": 40.436198
+   },
+   {
+    "tick": 30240,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 69,
+    "start_s": 39.879557,
+    "end_s": 40.438802
+   },
+   {
+    "tick": 30720,
+    "dur": 960,
+    "midi": 36,
+    "velocity": 87,
+    "start_s": 40.496094,
+    "end_s": 41.686849
+   },
+   {
+    "tick": 30720,
+    "dur": 960,
+    "midi": 48,
+    "velocity": 76,
+    "start_s": 40.498047,
+    "end_s": 41.686849
+   },
+   {
+    "tick": 30720,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 85,
+    "start_s": 40.507161,
+    "end_s": 41.0625
+   },
+   {
+    "tick": 30720,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 80,
+    "start_s": 40.492188,
+    "end_s": 41.065755
+   },
+   {
+    "tick": 30720,
+    "dur": 480,
+    "midi": 72,
+    "velocity": 85,
+    "start_s": 40.5,
+    "end_s": 41.067057
+   },
+   {
+    "tick": 31200,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 76,
+    "start_s": 41.132812,
+    "end_s": 41.686198
+   },
+   {
+    "tick": 31200,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 69,
+    "start_s": 41.128255,
+    "end_s": 41.686198
+   },
+   {
+    "tick": 31200,
+    "dur": 480,
+    "midi": 72,
+    "velocity": 68,
+    "start_s": 41.121094,
+    "end_s": 41.6875
+   },
+   {
+    "tick": 31680,
+    "dur": 960,
+    "midi": 36,
+    "velocity": 75,
+    "start_s": 41.753906,
+    "end_s": 42.940104
+   },
+   {
+    "tick": 31680,
+    "dur": 960,
+    "midi": 48,
+    "velocity": 85,
+    "start_s": 41.746745,
+    "end_s": 42.939453
+   },
+   {
+    "tick": 31680,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 71,
+    "start_s": 41.753906,
+    "end_s": 42.311849
+   },
+   {
+    "tick": 31680,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 68,
+    "start_s": 41.747396,
+    "end_s": 42.315104
+   },
+   {
+    "tick": 31680,
+    "dur": 480,
+    "midi": 72,
+    "velocity": 69,
+    "start_s": 41.75,
+    "end_s": 42.314453
+   },
+   {
+    "tick": 32160,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 70,
+    "start_s": 42.375651,
+    "end_s": 42.9375
+   },
+   {
+    "tick": 32160,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 69,
+    "start_s": 42.378255,
+    "end_s": 42.932943
+   },
+   {
+    "tick": 32160,
+    "dur": 480,
+    "midi": 72,
+    "velocity": 75,
+    "start_s": 42.365885,
+    "end_s": 42.934896
+   },
+   {
+    "tick": 32640,
+    "dur": 960,
+    "midi": 31,
+    "velocity": 76,
+    "start_s": 43.003906,
+    "end_s": 44.190104
+   },
+   {
+    "tick": 32640,
+    "dur": 960,
+    "midi": 43,
+    "velocity": 79,
+    "start_s": 42.992188,
+    "end_s": 44.188802
+   },
+   {
+    "tick": 32640,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 74,
+    "start_s": 42.994792,
+    "end_s": 43.563151
+   },
+   {
+    "tick": 32640,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 79,
+    "start_s": 42.996094,
+    "end_s": 43.564453
+   },
+   {
+    "tick": 32640,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 83,
+    "start_s": 43.003906,
+    "end_s": 43.564453
+   },
+   {
+    "tick": 33120,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 74,
+    "start_s": 43.632161,
+    "end_s": 44.188802
+   },
+   {
+    "tick": 33120,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 76,
+    "start_s": 43.623047,
+    "end_s": 44.184896
+   },
+   {
+    "tick": 33120,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 71,
+    "start_s": 43.625,
+    "end_s": 44.186198
+   },
+   {
+    "tick": 33600,
+    "dur": 960,
+    "midi": 31,
+    "velocity": 79,
+    "start_s": 44.249349,
+    "end_s": 45.438802
+   },
+   {
+    "tick": 33600,
+    "dur": 960,
+    "midi": 43,
+    "velocity": 79,
+    "start_s": 44.249349,
+    "end_s": 45.440104
+   },
+   {
+    "tick": 33600,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 70,
+    "start_s": 44.245443,
+    "end_s": 44.813802
+   },
+   {
+    "tick": 33600,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 70,
+    "start_s": 44.246094,
+    "end_s": 44.815755
+   },
+   {
+    "tick": 33600,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 71,
+    "start_s": 44.250651,
+    "end_s": 44.811198
+   },
+   {
+    "tick": 34080,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 79,
+    "start_s": 44.876953,
+    "end_s": 45.436849
+   },
+   {
+    "tick": 34080,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 74,
+    "start_s": 44.86849,
+    "end_s": 45.440104
+   },
+   {
+    "tick": 34080,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 74,
+    "start_s": 44.874349,
+    "end_s": 45.436849
+   },
+   {
+    "tick": 34560,
+    "dur": 960,
+    "midi": 38,
+    "velocity": 82,
+    "start_s": 45.496745,
+    "end_s": 46.684245
+   },
+   {
+    "tick": 34560,
+    "dur": 960,
+    "midi": 50,
+    "velocity": 76,
+    "start_s": 45.500651,
+    "end_s": 46.689453
+   },
+   {
+    "tick": 34560,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 79,
+    "start_s": 45.496745,
+    "end_s": 46.061198
+   },
+   {
+    "tick": 34560,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 82,
+    "start_s": 45.503906,
+    "end_s": 46.061849
+   },
+   {
+    "tick": 34560,
+    "dur": 480,
+    "midi": 69,
+    "velocity": 83,
+    "start_s": 45.500651,
+    "end_s": 46.057943
+   },
+   {
+    "tick": 34560,
+    "dur": 480,
+    "midi": 72,
+    "velocity": 83,
+    "start_s": 45.502604,
+    "end_s": 46.065104
+   },
+   {
+    "tick": 35040,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 73,
+    "start_s": 46.126302,
+    "end_s": 46.689453
+   },
+   {
+    "tick": 35040,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 72,
+    "start_s": 46.126953,
+    "end_s": 46.689453
+   },
+   {
+    "tick": 35040,
+    "dur": 480,
+    "midi": 69,
+    "velocity": 81,
+    "start_s": 46.130208,
+    "end_s": 46.685547
+   },
+   {
+    "tick": 35040,
+    "dur": 480,
+    "midi": 72,
+    "velocity": 74,
+    "start_s": 46.126302,
+    "end_s": 46.689453
+   },
+   {
+    "tick": 35520,
+    "dur": 960,
+    "midi": 38,
+    "velocity": 80,
+    "start_s": 46.742839,
+    "end_s": 47.938802
+   },
+   {
+    "tick": 35520,
+    "dur": 960,
+    "midi": 50,
+    "velocity": 76,
+    "start_s": 46.751953,
+    "end_s": 47.936198
+   },
+   {
+    "tick": 35520,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 76,
+    "start_s": 46.751302,
+    "end_s": 47.3125
+   },
+   {
+    "tick": 35520,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 74,
+    "start_s": 46.748047,
+    "end_s": 47.313151
+   },
+   {
+    "tick": 35520,
+    "dur": 480,
+    "midi": 69,
+    "velocity": 65,
+    "start_s": 46.747396,
+    "end_s": 47.3125
+   },
+   {
+    "tick": 35520,
+    "dur": 480,
+    "midi": 72,
+    "velocity": 70,
+    "start_s": 46.753255,
+    "end_s": 47.309245
+   },
+   {
+    "tick": 36000,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 73,
+    "start_s": 47.376953,
+    "end_s": 47.9375
+   },
+   {
+    "tick": 36000,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 68,
+    "start_s": 47.371745,
+    "end_s": 47.935547
+   },
+   {
+    "tick": 36000,
+    "dur": 480,
+    "midi": 69,
+    "velocity": 74,
+    "start_s": 47.373698,
+    "end_s": 47.9375
+   },
+   {
+    "tick": 36000,
+    "dur": 480,
+    "midi": 72,
+    "velocity": 70,
+    "start_s": 47.378906,
+    "end_s": 47.935547
+   },
+   {
+    "tick": 36480,
+    "dur": 960,
+    "midi": 40,
+    "velocity": 79,
+    "start_s": 47.999349,
+    "end_s": 49.184896
+   },
+   {
+    "tick": 36480,
+    "dur": 960,
+    "midi": 52,
+    "velocity": 72,
+    "start_s": 48.000651,
+    "end_s": 49.185547
+   },
+   {
+    "tick": 36480,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 81,
+    "start_s": 47.992839,
+    "end_s": 48.5625
+   },
+   {
+    "tick": 36480,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 81,
+    "start_s": 48.00651,
+    "end_s": 48.563151
+   },
+   {
+    "tick": 36480,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 77,
+    "start_s": 48.00651,
+    "end_s": 48.563802
+   },
+   {
+    "tick": 36960,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 71,
+    "start_s": 48.624349,
+    "end_s": 49.189453
+   },
+   {
+    "tick": 36960,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 69,
+    "start_s": 48.621094,
+    "end_s": 49.191406
+   },
+   {
+    "tick": 36960,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 70,
+    "start_s": 48.626953,
+    "end_s": 49.188802
+   },
+   {
+    "tick": 37440,
+    "dur": 960,
+    "midi": 40,
+    "velocity": 77,
+    "start_s": 49.254557,
+    "end_s": 50.438151
+   },
+   {
+    "tick": 37440,
+    "dur": 960,
+    "midi": 52,
+    "velocity": 80,
+    "start_s": 49.247396,
+    "end_s": 50.440104
+   },
+   {
+    "tick": 37440,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 69,
+    "start_s": 49.244141,
+    "end_s": 49.8125
+   },
+   {
+    "tick": 37440,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 71,
+    "start_s": 49.253906,
+    "end_s": 49.8125
+   },
+   {
+    "tick": 37440,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 76,
+    "start_s": 49.253255,
+    "end_s": 49.811849
+   },
+   {
+    "tick": 37920,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 70,
+    "start_s": 49.876302,
+    "end_s": 50.436198
+   },
+   {
+    "tick": 37920,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 71,
+    "start_s": 49.871745,
+    "end_s": 50.434245
+   },
+   {
+    "tick": 37920,
+    "dur": 480,
+    "midi": 71,
+    "velocity": 75,
+    "start_s": 49.867188,
+    "end_s": 50.440104
+   },
+   {
+    "tick": 38400,
+    "dur": 1920,
+    "midi": 48,
+    "velocity": 67,
+    "start_s": 50.498047,
+    "end_s": 52.95638
+   },
+   {
+    "tick": 38640,
+    "dur": 960,
+    "midi": 59,
+    "velocity": 51,
+    "start_s": 50.817057,
+    "end_s": 52.059245
+   },
+   {
+    "tick": 38880,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 65,
+    "start_s": 51.121094,
+    "end_s": 51.74349
+   },
+   {
+    "tick": 39120,
+    "dur": 960,
+    "midi": 67,
+    "velocity": 54,
+    "start_s": 51.436849,
+    "end_s": 52.675781
+   },
+   {
+    "tick": 39360,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 58,
+    "start_s": 51.753255,
+    "end_s": 52.369141
+   },
+   {
+    "tick": 39600,
+    "dur": 720,
+    "midi": 59,
+    "velocity": 67,
+    "start_s": 52.06901,
+    "end_s": 52.958984
+   },
+   {
+    "tick": 39840,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 57,
+    "start_s": 52.378906,
+    "end_s": 52.963542
+   },
+   {
+    "tick": 40080,
+    "dur": 240,
+    "midi": 67,
+    "velocity": 63,
+    "start_s": 52.685547,
+    "end_s": 52.960938
+   },
+   {
+    "tick": 40320,
+    "dur": 1920,
+    "midi": 31,
+    "velocity": 85,
+    "start_s": 53.004557,
+    "end_s": 55.480469
+   },
+   {
+    "tick": 40320,
+    "dur": 1920,
+    "midi": 43,
+    "velocity": 84,
+    "start_s": 52.998047,
+    "end_s": 55.480469
+   },
+   {
+    "tick": 40320,
+    "dur": 1920,
+    "midi": 59,
+    "velocity": 80,
+    "start_s": 52.995443,
+    "end_s": 55.480469
+   },
+   {
+    "tick": 40320,
+    "dur": 1920,
+    "midi": 62,
+    "velocity": 80,
+    "start_s": 52.999349,
+    "end_s": 55.479167
+   },
+   {
+    "tick": 40320,
+    "dur": 1920,
+    "midi": 67,
+    "velocity": 75,
+    "start_s": 52.996745,
+    "end_s": 55.48112
+   }
+  ],
+  "guitar": [
+   {
+    "tick": 23040,
+    "dur": 480,
+    "midi": 48,
+    "velocity": 91,
+    "start_s": 30.501302,
+    "end_s": 31.110026
+   },
+   {
+    "tick": 23040,
+    "dur": 480,
+    "midi": 52,
+    "velocity": 81,
+    "start_s": 30.51237,
+    "end_s": 31.125
+   },
+   {
+    "tick": 23040,
+    "dur": 480,
+    "midi": 55,
+    "velocity": 93,
+    "start_s": 30.51888,
+    "end_s": 31.132161
+   },
+   {
+    "tick": 23040,
+    "dur": 480,
+    "midi": 60,
+    "velocity": 82,
+    "start_s": 30.529948,
+    "end_s": 31.139974
+   },
+   {
+    "tick": 23040,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 80,
+    "start_s": 30.539062,
+    "end_s": 31.147135
+   },
+   {
+    "tick": 23520,
+    "dur": 960,
+    "midi": 48,
+    "velocity": 90,
+    "start_s": 31.125,
+    "end_s": 32.367839
+   },
+   {
+    "tick": 23520,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 85,
+    "start_s": 31.139974,
+    "end_s": 31.442708
+   },
+   {
+    "tick": 23520,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 76,
+    "start_s": 31.147135,
+    "end_s": 31.432943
+   },
+   {
+    "tick": 23520,
+    "dur": 240,
+    "midi": 60,
+    "velocity": 79,
+    "start_s": 31.154948,
+    "end_s": 31.42513
+   },
+   {
+    "tick": 23520,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 78,
+    "start_s": 31.162109,
+    "end_s": 31.41862
+   },
+   {
+    "tick": 23760,
+    "dur": 480,
+    "midi": 52,
+    "velocity": 59,
+    "start_s": 31.457682,
+    "end_s": 32.070312
+   },
+   {
+    "tick": 23760,
+    "dur": 480,
+    "midi": 55,
+    "velocity": 58,
+    "start_s": 31.447917,
+    "end_s": 32.063151
+   },
+   {
+    "tick": 23760,
+    "dur": 480,
+    "midi": 60,
+    "velocity": 62,
+    "start_s": 31.440104,
+    "end_s": 32.053385
+   },
+   {
+    "tick": 23760,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 70,
+    "start_s": 31.433594,
+    "end_s": 32.05013
+   },
+   {
+    "tick": 24240,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 54,
+    "start_s": 32.085286,
+    "end_s": 32.373698
+   },
+   {
+    "tick": 24240,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 58,
+    "start_s": 32.078125,
+    "end_s": 32.386068
+   },
+   {
+    "tick": 24240,
+    "dur": 240,
+    "midi": 60,
+    "velocity": 66,
+    "start_s": 32.068359,
+    "end_s": 32.39388
+   },
+   {
+    "tick": 24240,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 68,
+    "start_s": 32.065104,
+    "end_s": 32.404948
+   },
+   {
+    "tick": 24480,
+    "dur": 480,
+    "midi": 48,
+    "velocity": 84,
+    "start_s": 32.382812,
+    "end_s": 32.970052
+   },
+   {
+    "tick": 24480,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 80,
+    "start_s": 32.388672,
+    "end_s": 32.695964
+   },
+   {
+    "tick": 24480,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 79,
+    "start_s": 32.401042,
+    "end_s": 32.6875
+   },
+   {
+    "tick": 24480,
+    "dur": 240,
+    "midi": 60,
+    "velocity": 79,
+    "start_s": 32.408854,
+    "end_s": 32.678385
+   },
+   {
+    "tick": 24480,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 78,
+    "start_s": 32.419922,
+    "end_s": 32.675781
+   },
+   {
+    "tick": 24720,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 53,
+    "start_s": 32.710938,
+    "end_s": 32.970052
+   },
+   {
+    "tick": 24720,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 62,
+    "start_s": 32.702474,
+    "end_s": 32.970052
+   },
+   {
+    "tick": 24720,
+    "dur": 240,
+    "midi": 60,
+    "velocity": 60,
+    "start_s": 32.693359,
+    "end_s": 32.970052
+   },
+   {
+    "tick": 24720,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 69,
+    "start_s": 32.690755,
+    "end_s": 32.970052
+   },
+   {
+    "tick": 24960,
+    "dur": 480,
+    "midi": 43,
+    "velocity": 91,
+    "start_s": 33.005208,
+    "end_s": 33.613281
+   },
+   {
+    "tick": 24960,
+    "dur": 480,
+    "midi": 47,
+    "velocity": 88,
+    "start_s": 33.016927,
+    "end_s": 33.623698
+   },
+   {
+    "tick": 24960,
+    "dur": 480,
+    "midi": 50,
+    "velocity": 88,
+    "start_s": 33.02474,
+    "end_s": 33.635417
+   },
+   {
+    "tick": 24960,
+    "dur": 480,
+    "midi": 55,
+    "velocity": 85,
+    "start_s": 33.033203,
+    "end_s": 33.642578
+   },
+   {
+    "tick": 24960,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 85,
+    "start_s": 33.042969,
+    "end_s": 33.650391
+   },
+   {
+    "tick": 24960,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 85,
+    "start_s": 33.05013,
+    "end_s": 33.658203
+   },
+   {
+    "tick": 25440,
+    "dur": 960,
+    "midi": 43,
+    "velocity": 83,
+    "start_s": 33.628255,
+    "end_s": 34.863932
+   },
+   {
+    "tick": 25440,
+    "dur": 960,
+    "midi": 47,
+    "velocity": 82,
+    "start_s": 33.638672,
+    "end_s": 34.872396
+   },
+   {
+    "tick": 25440,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 78,
+    "start_s": 33.650391,
+    "end_s": 33.952474
+   },
+   {
+    "tick": 25440,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 77,
+    "start_s": 33.657552,
+    "end_s": 33.945312
+   },
+   {
+    "tick": 25440,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 74,
+    "start_s": 33.665365,
+    "end_s": 33.938802
+   },
+   {
+    "tick": 25440,
+    "dur": 240,
+    "midi": 67,
+    "velocity": 73,
+    "start_s": 33.673177,
+    "end_s": 33.927734
+   },
+   {
+    "tick": 25680,
+    "dur": 480,
+    "midi": 50,
+    "velocity": 53,
+    "start_s": 33.967448,
+    "end_s": 34.571615
+   },
+   {
+    "tick": 25680,
+    "dur": 480,
+    "midi": 55,
+    "velocity": 62,
+    "start_s": 33.960286,
+    "end_s": 34.570964
+   },
+   {
+    "tick": 25680,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 68,
+    "start_s": 33.953776,
+    "end_s": 34.558594
+   },
+   {
+    "tick": 25680,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 71,
+    "start_s": 33.942708,
+    "end_s": 34.553385
+   },
+   {
+    "tick": 26160,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 57,
+    "start_s": 34.586589,
+    "end_s": 34.878906
+   },
+   {
+    "tick": 26160,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 62,
+    "start_s": 34.585938,
+    "end_s": 34.886719
+   },
+   {
+    "tick": 26160,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 64,
+    "start_s": 34.573568,
+    "end_s": 34.89974
+   },
+   {
+    "tick": 26160,
+    "dur": 240,
+    "midi": 67,
+    "velocity": 65,
+    "start_s": 34.568359,
+    "end_s": 34.906901
+   },
+   {
+    "tick": 26400,
+    "dur": 480,
+    "midi": 43,
+    "velocity": 85,
+    "start_s": 34.878906,
+    "end_s": 35.470052
+   },
+   {
+    "tick": 26400,
+    "dur": 480,
+    "midi": 47,
+    "velocity": 81,
+    "start_s": 34.88737,
+    "end_s": 35.470052
+   },
+   {
+    "tick": 26400,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 75,
+    "start_s": 34.89388,
+    "end_s": 35.195312
+   },
+   {
+    "tick": 26400,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 81,
+    "start_s": 34.901693,
+    "end_s": 35.188802
+   },
+   {
+    "tick": 26400,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 83,
+    "start_s": 34.914714,
+    "end_s": 35.181641
+   },
+   {
+    "tick": 26400,
+    "dur": 240,
+    "midi": 67,
+    "velocity": 70,
+    "start_s": 34.921875,
+    "end_s": 35.17513
+   },
+   {
+    "tick": 26640,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 54,
+    "start_s": 35.210286,
+    "end_s": 35.470052
+   },
+   {
+    "tick": 26640,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 56,
+    "start_s": 35.203776,
+    "end_s": 35.470052
+   },
+   {
+    "tick": 26640,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 64,
+    "start_s": 35.196615,
+    "end_s": 35.470052
+   },
+   {
+    "tick": 26640,
+    "dur": 240,
+    "midi": 67,
+    "velocity": 63,
+    "start_s": 35.190104,
+    "end_s": 35.470052
+   },
+   {
+    "tick": 26880,
+    "dur": 480,
+    "midi": 50,
+    "velocity": 93,
+    "start_s": 35.503255,
+    "end_s": 36.111979
+   },
+   {
+    "tick": 26880,
+    "dur": 480,
+    "midi": 57,
+    "velocity": 84,
+    "start_s": 35.514323,
+    "end_s": 36.11849
+   },
+   {
+    "tick": 26880,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 90,
+    "start_s": 35.523438,
+    "end_s": 36.124349
+   },
+   {
+    "tick": 26880,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 76,
+    "start_s": 35.53125,
+    "end_s": 36.136719
+   },
+   {
+    "tick": 27360,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 85,
+    "start_s": 36.126953,
+    "end_s": 36.44401
+   },
+   {
+    "tick": 27360,
+    "dur": 240,
+    "midi": 57,
+    "velocity": 83,
+    "start_s": 36.133464,
+    "end_s": 36.439453
+   },
+   {
+    "tick": 27360,
+    "dur": 240,
+    "midi": 62,
+    "velocity": 80,
+    "start_s": 36.139323,
+    "end_s": 36.431641
+   },
+   {
+    "tick": 27360,
+    "dur": 240,
+    "midi": 66,
+    "velocity": 74,
+    "start_s": 36.151693,
+    "end_s": 36.422526
+   },
+   {
+    "tick": 27600,
+    "dur": 480,
+    "midi": 50,
+    "velocity": 61,
+    "start_s": 36.458984,
+    "end_s": 37.070312
+   },
+   {
+    "tick": 27600,
+    "dur": 480,
+    "midi": 57,
+    "velocity": 63,
+    "start_s": 36.454427,
+    "end_s": 37.063151
+   },
+   {
+    "tick": 27600,
+    "dur": 480,
+    "midi": 62,
+    "velocity": 59,
+    "start_s": 36.446615,
+    "end_s": 37.054688
+   },
+   {
+    "tick": 27600,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 65,
+    "start_s": 36.4375,
+    "end_s": 37.05013
+   },
+   {
+    "tick": 28080,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 58,
+    "start_s": 37.085286,
+    "end_s": 37.351562
+   },
+   {
+    "tick": 28080,
+    "dur": 240,
+    "midi": 57,
+    "velocity": 60,
+    "start_s": 37.078125,
+    "end_s": 37.360677
+   },
+   {
+    "tick": 28080,
+    "dur": 240,
+    "midi": 62,
+    "velocity": 59,
+    "start_s": 37.069661,
+    "end_s": 37.370443
+   },
+   {
+    "tick": 28080,
+    "dur": 240,
+    "midi": 66,
+    "velocity": 69,
+    "start_s": 37.065104,
+    "end_s": 37.382161
+   },
+   {
+    "tick": 28320,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 81,
+    "start_s": 37.366536,
+    "end_s": 37.691406
+   },
+   {
+    "tick": 28320,
+    "dur": 240,
+    "midi": 57,
+    "velocity": 85,
+    "start_s": 37.375651,
+    "end_s": 37.682943
+   },
+   {
+    "tick": 28320,
+    "dur": 240,
+    "midi": 62,
+    "velocity": 83,
+    "start_s": 37.385417,
+    "end_s": 37.67513
+   },
+   {
+    "tick": 28320,
+    "dur": 240,
+    "midi": 66,
+    "velocity": 78,
+    "start_s": 37.397135,
+    "end_s": 37.671224
+   },
+   {
+    "tick": 28560,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 57,
+    "start_s": 37.70638,
+    "end_s": 37.970052
+   },
+   {
+    "tick": 28560,
+    "dur": 240,
+    "midi": 57,
+    "velocity": 56,
+    "start_s": 37.697917,
+    "end_s": 37.970052
+   },
+   {
+    "tick": 28560,
+    "dur": 240,
+    "midi": 62,
+    "velocity": 56,
+    "start_s": 37.690104,
+    "end_s": 37.970052
+   },
+   {
+    "tick": 28560,
+    "dur": 240,
+    "midi": 66,
+    "velocity": 62,
+    "start_s": 37.686198,
+    "end_s": 37.970052
+   },
+   {
+    "tick": 28800,
+    "dur": 480,
+    "midi": 40,
+    "velocity": 92,
+    "start_s": 38.009115,
+    "end_s": 38.611328
+   },
+   {
+    "tick": 28800,
+    "dur": 480,
+    "midi": 47,
+    "velocity": 92,
+    "start_s": 38.016927,
+    "end_s": 38.61849
+   },
+   {
+    "tick": 28800,
+    "dur": 480,
+    "midi": 52,
+    "velocity": 85,
+    "start_s": 38.029948,
+    "end_s": 38.63151
+   },
+   {
+    "tick": 28800,
+    "dur": 480,
+    "midi": 55,
+    "velocity": 88,
+    "start_s": 38.035807,
+    "end_s": 38.635417
+   },
+   {
+    "tick": 28800,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 77,
+    "start_s": 38.045573,
+    "end_s": 38.647135
+   },
+   {
+    "tick": 28800,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 82,
+    "start_s": 38.052083,
+    "end_s": 38.657552
+   },
+   {
+    "tick": 29280,
+    "dur": 960,
+    "midi": 40,
+    "velocity": 79,
+    "start_s": 38.626302,
+    "end_s": 39.859375
+   },
+   {
+    "tick": 29280,
+    "dur": 960,
+    "midi": 47,
+    "velocity": 83,
+    "start_s": 38.633464,
+    "end_s": 39.869141
+   },
+   {
+    "tick": 29280,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 81,
+    "start_s": 38.646484,
+    "end_s": 38.94401
+   },
+   {
+    "tick": 29280,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 82,
+    "start_s": 38.650391,
+    "end_s": 38.934896
+   },
+   {
+    "tick": 29280,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 76,
+    "start_s": 38.662109,
+    "end_s": 38.929688
+   },
+   {
+    "tick": 29280,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 69,
+    "start_s": 38.672526,
+    "end_s": 38.919922
+   },
+   {
+    "tick": 29520,
+    "dur": 480,
+    "midi": 52,
+    "velocity": 64,
+    "start_s": 38.958984,
+    "end_s": 39.570964
+   },
+   {
+    "tick": 29520,
+    "dur": 480,
+    "midi": 55,
+    "velocity": 62,
+    "start_s": 38.94987,
+    "end_s": 39.565755
+   },
+   {
+    "tick": 29520,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 62,
+    "start_s": 38.944661,
+    "end_s": 39.561198
+   },
+   {
+    "tick": 29520,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 64,
+    "start_s": 38.934896,
+    "end_s": 39.550781
+   },
+   {
+    "tick": 30000,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 62,
+    "start_s": 39.585938,
+    "end_s": 39.879557
+   },
+   {
+    "tick": 30000,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 60,
+    "start_s": 39.580729,
+    "end_s": 39.885417
+   },
+   {
+    "tick": 30000,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 63,
+    "start_s": 39.576172,
+    "end_s": 39.894531
+   },
+   {
+    "tick": 30000,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 66,
+    "start_s": 39.565755,
+    "end_s": 39.904948
+   },
+   {
+    "tick": 30240,
+    "dur": 480,
+    "midi": 40,
+    "velocity": 86,
+    "start_s": 39.874349,
+    "end_s": 40.470052
+   },
+   {
+    "tick": 30240,
+    "dur": 480,
+    "midi": 47,
+    "velocity": 87,
+    "start_s": 39.884115,
+    "end_s": 40.470052
+   },
+   {
+    "tick": 30240,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 87,
+    "start_s": 39.894531,
+    "end_s": 40.203776
+   },
+   {
+    "tick": 30240,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 78,
+    "start_s": 39.900391,
+    "end_s": 40.195964
+   },
+   {
+    "tick": 30240,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 76,
+    "start_s": 39.909505,
+    "end_s": 40.189453
+   },
+   {
+    "tick": 30240,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 71,
+    "start_s": 39.919922,
+    "end_s": 40.182943
+   },
+   {
+    "tick": 30480,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 59,
+    "start_s": 40.21875,
+    "end_s": 40.470052
+   },
+   {
+    "tick": 30480,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 62,
+    "start_s": 40.210938,
+    "end_s": 40.470052
+   },
+   {
+    "tick": 30480,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 62,
+    "start_s": 40.204427,
+    "end_s": 40.470052
+   },
+   {
+    "tick": 30480,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 69,
+    "start_s": 40.197917,
+    "end_s": 40.470052
+   },
+   {
+    "tick": 30720,
+    "dur": 480,
+    "midi": 48,
+    "velocity": 87,
+    "start_s": 40.492839,
+    "end_s": 41.103516
+   },
+   {
+    "tick": 30720,
+    "dur": 480,
+    "midi": 52,
+    "velocity": 83,
+    "start_s": 40.5,
+    "end_s": 41.110026
+   },
+   {
+    "tick": 30720,
+    "dur": 480,
+    "midi": 55,
+    "velocity": 85,
+    "start_s": 40.511068,
+    "end_s": 41.117839
+   },
+   {
+    "tick": 30720,
+    "dur": 480,
+    "midi": 60,
+    "velocity": 83,
+    "start_s": 40.51888,
+    "end_s": 41.129557
+   },
+   {
+    "tick": 30720,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 84,
+    "start_s": 40.530599,
+    "end_s": 41.136719
+   },
+   {
+    "tick": 31200,
+    "dur": 960,
+    "midi": 48,
+    "velocity": 81,
+    "start_s": 41.11849,
+    "end_s": 42.360677
+   },
+   {
+    "tick": 31200,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 79,
+    "start_s": 41.125,
+    "end_s": 41.4375
+   },
+   {
+    "tick": 31200,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 81,
+    "start_s": 41.132812,
+    "end_s": 41.429036
+   },
+   {
+    "tick": 31200,
+    "dur": 240,
+    "midi": 60,
+    "velocity": 79,
+    "start_s": 41.144531,
+    "end_s": 41.426432
+   },
+   {
+    "tick": 31200,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 78,
+    "start_s": 41.151693,
+    "end_s": 41.417969
+   },
+   {
+    "tick": 31440,
+    "dur": 480,
+    "midi": 52,
+    "velocity": 58,
+    "start_s": 41.452474,
+    "end_s": 42.067708
+   },
+   {
+    "tick": 31440,
+    "dur": 480,
+    "midi": 55,
+    "velocity": 59,
+    "start_s": 41.44401,
+    "end_s": 42.0625
+   },
+   {
+    "tick": 31440,
+    "dur": 480,
+    "midi": 60,
+    "velocity": 61,
+    "start_s": 41.441406,
+    "end_s": 42.051432
+   },
+   {
+    "tick": 31440,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 69,
+    "start_s": 41.432943,
+    "end_s": 42.047526
+   },
+   {
+    "tick": 31920,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 58,
+    "start_s": 42.082682,
+    "end_s": 42.369141
+   },
+   {
+    "tick": 31920,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 57,
+    "start_s": 42.077474,
+    "end_s": 42.375651
+   },
+   {
+    "tick": 31920,
+    "dur": 240,
+    "midi": 60,
+    "velocity": 64,
+    "start_s": 42.066406,
+    "end_s": 42.386719
+   },
+   {
+    "tick": 31920,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 65,
+    "start_s": 42.0625,
+    "end_s": 42.394531
+   },
+   {
+    "tick": 32160,
+    "dur": 480,
+    "midi": 48,
+    "velocity": 80,
+    "start_s": 42.375651,
+    "end_s": 42.970052
+   },
+   {
+    "tick": 32160,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 80,
+    "start_s": 42.384115,
+    "end_s": 42.699219
+   },
+   {
+    "tick": 32160,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 81,
+    "start_s": 42.390625,
+    "end_s": 42.693359
+   },
+   {
+    "tick": 32160,
+    "dur": 240,
+    "midi": 60,
+    "velocity": 85,
+    "start_s": 42.401693,
+    "end_s": 42.6875
+   },
+   {
+    "tick": 32160,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 76,
+    "start_s": 42.409505,
+    "end_s": 42.677734
+   },
+   {
+    "tick": 32400,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 58,
+    "start_s": 42.714193,
+    "end_s": 42.970052
+   },
+   {
+    "tick": 32400,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 58,
+    "start_s": 42.708333,
+    "end_s": 42.970052
+   },
+   {
+    "tick": 32400,
+    "dur": 240,
+    "midi": 60,
+    "velocity": 58,
+    "start_s": 42.702474,
+    "end_s": 42.970052
+   },
+   {
+    "tick": 32400,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 58,
+    "start_s": 42.692708,
+    "end_s": 42.970052
+   },
+   {
+    "tick": 32640,
+    "dur": 480,
+    "midi": 43,
+    "velocity": 90,
+    "start_s": 43.00651,
+    "end_s": 43.610677
+   },
+   {
+    "tick": 32640,
+    "dur": 480,
+    "midi": 47,
+    "velocity": 88,
+    "start_s": 43.009766,
+    "end_s": 43.621094
+   },
+   {
+    "tick": 32640,
+    "dur": 480,
+    "midi": 50,
+    "velocity": 82,
+    "start_s": 43.019531,
+    "end_s": 43.629557
+   },
+   {
+    "tick": 32640,
+    "dur": 480,
+    "midi": 55,
+    "velocity": 84,
+    "start_s": 43.030599,
+    "end_s": 43.638021
+   },
+   {
+    "tick": 32640,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 85,
+    "start_s": 43.039714,
+    "end_s": 43.649089
+   },
+   {
+    "tick": 32640,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 82,
+    "start_s": 43.048177,
+    "end_s": 43.656901
+   },
+   {
+    "tick": 33120,
+    "dur": 960,
+    "midi": 43,
+    "velocity": 87,
+    "start_s": 43.625651,
+    "end_s": 44.853516
+   },
+   {
+    "tick": 33120,
+    "dur": 960,
+    "midi": 47,
+    "velocity": 81,
+    "start_s": 43.636068,
+    "end_s": 44.860677
+   },
+   {
+    "tick": 33120,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 82,
+    "start_s": 43.644531,
+    "end_s": 43.942057
+   },
+   {
+    "tick": 33120,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 72,
+    "start_s": 43.652995,
+    "end_s": 43.9375
+   },
+   {
+    "tick": 33120,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 74,
+    "start_s": 43.664062,
+    "end_s": 43.929688
+   },
+   {
+    "tick": 33120,
+    "dur": 240,
+    "midi": 67,
+    "velocity": 76,
+    "start_s": 43.671875,
+    "end_s": 43.921224
+   },
+   {
+    "tick": 33360,
+    "dur": 480,
+    "midi": 50,
+    "velocity": 58,
+    "start_s": 43.957031,
+    "end_s": 44.567708
+   },
+   {
+    "tick": 33360,
+    "dur": 480,
+    "midi": 55,
+    "velocity": 57,
+    "start_s": 43.952474,
+    "end_s": 44.560547
+   },
+   {
+    "tick": 33360,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 56,
+    "start_s": 43.944661,
+    "end_s": 44.554036
+   },
+   {
+    "tick": 33360,
+    "dur": 480,
+    "midi": 67,
+    "velocity": 67,
+    "start_s": 43.936198,
+    "end_s": 44.545573
+   },
+   {
+    "tick": 33840,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 57,
+    "start_s": 44.582682,
+    "end_s": 44.870443
+   },
+   {
+    "tick": 33840,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 62,
+    "start_s": 44.575521,
+    "end_s": 44.880859
+   },
+   {
+    "tick": 33840,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 59,
+    "start_s": 44.56901,
+    "end_s": 44.888021
+   },
+   {
+    "tick": 33840,
+    "dur": 240,
+    "midi": 67,
+    "velocity": 63,
+    "start_s": 44.560547,
+    "end_s": 44.897135
+   },
+   {
+    "tick": 34080,
+    "dur": 480,
+    "midi": 43,
+    "velocity": 82,
+    "start_s": 44.86849,
+    "end_s": 45.470052
+   },
+   {
+    "tick": 34080,
+    "dur": 480,
+    "midi": 47,
+    "velocity": 86,
+    "start_s": 44.875651,
+    "end_s": 45.470052
+   },
+   {
+    "tick": 34080,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 79,
+    "start_s": 44.885417,
+    "end_s": 45.205078
+   },
+   {
+    "tick": 34080,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 74,
+    "start_s": 44.895833,
+    "end_s": 45.197917
+   },
+   {
+    "tick": 34080,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 76,
+    "start_s": 44.902995,
+    "end_s": 45.190104
+   },
+   {
+    "tick": 34080,
+    "dur": 240,
+    "midi": 67,
+    "velocity": 80,
+    "start_s": 44.912109,
+    "end_s": 45.182292
+   },
+   {
+    "tick": 34320,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 55,
+    "start_s": 45.220052,
+    "end_s": 45.470052
+   },
+   {
+    "tick": 34320,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 55,
+    "start_s": 45.212891,
+    "end_s": 45.470052
+   },
+   {
+    "tick": 34320,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 57,
+    "start_s": 45.205078,
+    "end_s": 45.470052
+   },
+   {
+    "tick": 34320,
+    "dur": 240,
+    "midi": 67,
+    "velocity": 59,
+    "start_s": 45.197266,
+    "end_s": 45.470052
+   },
+   {
+    "tick": 34560,
+    "dur": 480,
+    "midi": 50,
+    "velocity": 85,
+    "start_s": 45.492188,
+    "end_s": 46.104167
+   },
+   {
+    "tick": 34560,
+    "dur": 480,
+    "midi": 57,
+    "velocity": 86,
+    "start_s": 45.501302,
+    "end_s": 46.11263
+   },
+   {
+    "tick": 34560,
+    "dur": 480,
+    "midi": 60,
+    "velocity": 84,
+    "start_s": 45.511068,
+    "end_s": 46.119792
+   },
+   {
+    "tick": 34560,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 84,
+    "start_s": 45.520833,
+    "end_s": 46.13151
+   },
+   {
+    "tick": 35040,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 81,
+    "start_s": 46.119141,
+    "end_s": 46.442708
+   },
+   {
+    "tick": 35040,
+    "dur": 240,
+    "midi": 57,
+    "velocity": 83,
+    "start_s": 46.127604,
+    "end_s": 46.431641
+   },
+   {
+    "tick": 35040,
+    "dur": 240,
+    "midi": 60,
+    "velocity": 82,
+    "start_s": 46.134766,
+    "end_s": 46.427734
+   },
+   {
+    "tick": 35040,
+    "dur": 240,
+    "midi": 66,
+    "velocity": 81,
+    "start_s": 46.146484,
+    "end_s": 46.420573
+   },
+   {
+    "tick": 35280,
+    "dur": 480,
+    "midi": 50,
+    "velocity": 63,
+    "start_s": 46.457682,
+    "end_s": 47.065104
+   },
+   {
+    "tick": 35280,
+    "dur": 480,
+    "midi": 57,
+    "velocity": 53,
+    "start_s": 46.446615,
+    "end_s": 47.058594
+   },
+   {
+    "tick": 35280,
+    "dur": 480,
+    "midi": 60,
+    "velocity": 66,
+    "start_s": 46.442708,
+    "end_s": 47.05013
+   },
+   {
+    "tick": 35280,
+    "dur": 480,
+    "midi": 66,
+    "velocity": 61,
+    "start_s": 46.435547,
+    "end_s": 47.045573
+   },
+   {
+    "tick": 35760,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 57,
+    "start_s": 47.080078,
+    "end_s": 47.366536
+   },
+   {
+    "tick": 35760,
+    "dur": 240,
+    "midi": 57,
+    "velocity": 59,
+    "start_s": 47.073568,
+    "end_s": 47.376302
+   },
+   {
+    "tick": 35760,
+    "dur": 240,
+    "midi": 60,
+    "velocity": 63,
+    "start_s": 47.065104,
+    "end_s": 47.383464
+   },
+   {
+    "tick": 35760,
+    "dur": 240,
+    "midi": 66,
+    "velocity": 66,
+    "start_s": 47.060547,
+    "end_s": 47.395182
+   },
+   {
+    "tick": 36000,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 88,
+    "start_s": 47.38151,
+    "end_s": 47.693359
+   },
+   {
+    "tick": 36000,
+    "dur": 240,
+    "midi": 57,
+    "velocity": 80,
+    "start_s": 47.391276,
+    "end_s": 47.688802
+   },
+   {
+    "tick": 36000,
+    "dur": 240,
+    "midi": 60,
+    "velocity": 76,
+    "start_s": 47.398438,
+    "end_s": 47.677734
+   },
+   {
+    "tick": 36000,
+    "dur": 240,
+    "midi": 66,
+    "velocity": 73,
+    "start_s": 47.410156,
+    "end_s": 47.671875
+   },
+   {
+    "tick": 36240,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 57,
+    "start_s": 47.708333,
+    "end_s": 47.970052
+   },
+   {
+    "tick": 36240,
+    "dur": 240,
+    "midi": 57,
+    "velocity": 58,
+    "start_s": 47.703776,
+    "end_s": 47.970052
+   },
+   {
+    "tick": 36240,
+    "dur": 240,
+    "midi": 60,
+    "velocity": 64,
+    "start_s": 47.692708,
+    "end_s": 47.970052
+   },
+   {
+    "tick": 36240,
+    "dur": 240,
+    "midi": 66,
+    "velocity": 59,
+    "start_s": 47.686849,
+    "end_s": 47.970052
+   },
+   {
+    "tick": 36480,
+    "dur": 480,
+    "midi": 40,
+    "velocity": 87,
+    "start_s": 47.99349,
+    "end_s": 48.613281
+   },
+   {
+    "tick": 36480,
+    "dur": 480,
+    "midi": 47,
+    "velocity": 89,
+    "start_s": 48.002604,
+    "end_s": 48.624349
+   },
+   {
+    "tick": 36480,
+    "dur": 480,
+    "midi": 52,
+    "velocity": 83,
+    "start_s": 48.013021,
+    "end_s": 48.630208
+   },
+   {
+    "tick": 36480,
+    "dur": 480,
+    "midi": 55,
+    "velocity": 85,
+    "start_s": 48.020182,
+    "end_s": 48.645182
+   },
+   {
+    "tick": 36480,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 83,
+    "start_s": 48.03125,
+    "end_s": 48.652344
+   },
+   {
+    "tick": 36480,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 84,
+    "start_s": 48.041667,
+    "end_s": 48.658854
+   },
+   {
+    "tick": 36960,
+    "dur": 960,
+    "midi": 40,
+    "velocity": 78,
+    "start_s": 48.628255,
+    "end_s": 49.859375
+   },
+   {
+    "tick": 36960,
+    "dur": 960,
+    "midi": 47,
+    "velocity": 83,
+    "start_s": 48.639323,
+    "end_s": 49.867839
+   },
+   {
+    "tick": 36960,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 76,
+    "start_s": 48.645182,
+    "end_s": 48.938802
+   },
+   {
+    "tick": 36960,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 85,
+    "start_s": 48.660156,
+    "end_s": 48.934245
+   },
+   {
+    "tick": 36960,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 78,
+    "start_s": 48.667318,
+    "end_s": 48.92513
+   },
+   {
+    "tick": 36960,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 74,
+    "start_s": 48.673828,
+    "end_s": 48.916667
+   },
+   {
+    "tick": 37200,
+    "dur": 480,
+    "midi": 52,
+    "velocity": 54,
+    "start_s": 48.953776,
+    "end_s": 49.56901
+   },
+   {
+    "tick": 37200,
+    "dur": 480,
+    "midi": 55,
+    "velocity": 57,
+    "start_s": 48.949219,
+    "end_s": 49.559245
+   },
+   {
+    "tick": 37200,
+    "dur": 480,
+    "midi": 59,
+    "velocity": 61,
+    "start_s": 48.940104,
+    "end_s": 49.555339
+   },
+   {
+    "tick": 37200,
+    "dur": 480,
+    "midi": 64,
+    "velocity": 61,
+    "start_s": 48.931641,
+    "end_s": 49.544922
+   },
+   {
+    "tick": 37680,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 58,
+    "start_s": 49.583984,
+    "end_s": 49.875651
+   },
+   {
+    "tick": 37680,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 60,
+    "start_s": 49.574219,
+    "end_s": 49.88737
+   },
+   {
+    "tick": 37680,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 59,
+    "start_s": 49.570312,
+    "end_s": 49.893229
+   },
+   {
+    "tick": 37680,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 64,
+    "start_s": 49.559896,
+    "end_s": 49.902995
+   },
+   {
+    "tick": 37920,
+    "dur": 480,
+    "midi": 40,
+    "velocity": 85,
+    "start_s": 49.874349,
+    "end_s": 50.470052
+   },
+   {
+    "tick": 37920,
+    "dur": 480,
+    "midi": 47,
+    "velocity": 87,
+    "start_s": 49.882812,
+    "end_s": 50.470052
+   },
+   {
+    "tick": 37920,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 83,
+    "start_s": 49.890625,
+    "end_s": 50.192057
+   },
+   {
+    "tick": 37920,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 81,
+    "start_s": 49.902344,
+    "end_s": 50.184896
+   },
+   {
+    "tick": 37920,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 77,
+    "start_s": 49.908203,
+    "end_s": 50.179036
+   },
+   {
+    "tick": 37920,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 75,
+    "start_s": 49.917969,
+    "end_s": 50.172526
+   },
+   {
+    "tick": 38160,
+    "dur": 240,
+    "midi": 52,
+    "velocity": 61,
+    "start_s": 50.207031,
+    "end_s": 50.470052
+   },
+   {
+    "tick": 38160,
+    "dur": 240,
+    "midi": 55,
+    "velocity": 58,
+    "start_s": 50.19987,
+    "end_s": 50.470052
+   },
+   {
+    "tick": 38160,
+    "dur": 240,
+    "midi": 59,
+    "velocity": 61,
+    "start_s": 50.19401,
+    "end_s": 50.470052
+   },
+   {
+    "tick": 38160,
+    "dur": 240,
+    "midi": 64,
+    "velocity": 65,
+    "start_s": 50.1875,
+    "end_s": 50.470052
+   }
+  ],
+  "bass": [
+   {
+    "tick": 3840,
+    "dur": 1920,
+    "midi": 36,
+    "velocity": 90,
+    "start_s": 5.500651,
+    "end_s": 7.972005
+   },
+   {
+    "tick": 5760,
+    "dur": 960,
+    "midi": 38,
+    "velocity": 97,
+    "start_s": 7.994792,
+    "end_s": 9.218099
+   },
+   {
+    "tick": 6720,
+    "dur": 480,
+    "midi": 45,
+    "velocity": 87,
+    "start_s": 9.253906,
+    "end_s": 9.844401
+   },
+   {
+    "tick": 7200,
+    "dur": 480,
+    "midi": 38,
+    "velocity": 87,
+    "start_s": 9.876953,
+    "end_s": 10.470052
+   },
+   {
+    "tick": 7680,
+    "dur": 720,
+    "midi": 43,
+    "velocity": 95,
+    "start_s": 10.502604,
+    "end_s": 11.410807
+   },
+   {
+    "tick": 8400,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 84,
+    "start_s": 11.431641,
+    "end_s": 11.690104
+   },
+   {
+    "tick": 8640,
+    "dur": 480,
+    "midi": 50,
+    "velocity": 77,
+    "start_s": 11.748047,
+    "end_s": 12.345703
+   },
+   {
+    "tick": 9120,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 84,
+    "start_s": 12.38151,
+    "end_s": 12.626302
+   },
+   {
+    "tick": 9360,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 83,
+    "start_s": 12.68099,
+    "end_s": 12.938802
+   },
+   {
+    "tick": 9600,
+    "dur": 720,
+    "midi": 40,
+    "velocity": 94,
+    "start_s": 13.008464,
+    "end_s": 13.906901
+   },
+   {
+    "tick": 10320,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 78,
+    "start_s": 13.9375,
+    "end_s": 14.189453
+   },
+   {
+    "tick": 10560,
+    "dur": 480,
+    "midi": 47,
+    "velocity": 79,
+    "start_s": 14.247396,
+    "end_s": 14.845052
+   },
+   {
+    "tick": 11040,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 83,
+    "start_s": 14.875,
+    "end_s": 15.128906
+   },
+   {
+    "tick": 11280,
+    "dur": 240,
+    "midi": 47,
+    "velocity": 84,
+    "start_s": 15.176432,
+    "end_s": 15.436849
+   },
+   {
+    "tick": 11520,
+    "dur": 720,
+    "midi": 36,
+    "velocity": 96,
+    "start_s": 15.503255,
+    "end_s": 16.410156
+   },
+   {
+    "tick": 12240,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 78,
+    "start_s": 16.442057,
+    "end_s": 16.684245
+   },
+   {
+    "tick": 12480,
+    "dur": 480,
+    "midi": 43,
+    "velocity": 78,
+    "start_s": 16.746094,
+    "end_s": 17.341797
+   },
+   {
+    "tick": 12960,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 81,
+    "start_s": 17.376953,
+    "end_s": 17.629557
+   },
+   {
+    "tick": 13200,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 81,
+    "start_s": 17.686198,
+    "end_s": 17.941406
+   },
+   {
+    "tick": 13440,
+    "dur": 720,
+    "midi": 38,
+    "velocity": 95,
+    "start_s": 17.998698,
+    "end_s": 18.904297
+   },
+   {
+    "tick": 14160,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 86,
+    "start_s": 18.934896,
+    "end_s": 19.189453
+   },
+   {
+    "tick": 14400,
+    "dur": 480,
+    "midi": 45,
+    "velocity": 83,
+    "start_s": 19.25,
+    "end_s": 19.846354
+   },
+   {
+    "tick": 14880,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 86,
+    "start_s": 19.871745,
+    "end_s": 20.125
+   },
+   {
+    "tick": 15120,
+    "dur": 240,
+    "midi": 45,
+    "velocity": 85,
+    "start_s": 20.173177,
+    "end_s": 20.435547
+   },
+   {
+    "tick": 15360,
+    "dur": 720,
+    "midi": 43,
+    "velocity": 93,
+    "start_s": 20.496745,
+    "end_s": 21.403646
+   },
+   {
+    "tick": 16080,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 85,
+    "start_s": 21.444661,
+    "end_s": 21.6875
+   },
+   {
+    "tick": 16320,
+    "dur": 480,
+    "midi": 50,
+    "velocity": 86,
+    "start_s": 21.748698,
+    "end_s": 22.340495
+   },
+   {
+    "tick": 16800,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 86,
+    "start_s": 22.373698,
+    "end_s": 22.625
+   },
+   {
+    "tick": 17040,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 93,
+    "start_s": 22.680339,
+    "end_s": 22.942057
+   },
+   {
+    "tick": 17280,
+    "dur": 720,
+    "midi": 40,
+    "velocity": 87,
+    "start_s": 23.000651,
+    "end_s": 23.905599
+   },
+   {
+    "tick": 18000,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 85,
+    "start_s": 23.939453,
+    "end_s": 24.190104
+   },
+   {
+    "tick": 18240,
+    "dur": 480,
+    "midi": 47,
+    "velocity": 82,
+    "start_s": 24.253906,
+    "end_s": 24.847005
+   },
+   {
+    "tick": 18720,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 80,
+    "start_s": 24.876953,
+    "end_s": 25.132161
+   },
+   {
+    "tick": 18960,
+    "dur": 240,
+    "midi": 47,
+    "velocity": 81,
+    "start_s": 25.186849,
+    "end_s": 25.44401
+   },
+   {
+    "tick": 19200,
+    "dur": 720,
+    "midi": 36,
+    "velocity": 84,
+    "start_s": 25.501953,
+    "end_s": 26.410156
+   },
+   {
+    "tick": 19920,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 92,
+    "start_s": 26.438802,
+    "end_s": 26.690755
+   },
+   {
+    "tick": 20160,
+    "dur": 480,
+    "midi": 43,
+    "velocity": 86,
+    "start_s": 26.744141,
+    "end_s": 27.345052
+   },
+   {
+    "tick": 20640,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 90,
+    "start_s": 27.373047,
+    "end_s": 27.630208
+   },
+   {
+    "tick": 20880,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 81,
+    "start_s": 27.681641,
+    "end_s": 27.940755
+   },
+   {
+    "tick": 21120,
+    "dur": 720,
+    "midi": 38,
+    "velocity": 94,
+    "start_s": 28.0,
+    "end_s": 28.90625
+   },
+   {
+    "tick": 21840,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 79,
+    "start_s": 28.936849,
+    "end_s": 29.19401
+   },
+   {
+    "tick": 22080,
+    "dur": 480,
+    "midi": 45,
+    "velocity": 83,
+    "start_s": 29.251953,
+    "end_s": 29.847005
+   },
+   {
+    "tick": 22560,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 79,
+    "start_s": 29.873698,
+    "end_s": 30.128906
+   },
+   {
+    "tick": 22800,
+    "dur": 240,
+    "midi": 45,
+    "velocity": 86,
+    "start_s": 30.185547,
+    "end_s": 30.439453
+   },
+   {
+    "tick": 23040,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 92,
+    "start_s": 30.505859,
+    "end_s": 30.751953
+   },
+   {
+    "tick": 23280,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 84,
+    "start_s": 30.809896,
+    "end_s": 31.065755
+   },
+   {
+    "tick": 23520,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 93,
+    "start_s": 31.115234,
+    "end_s": 31.383464
+   },
+   {
+    "tick": 23760,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 82,
+    "start_s": 31.440104,
+    "end_s": 31.690755
+   },
+   {
+    "tick": 24000,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 89,
+    "start_s": 31.753906,
+    "end_s": 32.001953
+   },
+   {
+    "tick": 24240,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 87,
+    "start_s": 32.067708,
+    "end_s": 32.315104
+   },
+   {
+    "tick": 24480,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 84,
+    "start_s": 32.377604,
+    "end_s": 32.628255
+   },
+   {
+    "tick": 24720,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 92,
+    "start_s": 32.684245,
+    "end_s": 32.933594
+   },
+   {
+    "tick": 24960,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 98,
+    "start_s": 33.002604,
+    "end_s": 33.252604
+   },
+   {
+    "tick": 25200,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 83,
+    "start_s": 33.310547,
+    "end_s": 33.565104
+   },
+   {
+    "tick": 25440,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 80,
+    "start_s": 33.624349,
+    "end_s": 33.875651
+   },
+   {
+    "tick": 25680,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 83,
+    "start_s": 33.940104,
+    "end_s": 34.188802
+   },
+   {
+    "tick": 25920,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 76,
+    "start_s": 34.253906,
+    "end_s": 34.503906
+   },
+   {
+    "tick": 26160,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 89,
+    "start_s": 34.563151,
+    "end_s": 34.813151
+   },
+   {
+    "tick": 26400,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 89,
+    "start_s": 34.869792,
+    "end_s": 35.129557
+   },
+   {
+    "tick": 26640,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 85,
+    "start_s": 35.191406,
+    "end_s": 35.439453
+   },
+   {
+    "tick": 26880,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 96,
+    "start_s": 35.492839,
+    "end_s": 35.755859
+   },
+   {
+    "tick": 27120,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 88,
+    "start_s": 35.817708,
+    "end_s": 36.068359
+   },
+   {
+    "tick": 27360,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 92,
+    "start_s": 36.122396,
+    "end_s": 36.380208
+   },
+   {
+    "tick": 27600,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 93,
+    "start_s": 36.432292,
+    "end_s": 36.69401
+   },
+   {
+    "tick": 27840,
+    "dur": 240,
+    "midi": 45,
+    "velocity": 75,
+    "start_s": 36.760417,
+    "end_s": 37.002604
+   },
+   {
+    "tick": 28080,
+    "dur": 240,
+    "midi": 45,
+    "velocity": 84,
+    "start_s": 37.0625,
+    "end_s": 37.311198
+   },
+   {
+    "tick": 28320,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 86,
+    "start_s": 37.365885,
+    "end_s": 37.624349
+   },
+   {
+    "tick": 28560,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 84,
+    "start_s": 37.688802,
+    "end_s": 37.942057
+   },
+   {
+    "tick": 28800,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 82,
+    "start_s": 37.98763,
+    "end_s": 38.252604
+   },
+   {
+    "tick": 29040,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 88,
+    "start_s": 38.301432,
+    "end_s": 38.566406
+   },
+   {
+    "tick": 29280,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 83,
+    "start_s": 38.627604,
+    "end_s": 38.880208
+   },
+   {
+    "tick": 29520,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 77,
+    "start_s": 38.938151,
+    "end_s": 39.188802
+   },
+   {
+    "tick": 29760,
+    "dur": 240,
+    "midi": 47,
+    "velocity": 87,
+    "start_s": 39.254557,
+    "end_s": 39.501302
+   },
+   {
+    "tick": 30000,
+    "dur": 240,
+    "midi": 47,
+    "velocity": 83,
+    "start_s": 39.568359,
+    "end_s": 39.817057
+   },
+   {
+    "tick": 30240,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 84,
+    "start_s": 39.871094,
+    "end_s": 40.125
+   },
+   {
+    "tick": 30480,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 85,
+    "start_s": 40.199219,
+    "end_s": 40.441406
+   },
+   {
+    "tick": 30720,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 83,
+    "start_s": 40.496745,
+    "end_s": 40.753255
+   },
+   {
+    "tick": 30960,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 85,
+    "start_s": 40.806641,
+    "end_s": 41.0625
+   },
+   {
+    "tick": 31200,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 84,
+    "start_s": 41.121094,
+    "end_s": 41.378255
+   },
+   {
+    "tick": 31440,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 82,
+    "start_s": 41.441406,
+    "end_s": 41.690104
+   },
+   {
+    "tick": 31680,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 84,
+    "start_s": 41.747396,
+    "end_s": 42.004557
+   },
+   {
+    "tick": 31920,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 85,
+    "start_s": 42.05599,
+    "end_s": 42.318359
+   },
+   {
+    "tick": 32160,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 79,
+    "start_s": 42.376302,
+    "end_s": 42.627604
+   },
+   {
+    "tick": 32400,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 87,
+    "start_s": 42.682943,
+    "end_s": 42.940755
+   },
+   {
+    "tick": 32640,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 97,
+    "start_s": 43.000651,
+    "end_s": 43.255859
+   },
+   {
+    "tick": 32880,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 83,
+    "start_s": 43.316406,
+    "end_s": 43.567057
+   },
+   {
+    "tick": 33120,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 86,
+    "start_s": 43.623698,
+    "end_s": 43.876953
+   },
+   {
+    "tick": 33360,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 86,
+    "start_s": 43.938802,
+    "end_s": 44.190104
+   },
+   {
+    "tick": 33600,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 86,
+    "start_s": 44.247396,
+    "end_s": 44.501302
+   },
+   {
+    "tick": 33840,
+    "dur": 240,
+    "midi": 50,
+    "velocity": 85,
+    "start_s": 44.571615,
+    "end_s": 44.815755
+   },
+   {
+    "tick": 34080,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 86,
+    "start_s": 44.875651,
+    "end_s": 45.125651
+   },
+   {
+    "tick": 34320,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 87,
+    "start_s": 45.192708,
+    "end_s": 45.440755
+   },
+   {
+    "tick": 34560,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 95,
+    "start_s": 45.503255,
+    "end_s": 45.749349
+   },
+   {
+    "tick": 34800,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 84,
+    "start_s": 45.816406,
+    "end_s": 46.065755
+   },
+   {
+    "tick": 35040,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 78,
+    "start_s": 46.127604,
+    "end_s": 46.376953
+   },
+   {
+    "tick": 35280,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 83,
+    "start_s": 46.434896,
+    "end_s": 46.688151
+   },
+   {
+    "tick": 35520,
+    "dur": 240,
+    "midi": 45,
+    "velocity": 88,
+    "start_s": 46.74349,
+    "end_s": 47.000651
+   },
+   {
+    "tick": 35760,
+    "dur": 240,
+    "midi": 45,
+    "velocity": 88,
+    "start_s": 47.065755,
+    "end_s": 47.317708
+   },
+   {
+    "tick": 36000,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 82,
+    "start_s": 47.372396,
+    "end_s": 47.628255
+   },
+   {
+    "tick": 36240,
+    "dur": 240,
+    "midi": 38,
+    "velocity": 83,
+    "start_s": 47.682292,
+    "end_s": 47.94401
+   },
+   {
+    "tick": 36480,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 93,
+    "start_s": 47.995443,
+    "end_s": 48.251302
+   },
+   {
+    "tick": 36720,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 84,
+    "start_s": 48.309245,
+    "end_s": 48.563802
+   },
+   {
+    "tick": 36960,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 83,
+    "start_s": 48.63151,
+    "end_s": 48.876953
+   },
+   {
+    "tick": 37200,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 87,
+    "start_s": 48.945964,
+    "end_s": 49.192057
+   },
+   {
+    "tick": 37440,
+    "dur": 240,
+    "midi": 47,
+    "velocity": 84,
+    "start_s": 49.241536,
+    "end_s": 49.503255
+   },
+   {
+    "tick": 37680,
+    "dur": 240,
+    "midi": 47,
+    "velocity": 80,
+    "start_s": 49.561849,
+    "end_s": 49.813802
+   },
+   {
+    "tick": 37920,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 85,
+    "start_s": 49.878906,
+    "end_s": 50.125
+   },
+   {
+    "tick": 38160,
+    "dur": 240,
+    "midi": 40,
+    "velocity": 86,
+    "start_s": 50.190104,
+    "end_s": 50.4375
+   },
+   {
+    "tick": 38400,
+    "dur": 720,
+    "midi": 36,
+    "velocity": 92,
+    "start_s": 50.492839,
+    "end_s": 51.410156
+   },
+   {
+    "tick": 39120,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 81,
+    "start_s": 51.432292,
+    "end_s": 51.689453
+   },
+   {
+    "tick": 39360,
+    "dur": 480,
+    "midi": 43,
+    "velocity": 88,
+    "start_s": 51.752604,
+    "end_s": 52.345703
+   },
+   {
+    "tick": 39840,
+    "dur": 240,
+    "midi": 36,
+    "velocity": 81,
+    "start_s": 52.375,
+    "end_s": 52.628906
+   },
+   {
+    "tick": 40080,
+    "dur": 240,
+    "midi": 43,
+    "velocity": 78,
+    "start_s": 52.692057,
+    "end_s": 52.940755
+   },
+   {
+    "tick": 40320,
+    "dur": 1920,
+    "midi": 43,
+    "velocity": 92,
+    "start_s": 53.004557,
+    "end_s": 55.470052
+   }
+  ],
+  "other": [
+   {
+    "tick": 0,
+    "dur": 5760,
+    "midi": 55,
+    "velocity": 72,
+    "start_s": 0.5,
+    "end_s": 7.970052
+   },
+   {
+    "tick": 0,
+    "dur": 3840,
+    "midi": 59,
+    "velocity": 71,
+    "start_s": 0.5,
+    "end_s": 5.470052
+   },
+   {
+    "tick": 0,
+    "dur": 1920,
+    "midi": 62,
+    "velocity": 63,
+    "start_s": 0.51237,
+    "end_s": 2.970052
+   },
+   {
+    "tick": 1920,
+    "dur": 3840,
+    "midi": 64,
+    "velocity": 68,
+    "start_s": 2.985026,
+    "end_s": 7.970052
+   },
+   {
+    "tick": 3840,
+    "dur": 1920,
+    "midi": 60,
+    "velocity": 67,
+    "start_s": 5.485026,
+    "end_s": 7.970052
+   },
+   {
+    "tick": 5760,
+    "dur": 1920,
+    "midi": 54,
+    "velocity": 68,
+    "start_s": 8.001953,
+    "end_s": 10.470052
+   },
+   {
+    "tick": 5760,
+    "dur": 1920,
+    "midi": 57,
+    "velocity": 68,
+    "start_s": 7.999349,
+    "end_s": 10.470052
+   },
+   {
+    "tick": 5760,
+    "dur": 3840,
+    "midi": 62,
+    "velocity": 69,
+    "start_s": 8.002604,
+    "end_s": 12.970052
+   },
+   {
+    "tick": 7680,
+    "dur": 5760,
+    "midi": 55,
+    "velocity": 72,
+    "start_s": 10.499349,
+    "end_s": 17.970052
+   },
+   {
+    "tick": 7680,
+    "dur": 3840,
+    "midi": 59,
+    "velocity": 72,
+    "start_s": 10.496745,
+    "end_s": 15.470052
+   },
+   {
+    "tick": 9600,
+    "dur": 3840,
+    "midi": 64,
+    "velocity": 73,
+    "start_s": 13.001953,
+    "end_s": 17.970052
+   },
+   {
+    "tick": 11520,
+    "dur": 1920,
+    "midi": 60,
+    "velocity": 58,
+    "start_s": 15.511719,
+    "end_s": 17.970052
+   },
+   {
+    "tick": 13440,
+    "dur": 1920,
+    "midi": 54,
+    "velocity": 70,
+    "start_s": 17.98763,
+    "end_s": 20.470052
+   },
+   {
+    "tick": 13440,
+    "dur": 1920,
+    "midi": 57,
+    "velocity": 72,
+    "start_s": 17.988281,
+    "end_s": 20.470052
+   },
+   {
+    "tick": 13440,
+    "dur": 3840,
+    "midi": 62,
+    "velocity": 58,
+    "start_s": 18.00651,
+    "end_s": 22.970052
+   },
+   {
+    "tick": 15360,
+    "dur": 5760,
+    "midi": 55,
+    "velocity": 65,
+    "start_s": 20.489583,
+    "end_s": 27.970052
+   },
+   {
+    "tick": 15360,
+    "dur": 3840,
+    "midi": 59,
+    "velocity": 64,
+    "start_s": 20.507812,
+    "end_s": 25.470052
+   },
+   {
+    "tick": 17280,
+    "dur": 3840,
+    "midi": 64,
+    "velocity": 65,
+    "start_s": 22.994792,
+    "end_s": 27.970052
+   },
+   {
+    "tick": 19200,
+    "dur": 1920,
+    "midi": 60,
+    "velocity": 64,
+    "start_s": 25.511068,
+    "end_s": 27.970052
+   },
+   {
+    "tick": 21120,
+    "dur": 1920,
+    "midi": 54,
+    "velocity": 67,
+    "start_s": 27.996745,
+    "end_s": 30.470052
+   },
+   {
+    "tick": 21120,
+    "dur": 1920,
+    "midi": 57,
+    "velocity": 63,
+    "start_s": 28.008464,
+    "end_s": 30.470052
+   },
+   {
+    "tick": 21120,
+    "dur": 1920,
+    "midi": 62,
+    "velocity": 59,
+    "start_s": 27.998698,
+    "end_s": 30.470052
+   },
+   {
+    "tick": 23040,
+    "dur": 3840,
+    "midi": 55,
+    "velocity": 67,
+    "start_s": 30.511068,
+    "end_s": 35.470052
+   },
+   {
+    "tick": 23040,
+    "dur": 1920,
+    "midi": 60,
+    "velocity": 60,
+    "start_s": 30.499349,
+    "end_s": 32.970052
+   },
+   {
+    "tick": 23040,
+    "dur": 1920,
+    "midi": 64,
+    "velocity": 66,
+    "start_s": 30.520833,
+    "end_s": 32.970052
+   },
+   {
+    "tick": 24960,
+    "dur": 1920,
+    "midi": 59,
+    "velocity": 73,
+    "start_s": 32.998047,
+    "end_s": 35.470052
+   },
+   {
+    "tick": 24960,
+    "dur": 3840,
+    "midi": 62,
+    "velocity": 65,
+    "start_s": 33.001302,
+    "end_s": 37.970052
+   },
+   {
+    "tick": 26880,
+    "dur": 1920,
+    "midi": 54,
+    "velocity": 63,
+    "start_s": 35.488281,
+    "end_s": 37.970052
+   },
+   {
+    "tick": 26880,
+    "dur": 1920,
+    "midi": 57,
+    "velocity": 61,
+    "start_s": 35.496094,
+    "end_s": 37.970052
+   },
+   {
+    "tick": 28800,
+    "dur": 5760,
+    "midi": 55,
+    "velocity": 72,
+    "start_s": 38.005208,
+    "end_s": 45.470052
+   },
+   {
+    "tick": 28800,
+    "dur": 1920,
+    "midi": 59,
+    "velocity": 74,
+    "start_s": 37.982422,
+    "end_s": 40.470052
+   },
+   {
+    "tick": 28800,
+    "dur": 3840,
+    "midi": 64,
+    "velocity": 62,
+    "start_s": 38.001953,
+    "end_s": 42.970052
+   },
+   {
+    "tick": 30720,
+    "dur": 1920,
+    "midi": 60,
+    "velocity": 66,
+    "start_s": 40.492839,
+    "end_s": 42.970052
+   },
+   {
+    "tick": 32640,
+    "dur": 1920,
+    "midi": 59,
+    "velocity": 70,
+    "start_s": 43.013021,
+    "end_s": 45.470052
+   },
+   {
+    "tick": 32640,
+    "dur": 1920,
+    "midi": 62,
+    "velocity": 68,
+    "start_s": 43.007812,
+    "end_s": 45.470052
+   },
+   {
+    "tick": 34560,
+    "dur": 1920,
+    "midi": 54,
+    "velocity": 74,
+    "start_s": 45.494792,
+    "end_s": 47.970052
+   },
+   {
+    "tick": 34560,
+    "dur": 1920,
+    "midi": 57,
+    "velocity": 60,
+    "start_s": 45.488932,
+    "end_s": 47.970052
+   },
+   {
+    "tick": 34560,
+    "dur": 1920,
+    "midi": 60,
+    "velocity": 69,
+    "start_s": 45.504557,
+    "end_s": 47.970052
+   },
+   {
+    "tick": 36480,
+    "dur": 5760,
+    "midi": 55,
+    "velocity": 66,
+    "start_s": 47.990885,
+    "end_s": 55.5
+   },
+   {
+    "tick": 36480,
+    "dur": 5760,
+    "midi": 59,
+    "velocity": 65,
+    "start_s": 47.992188,
+    "end_s": 55.5
+   },
+   {
+    "tick": 36480,
+    "dur": 3840,
+    "midi": 64,
+    "velocity": 67,
+    "start_s": 47.996094,
+    "end_s": 52.970052
+   },
+   {
+    "tick": 40320,
+    "dur": 1920,
+    "midi": 62,
+    "velocity": 64,
+    "start_s": 53.005859,
+    "end_s": 55.5
+   }
+  ]
+ },
+ "sources": {
+  "rhythm": "truth",
+  "harmony": "truth",
+  "melody": "truth",
+  "lyrics": "truth",
+  "notes": "truth"
+ },
+ "warnings": []
+}

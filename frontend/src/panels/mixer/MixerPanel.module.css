@@ -1,0 +1,256 @@
+.root {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--ot-bg-panel);
+  min-height: 0;
+  min-width: 0;
+}
+
+.toolbar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-4);
+  height: 30px;
+  padding: 0 var(--ot-space-4);
+  border-bottom: 1px solid var(--ot-divider);
+  background: var(--ot-bg-panel);
+}
+.toolbarLabel {
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-sm);
+}
+.toolbarNote {
+  color: var(--ot-text-faint);
+  font-size: var(--ot-font-size-sm);
+}
+
+.strips {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  gap: var(--ot-gap);
+  background: var(--ot-gutter);
+}
+
+.channelArea {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  gap: var(--ot-gap);
+  overflow-x: auto;
+  overflow-y: hidden;
+  background: var(--ot-bg-panel-alt);
+}
+
+.empty {
+  margin: auto;
+  color: var(--ot-text-faint);
+  font-size: var(--ot-font-size-sm);
+}
+
+/* ---- channel strip ---------------------------------------------------- */
+.strip {
+  flex: none;
+  width: 78px;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--ot-bg-panel);
+  border-top: 3px solid var(--strip-color);
+}
+.master {
+  width: 84px;
+  background: var(--ot-bg-panel);
+  border-left: 1px solid var(--ot-border);
+}
+.dimmed .faderArea,
+.dimmed .stripName {
+  opacity: 0.45;
+}
+.loadingStrip {
+  opacity: 0.6;
+}
+
+.stripHeader {
+  flex: none;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--ot-space-3);
+  background: var(--ot-bg-header);
+  border-bottom: 1px solid var(--ot-divider);
+}
+.stripName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--ot-text-strong);
+  font-size: var(--ot-font-size-sm);
+  font-weight: var(--ot-weight-medium);
+}
+
+.msRow {
+  flex: none;
+  display: flex;
+  justify-content: center;
+  gap: var(--ot-space-2);
+  padding: var(--ot-space-3) var(--ot-space-2);
+  height: 30px;
+}
+.msSpacer {
+  height: var(--ot-control-h-sm);
+}
+.msBtn {
+  width: 22px;
+  height: var(--ot-control-h-sm);
+  padding: 0;
+  border: 1px solid var(--ot-border);
+  border-radius: var(--ot-radius);
+  background: var(--ot-bg-control);
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-xs);
+  font-weight: var(--ot-weight-bold);
+  line-height: 1;
+}
+.msBtn:hover:not(:disabled) {
+  background: var(--ot-bg-control-hover);
+  color: var(--ot-text);
+}
+.msBtn:disabled {
+  opacity: 0.4;
+}
+.muteOn,
+.muteOn:hover:not(:disabled) {
+  background: var(--ot-mute);
+  border-color: var(--ot-mute);
+  color: var(--ot-gutter);
+}
+.soloOn,
+.soloOn:hover:not(:disabled) {
+  background: var(--ot-solo);
+  border-color: var(--ot-solo);
+  color: var(--ot-gutter);
+}
+
+.faderArea {
+  flex: 1;
+  min-height: 80px;
+  display: flex;
+  justify-content: center;
+  gap: var(--ot-space-2);
+  padding: var(--ot-space-3) var(--ot-space-2) var(--ot-space-2);
+}
+.loadingLabel {
+  margin: auto;
+  color: var(--ot-text-faint);
+  font-size: var(--ot-font-size-xs);
+}
+
+/* ---- fader ------------------------------------------------------------- */
+.fader {
+  position: relative;
+  display: flex;
+  gap: 2px;
+  height: 100%;
+  outline: none;
+  cursor: ns-resize;
+  touch-action: none;
+}
+.fader:focus-visible .faderCap {
+  outline: 1px solid var(--ot-focus-ring);
+  outline-offset: 1px;
+}
+.disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.faderScale {
+  position: relative;
+  width: 20px;
+  height: 100%;
+}
+.faderTick {
+  position: absolute;
+  right: 0;
+  transform: translateY(50%);
+  color: var(--ot-scale-text);
+  font-size: 9px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+.faderTrack {
+  position: relative;
+  width: 20px;
+  height: 100%;
+}
+.faderGroove {
+  position: absolute;
+  left: 50%;
+  top: 7px;
+  bottom: 7px;
+  width: 3px;
+  margin-left: -1.5px;
+  border-radius: 2px;
+  background: var(--ot-bg-inset);
+  box-shadow: inset 0 0 0 1px var(--ot-gutter);
+}
+.faderUnity {
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  height: 1px;
+  background: var(--ot-border-strong);
+}
+.faderCap {
+  position: absolute;
+  left: 0;
+  width: 20px;
+  height: 14px;
+  border-radius: var(--ot-radius);
+  background: linear-gradient(to bottom, var(--ot-bg-control-active), var(--ot-bg-control));
+  border: 1px solid var(--ot-border-strong);
+  box-shadow: 0 1px 2px var(--ot-overlay);
+}
+.faderCap::after {
+  content: '';
+  position: absolute;
+  left: 3px;
+  right: 3px;
+  top: 50%;
+  height: 1px;
+  margin-top: -0.5px;
+  background: var(--strip-color, var(--ot-text));
+}
+
+/* ---- meter ------------------------------------------------------------- */
+.meter {
+  width: 11px;
+  height: 100%;
+  display: block;
+  cursor: pointer;
+}
+
+/* ---- readout ----------------------------------------------------------- */
+.readout,
+.readoutInput {
+  flex: none;
+  margin: var(--ot-space-2) var(--ot-space-3) var(--ot-space-3);
+  height: var(--ot-control-h-sm);
+  border: 1px solid var(--ot-border);
+  border-radius: var(--ot-radius);
+  background: var(--ot-bg-inset);
+  color: var(--ot-timecode);
+  font-size: var(--ot-font-size-sm);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  padding: 0;
+  min-width: 0;
+}
+.readoutInput {
+  color: var(--ot-text-strong);
+  outline: 1px solid var(--ot-focus-ring);
+}

@@ -1,0 +1,41 @@
+[project]
+name = "overtone-vocals"
+version = "0.1.0"
+description = "Overtone ML tool: vocal melody (SwiftF0 + note segmentation) and lyrics (Whisper large-v3-turbo on MLX)"
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = [
+    "swift-f0==0.3.0",
+    "onnxruntime>=1.19",
+    "mlx-whisper==0.4.3",
+    "mlx>=0.25",
+    "huggingface-hub>=0.24",
+    "numpy>=2",
+    "scipy>=1.13",
+    "soundfile>=0.12",
+    "soxr>=0.5",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "mir_eval>=0.8", "pydantic>=2.9"]
+
+[tool.uv]
+# Run as `python -m overtone_vocals` from this folder; the project itself is not installed.
+package = false
+# Overtone targets Apple Silicon Macs (MLX, Core ML/ONNX); resolve for that platform only.
+environments = ["sys_platform == 'darwin' and platform_machine == 'arm64'"]
+# mlx-whisper lists torch as a dependency, but only its checkpoint converter (convert.py,
+# never imported here) uses it; transcription is pure MLX + numba. Leaving torch out saves
+# ~1 GB and thousands of files (each costs a 1 MB cluster on the exFAT project volume).
+# sympy would come in with torch; its wheel also trips uv on exFAT (AppleDouble "._isympy.1").
+override-dependencies = ["torch; sys_platform == 'never'", "sympy; sys_platform == 'never'"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+# exFAT: macOS writes "._*" AppleDouble files next to every file; never collect them.
+addopts = "-p no:cacheprovider --ignore-glob=**/._*"
+markers = [
+    "slow: runs a real model (SwiftF0 on fixtures, or Whisper on the 30 s excerpt); deselect with -m 'not slow'",
+    "benchmark: full-song evaluation on data/test-songs (opt in with OVERTONE_VOCALS_BENCH=1)",
+]

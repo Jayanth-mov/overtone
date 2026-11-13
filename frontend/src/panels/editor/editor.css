@@ -1,0 +1,767 @@
+/*
+ * Editor panel styles. Colours, fonts and sizes come from theme/tokens.css only.
+ * Layout variables set on .ot-ed:
+ *   --ed-left   width of the track-header column (multitrack) or 0
+ *   --ed-right  width of the dB/Hz scale (waveform) or of the track scrollbar (multitrack)
+ */
+.ot-ed {
+  --ed-left: 0px;
+  --ed-right: 46px;
+  container-type: inline-size;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--ot-bg-panel);
+  color: var(--ot-text);
+  font-size: var(--ot-font-size);
+}
+
+/* The root takes keyboard focus on click (editor/focus.ts); the dock frame shows which panel is focused. */
+.ot-ed:focus {
+  outline: none;
+}
+
+.ot-ed-canvas-wrap {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+}
+
+.ot-ed-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ---- overview navigator ------------------------------------------------- */
+.ot-ed-overview {
+  flex: none;
+  height: 26px;
+  margin: var(--ot-space-2) var(--ot-space-2) var(--ot-space-1);
+  border: 1px solid var(--ot-border-subtle);
+  background: var(--ot-bg-inset);
+  overflow: hidden;
+  touch-action: none;
+}
+
+.ot-ed-overview-playhead {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+  background: var(--ot-playhead);
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* ---- main area: header (ruler + lanes), body, overlay -------------------- */
+.ot-ed-main {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  margin: 0 var(--ot-space-2);
+  border: 1px solid var(--ot-divider);
+  background: var(--ot-editor-bg);
+  overscroll-behavior: none;
+  touch-action: none;
+}
+
+.ot-ed-head {
+  flex: none;
+  display: flex;
+  border-bottom: 1px solid var(--ot-divider);
+}
+
+.ot-ed-head-left {
+  flex: none;
+  width: var(--ed-left);
+  display: flex;
+  flex-direction: column;
+  background: var(--ot-bg-header);
+  border-right: 1px solid var(--ot-divider);
+  cursor: default;
+}
+
+.ot-ed-axis {
+  flex: 1;
+}
+
+.ot-ed-head-right {
+  flex: none;
+  width: var(--ed-right);
+  display: flex;
+  flex-direction: column;
+  background: var(--ot-bg-panel-alt);
+  border-left: 1px solid var(--ot-divider);
+  cursor: default;
+  overflow: hidden;
+}
+
+.ot-ed-head-label {
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-2);
+  padding: 0 var(--ot-space-3);
+  font-size: var(--ot-font-size-xs);
+  color: var(--ot-text-dim);
+  white-space: nowrap;
+  overflow: hidden;
+  border-bottom: 1px solid var(--ot-border-subtle);
+}
+
+.ot-ed-head-label:last-child {
+  border-bottom: none;
+}
+
+.ot-ed-head-label.is-ruler {
+  background: var(--ot-ruler-bg);
+}
+
+.ot-ed-head-label.is-compact {
+  padding: 0 var(--ot-space-2);
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--ot-text-faint);
+}
+
+.ot-ed-head-title {
+  color: var(--ot-text-faint);
+}
+
+.ot-ed-fmt {
+  height: 16px;
+  padding: 0 var(--ot-space-2);
+  border: 1px solid var(--ot-border);
+  border-radius: var(--ot-radius);
+  background: var(--ot-bg-control);
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-xs);
+  line-height: 14px;
+}
+
+.ot-ed-fmt:hover {
+  background: var(--ot-bg-control-hover);
+  color: var(--ot-text-strong);
+}
+
+.ot-ed-body {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ot-ed-hint {
+  position: absolute;
+  top: 2px;
+  right: calc(var(--ed-right) + 8px);
+  z-index: 3;
+  padding: 1px var(--ot-space-3);
+  border-radius: var(--ot-radius);
+  background: var(--ot-bg-menu);
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-xs);
+  pointer-events: none;
+}
+
+/* ---- waveform mode bands ------------------------------------------------ */
+.ot-ed-bands {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ot-ed-band {
+  flex: 1 1 0;
+  min-height: 24px;
+  display: flex;
+}
+
+.ot-ed-band-main {
+  flex: 1;
+}
+
+.ot-ed-band-scale {
+  flex: none;
+  width: var(--ed-right);
+  cursor: default;
+}
+
+.ot-ed-splitter {
+  flex: none;
+  height: 6px;
+  display: grid;
+  place-items: center;
+  background: var(--ot-bg-panel);
+  border-top: 1px solid var(--ot-divider);
+  border-bottom: 1px solid var(--ot-divider);
+  cursor: row-resize;
+  touch-action: none;
+}
+
+.ot-ed-splitter-grip {
+  width: 28px;
+  height: 2px;
+  border-top: 1px solid var(--ot-text-faint);
+  border-bottom: 1px solid var(--ot-text-faint);
+}
+
+.ot-ed-splitter:hover .ot-ed-splitter-grip {
+  border-color: var(--ot-text-dim);
+}
+
+/* ---- multitrack mode ------------------------------------------------------ */
+.ot-ed-tracks {
+  flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background: var(--ot-bg-panel);
+}
+
+.ot-ed-track {
+  display: flex;
+  flex: none;
+  border-bottom: 1px solid var(--ot-divider);
+}
+
+.ot-ed-track.is-master {
+  border-top: 1px solid var(--ot-border);
+}
+
+.ot-ed-clip {
+  flex: 1;
+}
+
+.ot-ed-thead {
+  flex: none;
+  width: var(--ed-left);
+  display: flex;
+  background: var(--ot-bg-header);
+  border-right: 1px solid var(--ot-divider);
+  cursor: default;
+  overflow: hidden;
+}
+
+.ot-ed-thead.is-master {
+  background: var(--ot-bg-panel-alt);
+}
+
+.ot-ed-thead-color {
+  flex: none;
+  width: 4px;
+}
+
+.ot-ed-thead-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--ot-space-2);
+  padding: var(--ot-space-3) var(--ot-space-3) var(--ot-space-2) var(--ot-space-4);
+}
+
+.ot-ed-thead-row {
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-2);
+  min-width: 0;
+  color: var(--ot-text-dim);
+}
+
+.ot-ed-thead-note {
+  font-size: var(--ot-font-size-xs);
+  color: var(--ot-text-faint);
+}
+
+.ot-ed-tname {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--ot-text-strong);
+  font-weight: var(--ot-weight-medium);
+}
+
+.ot-ed-ms {
+  flex: none;
+  width: 18px;
+  height: 16px;
+  padding: 0;
+  border: 1px solid var(--ot-border);
+  border-radius: var(--ot-radius);
+  background: var(--ot-bg-control);
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-xs);
+  font-weight: var(--ot-weight-bold);
+  line-height: 14px;
+}
+
+.ot-ed-ms:hover:not(:disabled) {
+  background: var(--ot-bg-control-hover);
+  color: var(--ot-text-strong);
+}
+
+.ot-ed-ms.is-mute[aria-pressed='true'] {
+  background: var(--ot-mute);
+  border-color: var(--ot-mute);
+  color: var(--ot-bg-inset);
+}
+
+.ot-ed-ms.is-solo[aria-pressed='true'] {
+  background: var(--ot-solo);
+  border-color: var(--ot-solo);
+  color: var(--ot-bg-inset);
+}
+
+.ot-ed-ms:disabled,
+.ot-ed-slider:disabled {
+  opacity: 0.4;
+}
+
+.ot-ed-vol {
+  gap: var(--ot-space-3);
+}
+
+.ot-ed-slider {
+  flex: 1;
+  min-width: 40px;
+  height: 14px;
+  margin: 0;
+  background: transparent;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.ot-ed-slider::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 2px;
+  background: var(--ot-bg-inset);
+  box-shadow: inset 0 0 0 1px var(--ot-border-subtle);
+}
+
+.ot-ed-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 9px;
+  height: 9px;
+  margin-top: -3px;
+  border-radius: 50%;
+  background: var(--ot-text);
+}
+
+.ot-ed-slider:hover:not(:disabled)::-webkit-slider-thumb {
+  background: var(--ot-text-strong);
+}
+
+.ot-ed-db {
+  flex: none;
+  width: 30px;
+  text-align: right;
+  font-size: var(--ot-font-size-xs);
+  color: var(--ot-timecode);
+}
+
+.ot-ed-seg {
+  display: flex;
+  border: 1px solid var(--ot-border);
+  border-radius: var(--ot-radius);
+  overflow: hidden;
+}
+
+.ot-ed-seg button {
+  height: 16px;
+  padding: 0 var(--ot-space-3);
+  border: none;
+  background: var(--ot-bg-control);
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-xs);
+}
+
+.ot-ed-seg button + button {
+  border-left: 1px solid var(--ot-border);
+}
+
+.ot-ed-seg button[aria-pressed='true'] {
+  background: var(--ot-accent-dim);
+  color: var(--ot-text-on-accent);
+}
+
+.ot-ed-seg button:disabled {
+  opacity: 0.4;
+}
+
+.ot-ed-meter {
+  flex: none;
+  display: flex;
+  gap: 1px;
+  padding: var(--ot-space-3) var(--ot-space-2) var(--ot-space-3) 0;
+}
+
+.ot-ed-meter-bar {
+  position: relative;
+  width: 3px;
+  background: linear-gradient(to top, var(--ot-meter-green) 0%, var(--ot-meter-green) 70%, var(--ot-meter-yellow) 87%, var(--ot-meter-red) 100%);
+}
+
+.ot-ed-meter-cover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  background: var(--ot-meter-bg);
+}
+
+.ot-ed-meter-hold {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--ot-meter-peak);
+}
+
+.ot-ed-track-placeholder .ot-ed-placeholder-body {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-5);
+  padding: 0 var(--ot-space-6);
+  color: var(--ot-text-dim);
+  background: var(--ot-bg-panel);
+}
+
+/* ---- overlay: playhead, selection, loop ------------------------------------ */
+.ot-ed-overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--ed-left);
+  right: var(--ed-right);
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.ot-ed-sel {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  background: var(--ot-selection);
+  box-shadow: inset 1px 0 0 var(--ot-selection-edge), inset -1px 0 0 var(--ot-selection-edge);
+}
+
+.ot-ed-sel-ruler {
+  position: absolute;
+  left: 0;
+  height: 5px;
+  background: var(--ot-selection-edge);
+}
+
+.ot-ed-loop {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 4px;
+  background: var(--ot-accent);
+}
+
+.ot-ed-playhead {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+  background: var(--ot-playhead);
+  will-change: transform;
+}
+
+.ot-ed-playhead-handle {
+  position: absolute;
+  left: -5px;
+  width: 11px;
+  height: 12px;
+  background: var(--ot-playhead);
+  clip-path: polygon(0 0, 100% 0, 100% 58%, 50% 100%, 0 58%);
+}
+
+/* ---- horizontal scrollbar ------------------------------------------------- */
+.ot-ed-hscroll {
+  flex: none;
+  height: 14px;
+  display: flex;
+  padding: var(--ot-space-1) var(--ot-space-2);
+  background: var(--ot-bg-panel);
+}
+
+.ot-ed-hscroll-pad-left {
+  flex: none;
+  width: var(--ed-left);
+}
+
+.ot-ed-hscroll-pad-right {
+  flex: none;
+  width: var(--ed-right);
+}
+
+.ot-ed-hscroll-track {
+  position: relative;
+  flex: 1;
+  border-radius: 5px;
+  background: var(--ot-bg-inset);
+  touch-action: none;
+}
+
+.ot-ed-hscroll-thumb {
+  position: absolute;
+  top: 1px;
+  bottom: 1px;
+  left: 0;
+  border-radius: 4px;
+  background: var(--ot-border-strong);
+}
+
+.ot-ed-hscroll-track.is-full .ot-ed-hscroll-thumb {
+  background: var(--ot-border);
+}
+
+.ot-ed-hscroll-thumb:hover,
+.ot-ed-hscroll-thumb.is-dragging {
+  background: var(--ot-text-faint);
+}
+
+/* ---- transport strip ------------------------------------------------------ */
+.ot-ed-transport {
+  flex: none;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-5);
+  padding: 0 var(--ot-space-4);
+  background: var(--ot-bg-panel);
+  cursor: default;
+}
+
+.ot-ed-timecode {
+  flex: none;
+  min-width: 150px;
+  padding: 0 var(--ot-space-2);
+  border: none;
+  background: transparent;
+  color: var(--ot-timecode);
+  font-size: var(--ot-font-size-timecode);
+  font-weight: 300;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
+  line-height: 36px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.ot-ed-timecode:hover {
+  color: var(--ot-accent-hover);
+}
+
+.ot-ed-tgroup {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.ot-ed-tbtn {
+  width: 26px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: none;
+  border-radius: var(--ot-radius);
+  background: transparent;
+  color: var(--ot-text);
+  transition: background var(--ot-transition), color var(--ot-transition);
+}
+
+.ot-ed-tbtn:hover:not(:disabled) {
+  background: var(--ot-bg-control-hover);
+  color: var(--ot-text-strong);
+}
+
+.ot-ed-tbtn:active:not(:disabled) {
+  background: var(--ot-bg-control-active);
+}
+
+.ot-ed-tbtn[aria-pressed='true'] {
+  background: var(--ot-accent-bg);
+  color: var(--ot-accent);
+}
+
+.ot-ed-tbtn.is-play[aria-pressed='true'] {
+  background: transparent;
+  color: var(--ot-ok);
+}
+
+.ot-ed-tbtn.is-record {
+  color: var(--ot-record);
+}
+
+.ot-ed-tbtn:disabled {
+  opacity: 0.35;
+}
+
+.ot-ed-tstatus {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-3);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: var(--ot-font-size-sm);
+  color: var(--ot-text-dim);
+}
+
+.ot-ed-spinner {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border: 1.5px solid var(--ot-border-strong);
+  border-top-color: var(--ot-accent);
+  border-radius: 50%;
+  animation: ot-ed-spin 0.9s linear infinite;
+}
+
+@keyframes ot-ed-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ot-ed-chip {
+  height: 18px;
+  padding: 0 var(--ot-space-3);
+  border: 1px solid var(--ot-border);
+  border-radius: var(--ot-radius);
+  background: transparent;
+  color: var(--ot-text-faint);
+  font-size: var(--ot-font-size-xs);
+}
+
+.ot-ed-chip + .ot-ed-chip {
+  margin-left: 2px;
+}
+
+.ot-ed-chip:hover {
+  color: var(--ot-text-strong);
+  background: var(--ot-bg-control-hover);
+}
+
+.ot-ed-chip[aria-pressed='true'] {
+  color: var(--ot-text-strong);
+  background: var(--ot-bg-control);
+  border-color: var(--ot-border-strong);
+}
+
+/* Narrow editors drop the optional groups first. */
+@container (max-width: 980px) {
+  .ot-ed-lanechips {
+    display: none;
+  }
+}
+
+@container (max-width: 760px) {
+  .ot-ed-displaymodes,
+  .ot-ed-tstatus {
+    display: none;
+  }
+  .ot-ed-timecode {
+    min-width: 0;
+    font-size: var(--ot-font-size-xl);
+  }
+}
+
+/* ---- empty / preparing states ------------------------------------------- */
+.ot-ed-overview-empty {
+  position: relative;
+}
+
+.ot-ed-empty {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  margin: 0 var(--ot-space-2);
+  border: 1px solid var(--ot-divider);
+  background: var(--ot-editor-bg);
+}
+
+.ot-ed-empty-card {
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--ot-space-3);
+  padding: var(--ot-space-6);
+  text-align: center;
+}
+
+.ot-ed-empty-icon {
+  color: var(--ot-text-faint);
+}
+
+.ot-ed-empty-title {
+  color: var(--ot-text-strong);
+  font-size: var(--ot-font-size-lg);
+  font-weight: var(--ot-weight-medium);
+}
+
+.ot-ed-empty-detail {
+  color: var(--ot-text-dim);
+  line-height: 1.5;
+}
+
+.ot-ed-progress {
+  width: 160px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--ot-bg-inset);
+  box-shadow: inset 0 0 0 1px var(--ot-border-subtle);
+  overflow: hidden;
+}
+
+.ot-ed-progress.is-wide {
+  width: 240px;
+  margin-top: var(--ot-space-3);
+}
+
+.ot-ed-progress > div {
+  height: 100%;
+  background: var(--ot-accent);
+  transition: width 200ms ease-out;
+}
+
+.ot-ed-textbtn {
+  height: var(--ot-control-h-sm);
+  padding: 0 var(--ot-space-4);
+  border: 1px solid var(--ot-border-strong);
+  border-radius: var(--ot-radius);
+  background: var(--ot-bg-control);
+  color: var(--ot-text-strong);
+  font-size: var(--ot-font-size-sm);
+}
+
+.ot-ed-textbtn:hover {
+  background: var(--ot-bg-control-hover);
+}

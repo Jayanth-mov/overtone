@@ -1,0 +1,66 @@
+[project]
+name = "overtone-notes"
+version = "0.1.0"
+description = "Overtone ML tool: instrument note transcription (Transkun v2 for piano, Basic Pitch for guitar/bass/other)"
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = [
+    # Piano: Transkun v2. The weights (pretrained/2.0.pt + 2.0.conf) ship inside the wheel.
+    "transkun==2.0.1",
+    "torch>=2.6",
+    "torchaudio>=2.6",    # transkun builds its mel filterbank with torchaudio.functional
+    "moduleconf>=0.1.4",  # transkun's model config loader
+    # Guitar / bass / other: Basic Pitch. Pinned (no release since Aug 2024); we only use the
+    # ONNX model that ships in the wheel and run it with ONNX Runtime -- never TensorFlow.
+    "basic-pitch==0.4.0",
+    "onnxruntime>=1.20",
+    "numpy>=2",
+    "scipy>=1.14",
+    "soundfile>=0.12",
+    "soxr>=0.5",
+    "mir-eval>=0.8",      # transkun imports it; our evaluation uses its transcription metrics
+    "pretty-midi>=0.2.10",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+# Run as `python -m overtone_notes` from this folder; the project itself is not installed.
+package = false
+# Overtone targets Apple Silicon Macs (PyTorch MPS); resolve for that platform only.
+environments = ["sys_platform == 'darwin' and platform_machine == 'arm64'"]
+# Dependencies we never import, removed from the environment ('never' is a platform that does
+# not exist, so the requirement can never apply):
+# * sympy: torch only needs it for torch.compile / fx symbolic shapes. Its wheel ships a man
+#   page in a `.data` folder; on this exFAT volume macOS writes a "._isympy.1" AppleDouble file
+#   next to it during the install, and uv aborts with "RECORD file doesn't match".
+# * basic-pitch's TensorFlow / Core ML / librosa stack: we run its ONNX model ourselves and
+#   decode notes with our own port of its note-creation code (overtone_notes/basicpitch.py).
+# * transkun's training, plotting and evaluation extras (it lists them as hard requirements).
+override-dependencies = [
+    "sympy; sys_platform == 'never'",
+    "tensorflow; sys_platform == 'never'",
+    "tensorflow-macos; sys_platform == 'never'",
+    "tflite-runtime; sys_platform == 'never'",
+    "coremltools; sys_platform == 'never'",
+    "librosa; sys_platform == 'never'",
+    "resampy; sys_platform == 'never'",
+    "scikit-learn; sys_platform == 'never'",
+    "ncls; sys_platform == 'never'",
+    "seaborn; sys_platform == 'never'",
+    "matplotlib; sys_platform == 'never'",
+    "tensorboard; sys_platform == 'never'",
+    "torch-optimizer; sys_platform == 'never'",
+    "sox; sys_platform == 'never'",
+    "pydub; sys_platform == 'never'",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+# exFAT: macOS writes "._*" AppleDouble files next to every file; never collect them.
+addopts = "-p no:cacheprovider --ignore-glob=**/._*"
+markers = [
+    "slow: runs a real transcription model on fixture audio (tens of seconds); deselect with -m 'not slow'",
+]

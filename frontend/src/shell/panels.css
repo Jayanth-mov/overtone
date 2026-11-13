@@ -1,0 +1,439 @@
+/*
+ * Styles for the shell's library panels: Files, History, Properties, Markers,
+ * Selection/View. Imported by each of those panels.
+ */
+
+/* ---- Files ------------------------------------------------------------------------ */
+.ot-files .ot-panel-toolbar .ot-search {
+  width: 150px;
+  margin-left: auto;
+}
+.ot-files .ot-search .ot-input {
+  height: 20px;
+}
+.ot-files-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  outline: none;
+}
+.ot-files-table {
+  min-width: 552px; /* overridden inline from the column widths */
+}
+.ot-files-table tbody tr {
+  cursor: default;
+}
+.ot-files-table tbody tr.is-open td {
+  color: var(--ot-text-value);
+}
+.ot-files-table tbody tr.is-open.is-selected td {
+  background: var(--ot-bg-row-active);
+}
+.ot-files-scroll:focus-within .ot-files-table tbody tr.is-open td {
+  background: var(--ot-bg-selected);
+  color: var(--ot-text-strong);
+}
+/* Row whose context menu is open: outlined (Finder style); the open song stays as it is. */
+.ot-files-table tbody tr.is-context td {
+  box-shadow:
+    inset 0 1px 0 var(--ot-accent),
+    inset 0 -1px 0 var(--ot-accent);
+}
+.ot-files-table tbody tr.is-context td:first-child {
+  box-shadow:
+    inset 1px 0 0 var(--ot-accent),
+    inset 0 1px 0 var(--ot-accent),
+    inset 0 -1px 0 var(--ot-accent);
+}
+.ot-files-table tbody tr.is-context td:last-child {
+  box-shadow:
+    inset -1px 0 0 var(--ot-accent),
+    inset 0 1px 0 var(--ot-accent),
+    inset 0 -1px 0 var(--ot-accent);
+}
+.ot-files-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.ot-files-name > svg {
+  flex: none;
+  color: var(--ot-text-dim);
+}
+.ot-files-name > span {
+  flex: 0 1 auto;
+  min-width: 48px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+/* The artist gives way first when the column is narrow. */
+.ot-files-name .ot-files-artist {
+  flex: 0 6 auto;
+  min-width: 0;
+  color: var(--ot-text-faint);
+}
+tr.is-open .ot-files-name > svg {
+  color: var(--ot-text-value);
+}
+.ot-status-cell {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.ot-status-cell > svg {
+  flex: none;
+}
+.ot-status-cell > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ot-status-cell .ot-progress {
+  flex: none;
+  width: 44px;
+}
+.ot-status-cell.is-ok > svg {
+  color: var(--ot-ok);
+}
+.ot-status-cell.is-warn > svg {
+  color: var(--ot-warn);
+}
+.ot-status-cell.is-error {
+  color: var(--ot-error);
+}
+.ot-status-cell.is-busy > svg {
+  color: var(--ot-info);
+}
+.ot-status-cell.is-idle {
+  color: var(--ot-text-dim);
+}
+
+/* ---- History ------------------------------------------------------------------------ */
+.ot-history-song {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--ot-text-strong);
+}
+.ot-stages {
+  margin: 0;
+  padding: 2px 0 6px;
+  list-style: none;
+}
+.ot-stage {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  gap: 0 7px;
+  padding: 3px var(--ot-space-4) 3px var(--ot-space-4);
+}
+.ot-stage:hover {
+  background: var(--ot-bg-hover);
+}
+.ot-stage.is-running {
+  background: var(--ot-bg-row-active);
+}
+.ot-stage-icon {
+  display: flex;
+  align-items: center;
+  height: 18px;
+  color: var(--ot-text-faint);
+}
+.ot-stage.is-done .ot-stage-icon {
+  color: var(--ot-ok);
+}
+.ot-stage.is-running .ot-stage-icon {
+  color: var(--ot-info);
+}
+.ot-stage.is-error .ot-stage-icon {
+  color: var(--ot-error);
+}
+.ot-stage-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  height: 18px;
+}
+.ot-stage-name {
+  flex: none;
+  color: var(--ot-text-strong);
+}
+.ot-stage.is-pending .ot-stage-name,
+.ot-stage.is-skipped .ot-stage-name {
+  color: var(--ot-text-dim);
+}
+.ot-stage-model {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--ot-text-faint);
+  font-size: var(--ot-font-size-sm);
+}
+.ot-stage-time {
+  flex: none;
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-sm);
+  font-variant-numeric: tabular-nums;
+}
+.ot-stage-rerun {
+  width: 18px;
+  height: 18px;
+  visibility: hidden;
+}
+.ot-stage:hover .ot-stage-rerun,
+.ot-stage-rerun:focus-visible {
+  visibility: visible;
+}
+.ot-stage-progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 14px;
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-sm);
+  font-variant-numeric: tabular-nums;
+}
+.ot-stage-progress .ot-progress {
+  flex: 1;
+}
+.ot-stage-msg {
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-sm);
+  overflow-wrap: anywhere;
+}
+.ot-stage-error {
+  margin-top: 2px;
+  padding: 3px 6px;
+  border-left: 2px solid var(--ot-error);
+  background: var(--ot-error-bg);
+  color: var(--ot-text-strong);
+  font-size: var(--ot-font-size-sm);
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+
+/* ---- Properties ---------------------------------------------------------------------- */
+.ot-props .ot-kv {
+  padding-top: 6px;
+  padding-bottom: 8px;
+}
+.ot-props .ot-kv > dt {
+  line-height: 20px;
+}
+.ot-props .ot-kv > dd {
+  min-height: 20px;
+}
+.ot-inline-input {
+  width: 100%;
+  height: 20px;
+  padding: 0 5px;
+  margin-left: -6px;
+  border: 1px solid transparent;
+  border-radius: var(--ot-radius);
+  background: transparent;
+  color: var(--ot-text-strong);
+  font-size: var(--ot-font-size);
+  outline: none;
+  user-select: text;
+}
+.ot-inline-input:hover {
+  border-color: var(--ot-border);
+  background: var(--ot-bg-inset);
+}
+.ot-inline-input:focus {
+  border-color: var(--ot-accent);
+  background: var(--ot-bg-inset);
+}
+.ot-inline-input::placeholder {
+  color: var(--ot-text-faint);
+}
+.ot-fix-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+.ot-fix-row .ot-fix-value {
+  min-width: 56px;
+  color: var(--ot-text-strong);
+  font-variant-numeric: tabular-nums;
+}
+.ot-fix-row .ot-btn {
+  padding: 0 7px;
+}
+.ot-fix-row .ot-select-wrap .ot-select {
+  height: var(--ot-control-h-sm);
+  font-size: var(--ot-font-size-sm);
+}
+.ot-fix-row .ot-icon-btn {
+  width: 20px;
+  height: 18px;
+  border: 1px solid var(--ot-border);
+  background: var(--ot-bg-control);
+  color: var(--ot-text);
+}
+.ot-props-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 var(--ot-space-5) var(--ot-space-4);
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-sm);
+}
+.ot-stem-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.ot-stem-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 16px;
+  padding: 0 6px 0 5px;
+  border-radius: 8px;
+  background: var(--ot-bg-control);
+  color: var(--ot-text);
+  font-size: var(--ot-font-size-xs);
+}
+.ot-stem-chip::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--chip-color, var(--ot-text-dim));
+}
+.ot-warnings {
+  margin: 0;
+  padding: 4px var(--ot-space-5) 10px;
+  list-style: none;
+}
+.ot-warnings li {
+  display: grid;
+  grid-template-columns: 14px minmax(0, 1fr);
+  gap: 7px;
+  padding: 3px 0;
+  color: var(--ot-text);
+  line-height: 1.45;
+}
+.ot-warnings li > svg {
+  margin-top: 2px;
+  color: var(--ot-warn);
+}
+.ot-confidence {
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-sm);
+}
+.ot-confidence.is-low {
+  color: var(--ot-warn);
+}
+
+/* ---- Markers -------------------------------------------------------------------------- */
+/* "7 sections · 48 chords": one line, truncated when the column is narrow. */
+.ot-markers-count {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--ot-font-size-sm);
+}
+.ot-markers-table tbody tr {
+  cursor: default;
+}
+.ot-markers-table tbody tr.is-current td {
+  background: var(--ot-bg-row-active);
+  color: var(--ot-text-value);
+}
+.ot-markers-table tbody tr.is-current td:first-child {
+  box-shadow: inset 2px 0 0 var(--ot-accent);
+}
+.ot-markers-table tr.is-section td {
+  color: var(--ot-text-strong);
+}
+.ot-marker-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.ot-marker-name > svg {
+  flex: none;
+}
+.ot-marker-name > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ot-marker-name.is-section > svg {
+  color: var(--ot-marker);
+}
+.ot-marker-name.is-chord > svg {
+  color: var(--ot-text-dim);
+}
+.ot-marker-conf {
+  color: var(--ot-warn);
+  font-size: var(--ot-font-size-xs);
+}
+
+/* ---- Selection / View ---------------------------------------------------------------------- */
+.ot-selview {
+  display: grid;
+  grid-template-columns: max-content repeat(3, minmax(58px, 1fr));
+  align-items: center;
+  column-gap: 6px;
+  row-gap: 3px;
+  padding: 8px 10px;
+}
+.ot-selview-head {
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-sm);
+  text-align: left;
+  padding-left: 4px;
+}
+.ot-selview-label {
+  color: var(--ot-text-dim);
+}
+.ot-time-field {
+  height: 20px;
+  min-width: 0;
+  width: 100%;
+  padding: 0 3px;
+  border: 1px solid transparent;
+  border-radius: var(--ot-radius);
+  background: transparent;
+  color: var(--ot-text-value);
+  font-size: var(--ot-font-size);
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+button.ot-time-field:hover:not(:disabled) {
+  color: var(--ot-text-value-hover);
+  border-color: var(--ot-border);
+  background: var(--ot-bg-inset);
+  cursor: text;
+}
+button.ot-time-field:disabled {
+  color: var(--ot-text-faint);
+}
+input.ot-time-field {
+  border-color: var(--ot-accent);
+  background: var(--ot-bg-inset);
+  color: var(--ot-text-strong);
+  outline: none;
+  user-select: text;
+}
+input.ot-time-field.is-invalid {
+  border-color: var(--ot-error);
+}
+.ot-selview-foot {
+  padding: 0 12px 6px;
+  color: var(--ot-text-faint);
+  font-size: var(--ot-font-size-xs);
+}

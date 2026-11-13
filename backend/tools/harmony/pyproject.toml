@@ -1,0 +1,37 @@
+[project]
+name = "overtone-harmony"
+version = "0.1.0"
+description = "Overtone ML tool: chord recognition (ISMIR-2019 large-vocabulary, BTC) and global key estimation"
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = [
+    "torch>=2.6",
+    "numpy>=2",
+    "scipy>=1.13",
+    "librosa>=0.11",
+    "soundfile>=0.12",
+    "soxr>=0.5",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "mir_eval>=0.8", "pydantic>=2.9"]
+
+[tool.uv]
+# Run as `python -m overtone_harmony` from this folder; the project itself is not installed.
+package = false
+# Overtone targets Apple Silicon Macs (PyTorch MPS); resolve for that platform only.
+environments = ["sys_platform == 'darwin' and platform_machine == 'arm64'"]
+# sympy is only needed by torch.compile / torch.fx symbolic shapes, which this tool never
+# uses. Its wheel ships a man page in a `.data` folder; on the exFAT project volume macOS
+# writes a "._isympy.1" AppleDouble file next to it during install, and uv then aborts with
+# "RECORD file doesn't match wheel contents". Leave it out.
+override-dependencies = ["sympy; sys_platform == 'never'"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+# exFAT: macOS writes "._*" AppleDouble files next to every file; never collect them.
+addopts = "-p no:cacheprovider --ignore-glob=**/._*"
+markers = [
+    "slow: runs a real chord model on fixture audio (needs `setup` first; tens of seconds)",
+]

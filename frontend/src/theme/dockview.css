@@ -1,0 +1,250 @@
+/*
+ * Dockview theme "overtone": Audition-like panel chrome.
+ * Near-black gutters between dark-grey panel groups, a tab strip in the panel
+ * colour with small labels, a light underline under the visible tab, a panel
+ * menu glyph next to it, and a blue frame + underline on the focused group.
+ * Applied with the DockviewTheme object in src/shell/dock/DockWorkspace.tsx.
+ */
+.dockview-theme-overtone {
+  color-scheme: dark;
+  --dv-paneview-active-outline-color: var(--ot-accent);
+  --dv-tabs-and-actions-container-font-size: var(--ot-font-size);
+  --dv-tabs-and-actions-container-height: var(--ot-tab-h);
+  --dv-drag-over-background-color: var(--ot-accent-bg);
+  --dv-drag-over-border-color: var(--ot-accent);
+  --dv-drag-over-border: 1px solid var(--ot-accent);
+  --dv-edge-dock-indicator-color: var(--ot-accent);
+  --dv-edge-drop-strip-size: 6px;
+  --dv-tabs-container-scrollbar-color: var(--ot-border-strong);
+  --dv-icon-hover-background-color: var(--ot-bg-control-hover);
+  --dv-floating-box-shadow: var(--ot-shadow-dialog);
+  --dv-floating-border: 1px solid var(--ot-border);
+  --dv-overlay-z-index: 999;
+  --dv-tab-font-size: var(--ot-font-size);
+  --dv-border-radius: 0px;
+  --dv-tab-margin: 0;
+  --dv-tab-margin-block: 0;
+  --dv-tab-margin-inline: 0;
+  --dv-sash-color: transparent;
+  --dv-active-sash-color: var(--ot-accent-dim);
+  --dv-active-sash-transition-duration: 0.1s;
+  --dv-active-sash-transition-delay: 0.2s;
+  --dv-spacing-padding: 0px;
+  --dv-tab-border-radius: 0px;
+  --dv-sash-border-radius: 0px;
+  --dv-dropdown-border-radius: var(--ot-radius);
+  --dv-tab-close-icon-size: 10px;
+  --dv-floating-group-border: 1px solid var(--ot-border);
+  --dv-floating-group-dragging-opacity: 0.6;
+  --dv-floating-titlebar-height: 12px;
+  --dv-floating-titlebar-background-color: var(--ot-bg-app);
+  --dv-floating-titlebar-border-bottom: 1px solid var(--ot-border-subtle);
+  /* Tab-group chips are not used (tabGroupAccent: 'off'); keep them neutral if they ever appear. */
+  --dv-tab-group-color-grey: var(--ot-border-strong);
+  --dv-tab-group-color-blue: var(--ot-accent);
+  --dv-tab-group-color-red: var(--ot-error);
+  --dv-tab-group-color-yellow: var(--ot-solo);
+  --dv-tab-group-color-green: var(--ot-ok);
+  --dv-tab-group-color-pink: var(--ot-stem-guitar);
+  --dv-tab-group-color-purple: var(--ot-stem-vocals);
+  --dv-tab-group-color-cyan: var(--ot-stem-bass);
+  --dv-tab-group-color-orange: var(--ot-warn);
+  --dv-tab-group-chip-padding: 2px 6px;
+  --dv-tab-group-chip-border-radius: 2px;
+  --dv-tab-group-chip-font-size: 11px;
+  --dv-tab-group-line-height: 2px;
+  --dv-tab-group-line-opacity: 0.6;
+
+  --dv-group-view-background-color: var(--ot-bg-panel);
+  --dv-tabs-and-actions-container-background-color: var(--ot-bg-panel);
+  --dv-activegroup-visiblepanel-tab-background-color: transparent;
+  --dv-activegroup-hiddenpanel-tab-background-color: transparent;
+  --dv-inactivegroup-visiblepanel-tab-background-color: transparent;
+  --dv-inactivegroup-hiddenpanel-tab-background-color: transparent;
+  --dv-tab-divider-color: transparent;
+  --dv-activegroup-visiblepanel-tab-color: var(--ot-text-strong);
+  --dv-activegroup-hiddenpanel-tab-color: var(--ot-text-dim);
+  --dv-inactivegroup-visiblepanel-tab-color: var(--ot-text);
+  --dv-inactivegroup-hiddenpanel-tab-color: var(--ot-text-dim);
+  --dv-separator-border: transparent;
+  --dv-paneview-header-border-color: var(--ot-border);
+  --dv-context-menu-background-color: var(--ot-bg-menu);
+  --dv-scrollbar-background-color: var(--ot-border-strong);
+  --dv-smart-guides-color: var(--ot-accent);
+
+  height: 100%;
+  width: 100%;
+  background-color: var(--ot-gutter);
+}
+
+/* The grid root shows the gutter colour between groups. */
+.dockview-theme-overtone.dv-dockview,
+.dockview-theme-overtone .dv-dockview {
+  background-color: var(--ot-gutter);
+}
+
+/* ---- groups -------------------------------------------------------------------- */
+.dockview-theme-overtone .dv-groupview {
+  position: relative;
+  background-color: var(--ot-bg-panel);
+}
+/* Focused group: 1px blue frame drawn above the content, never intercepting input. */
+.dockview-theme-overtone .dv-groupview.dv-active-group::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--ot-focus-frame);
+  pointer-events: none;
+  z-index: 20;
+}
+.dockview-theme-overtone .dv-groupview > .dv-content-container {
+  position: relative;
+}
+
+/* ---- tab strip ----------------------------------------------------------------- */
+.dockview-theme-overtone .dv-tabs-and-actions-container {
+  padding-left: var(--ot-space-2);
+  border-bottom: 1px solid var(--ot-border-subtle);
+  box-sizing: border-box;
+}
+.dockview-theme-overtone .dv-tab {
+  padding: 0 var(--ot-space-4);
+  font-size: var(--ot-font-size);
+  line-height: 1;
+}
+.dockview-theme-overtone .dv-tab:focus-visible::after,
+.dockview-theme-overtone .dv-tab:has(:focus-visible)::after {
+  outline: 1px solid var(--ot-focus-ring) !important;
+}
+.dockview-theme-overtone .dv-tabs-overflow-dropdown-default {
+  color: var(--ot-text-dim);
+  padding: 0 var(--ot-space-3);
+}
+.dockview-theme-overtone .dv-tabs-overflow-container {
+  background: var(--ot-bg-menu);
+  border: 1px solid var(--ot-border);
+  box-shadow: var(--ot-shadow-menu);
+  border-radius: var(--ot-radius);
+  padding: var(--ot-space-2) 0;
+}
+.dockview-theme-overtone .dv-tabs-overflow-container .dv-tab {
+  height: 22px;
+  color: var(--ot-text);
+}
+.dockview-theme-overtone .dv-tabs-overflow-container .dv-tab:hover {
+  background: var(--ot-menu-hover);
+  color: var(--ot-menu-hover-text);
+}
+
+/* Our tab renderer (src/shell/dock/tabRenderer.ts). */
+.ot-tab {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 100%;
+  white-space: nowrap;
+}
+.ot-tab-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ot-tab-badge {
+  display: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ot-accent);
+}
+.ot-tab.has-badge .ot-tab-badge {
+  display: inline-block;
+}
+.ot-tab-menu {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  color: var(--ot-text-dim);
+  visibility: hidden;
+}
+.ot-tab-menu:hover {
+  background: var(--ot-bg-control-hover);
+  color: var(--ot-text-strong);
+}
+.dv-tab.dv-active-tab .ot-tab-menu {
+  visibility: visible;
+}
+.ot-tab[data-location='headerOverflow'] .ot-tab-menu {
+  display: none;
+}
+/* Underline under the visible tab (label + glyph), Audition style. */
+.dv-tab.dv-active-tab .ot-tab[data-location='header']::after {
+  content: '';
+  position: absolute;
+  left: -1px;
+  right: -1px;
+  bottom: 2px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--ot-tab-underline);
+}
+.dv-groupview.dv-active-group .dv-tab.dv-active-tab .ot-tab[data-location='header']::after {
+  background: var(--ot-tab-underline-focus);
+}
+
+/* ---- sashes (splitters) --------------------------------------------------------- */
+.dockview-theme-overtone .dv-split-view-container > .dv-sash-container > .dv-sash {
+  transition: background-color 0.1s ease-in-out;
+}
+
+/* ---- drag and drop ---------------------------------------------------------------- */
+.dockview-theme-overtone .dv-drop-target-container .dv-drop-target-anchor,
+.dockview-theme-overtone .dv-drop-target > .dv-drop-target-dropzone > .dv-drop-target-selection {
+  border: 1px solid var(--ot-accent);
+  background-color: var(--ot-accent-bg);
+}
+.dockview-theme-overtone .dv-tab.dv-tab-dragging {
+  background: var(--ot-bg-tab-active);
+  color: var(--ot-text-strong);
+}
+
+/* ---- floating groups -------------------------------------------------------------- */
+.dockview-theme-overtone .dv-resize-container {
+  border: 1px solid var(--ot-border-strong);
+  box-shadow: var(--ot-shadow-dialog);
+}
+
+/* ---- empty dock (watermark) ------------------------------------------------------- */
+.ot-dock-watermark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ot-space-4);
+  width: 100%;
+  height: 100%;
+  background: var(--ot-bg-panel);
+  color: var(--ot-text-dim);
+}
+.ot-dock-watermark button {
+  height: var(--ot-control-h);
+  padding: 0 var(--ot-space-5);
+  border: 1px solid var(--ot-border);
+  border-radius: var(--ot-radius);
+  background: var(--ot-bg-control);
+  color: var(--ot-text-strong);
+}
+
+/* Panel content host. */
+.ot-dock-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--ot-bg-panel);
+}

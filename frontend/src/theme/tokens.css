@@ -1,0 +1,174 @@
+/*
+ * Overtone design tokens. Every colour, font and size in the UI comes from here.
+ * The look is a dark pro-audio workspace (inspired by Adobe Audition's panels),
+ * with Overtone's own name, icons and identity.
+ * Components must use these variables, never literal colours.
+ */
+:root {
+  color-scheme: dark;
+
+  /* ---- surfaces ---------------------------------------------------------- */
+  --ot-gutter: #0e0e0e;          /* space between panels */
+  --ot-bg-app: #161616;          /* app chrome: menu bar, toolbar, status bar */
+  --ot-bg-panel: #232323;        /* panel body */
+  --ot-bg-panel-alt: #1d1d1d;    /* alternating rows, sub-areas */
+  --ot-bg-header: #262626;       /* panel tab strip */
+  --ot-bg-tab-active: #2e2e2e;   /* active panel tab */
+  --ot-bg-inset: #141414;        /* fields, lists, editor surrounds */
+  --ot-bg-control: #2c2c2c;      /* buttons, inputs */
+  --ot-bg-control-hover: #363636;
+  --ot-bg-control-active: #424242;
+  --ot-bg-hover: #2f2f2f;        /* hovered row */
+  --ot-bg-selected: #1f3b5c;     /* selected row */
+  --ot-bg-menu: #2b2b2b;         /* dropdown menus, popovers */
+  --ot-overlay: rgba(0, 0, 0, 0.55);
+
+  /* ---- lines ------------------------------------------------------------- */
+  --ot-border: #383838;
+  --ot-border-strong: #4a4a4a;
+  --ot-border-subtle: #2a2a2a;
+  --ot-divider: #0e0e0e;
+
+  /* ---- text -------------------------------------------------------------- */
+  --ot-text: #c4c4c4;
+  --ot-text-strong: #ececec;
+  --ot-text-dim: #8c8c8c;
+  --ot-text-faint: #5e5e5e;
+  --ot-text-on-accent: #ffffff;
+
+  /* ---- accents ----------------------------------------------------------- */
+  --ot-accent: #2d8ceb;          /* focus outline, active tool, links */
+  --ot-accent-hover: #4a9ff0;
+  --ot-accent-dim: #1d5fa3;
+  --ot-accent-bg: rgba(45, 140, 235, 0.16);
+  --ot-focus-ring: #2680eb;
+  --ot-timecode: #3d9bff;        /* big transport timecode */
+
+  /* ---- states ------------------------------------------------------------ */
+  --ot-ok: #3fbf5f;
+  --ot-warn: #e7a33a;
+  --ot-error: #e5484d;
+  --ot-info: #3d9bff;
+  --ot-mute: #3fbf5f;            /* M button lit */
+  --ot-solo: #e7c63a;            /* S button lit */
+  --ot-record: #e5322d;          /* R / record */
+
+  /* ---- editor ------------------------------------------------------------ */
+  --ot-editor-bg: #0f1210;       /* waveform background */
+  --ot-wave: #2fe07a;            /* waveform fill */
+  --ot-wave-outline: #6cf2a3;
+  --ot-wave-dim: #1b6b3f;        /* waveform outside selection/view */
+  --ot-wave-center: rgba(47, 224, 122, 0.25);
+  --ot-grid: rgba(255, 255, 255, 0.06);
+  --ot-grid-strong: rgba(255, 255, 255, 0.14);
+  --ot-ruler-bg: #1a1a1a;
+  --ot-ruler-text: #9a9a9a;
+  --ot-playhead: #ff3b30;
+  --ot-selection: rgba(255, 255, 255, 0.16);
+  --ot-selection-edge: rgba(255, 255, 255, 0.55);
+  --ot-loop: rgba(45, 140, 235, 0.22);
+  --ot-marker: #e7c63a;
+  --ot-scale-text: #7d7d7d;      /* dB / Hz scale labels */
+
+  /* ---- stems (also used for tracks, mixer strips, practice lanes) ------- */
+  --ot-stem-mix: #2fe07a;
+  --ot-stem-vocals: #a970ff;
+  --ot-stem-drums: #e0a43a;
+  --ot-stem-bass: #2fc4b2;
+  --ot-stem-guitar: #e86fb0;
+  --ot-stem-piano: #4c8dff;
+  --ot-stem-other: #5ccf6a;
+
+  /* ---- musical lanes ----------------------------------------------------- */
+  --ot-lane-section: #3a3f4a;
+  --ot-lane-chord: #2c3440;
+  --ot-lane-chord-text: #dfe8f5;
+  --ot-lane-beat: rgba(255, 255, 255, 0.18);
+  --ot-lane-downbeat: rgba(255, 255, 255, 0.4);
+  --ot-note-target: #a970ff;     /* practice: target notes */
+  --ot-note-hit: #3fbf5f;
+  --ot-note-miss: #e5484d;
+  --ot-note-pending: #6b6b6b;
+  --ot-live-pitch: #ffd166;      /* practice: live pitch trace */
+
+  /* ---- meters ------------------------------------------------------------ */
+  --ot-meter-bg: #0b0b0b;
+  --ot-meter-green: #2fe07a;
+  --ot-meter-yellow: #e7d23a;
+  --ot-meter-red: #ff3b30;
+  --ot-meter-peak: #ffffff;
+
+  /* ---- typography -------------------------------------------------------- */
+  --ot-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "Segoe UI", system-ui, sans-serif;
+  --ot-font-mono: "SF Mono", ui-monospace, Menlo, Monaco, Consolas, monospace;
+  --ot-font-size: 12px;
+  --ot-font-size-sm: 11px;
+  --ot-font-size-xs: 10px;
+  --ot-font-size-lg: 13px;
+  --ot-font-size-xl: 15px;
+  --ot-font-size-timecode: 26px;
+  --ot-line-height: 1.35;
+  --ot-weight-normal: 400;
+  --ot-weight-medium: 500;
+  --ot-weight-bold: 600;
+
+  /* ---- geometry ---------------------------------------------------------- */
+  --ot-radius: 2px;
+  --ot-radius-lg: 4px;
+  --ot-gap: 2px;                 /* gutter width between panels */
+  --ot-space-1: 2px;
+  --ot-space-2: 4px;
+  --ot-space-3: 6px;
+  --ot-space-4: 8px;
+  --ot-space-5: 12px;
+  --ot-space-6: 16px;
+  --ot-control-h: 22px;
+  --ot-control-h-sm: 18px;
+  --ot-tab-h: 24px;
+  --ot-menubar-h: 22px;
+  --ot-toolbar-h: 32px;
+  --ot-statusbar-h: 22px;
+  --ot-row-h: 20px;
+  --ot-scrollbar: 10px;
+
+  /* ---- motion & depth ---------------------------------------------------- */
+  --ot-transition: 80ms ease-out;
+  --ot-shadow-menu: 0 6px 18px rgba(0, 0, 0, 0.55);
+  --ot-z-menu: 1000;
+  --ot-z-modal: 2000;
+  --ot-z-toast: 3000;
+
+  /* ---- shell additions (workspace chrome) -------------------------------- */
+  --ot-dock-gap: 3px;            /* gutter between docked panel groups (dockview theme gap) */
+  --ot-tab-underline: #9a9a9a;   /* active tab underline in an unfocused panel group */
+  --ot-tab-underline-focus: var(--ot-accent);
+  --ot-focus-frame: #2a7fd8;     /* 1px frame around the focused panel group */
+  --ot-text-value: #4ea1f3;      /* editable numeric values (Selection/View, properties) */
+  --ot-text-value-hover: #79b8f7;
+  --ot-bg-menubar: #1b1b1b;
+  --ot-bg-toolbar: #1f1f1f;
+  --ot-bg-statusbar: #1b1b1b;
+  --ot-bg-dialog: #2a2a2a;
+  --ot-bg-dialog-header: #232323;
+  --ot-bg-tooltip: #3a3a3a;
+  --ot-bg-row-active: #2a2f36;   /* keyboard-focused / current row */
+  --ot-menu-hover: #2d73c4;      /* highlighted menu item */
+  --ot-menu-hover-text: #ffffff;
+  --ot-ok-bg: rgba(63, 191, 95, 0.14);
+  --ot-warn-bg: rgba(231, 163, 58, 0.14);
+  --ot-error-bg: rgba(229, 72, 77, 0.14);
+  --ot-info-bg: rgba(61, 155, 255, 0.14);
+  --ot-banner-error-bg: #3a1d1e;
+  --ot-banner-error-border: #6b2a2d;
+  --ot-progress-track: #151515;
+  --ot-progress-fill: var(--ot-accent);
+  --ot-drop-overlay: rgba(10, 14, 20, 0.72);
+  --ot-kbd-bg: #343434;
+  --ot-kbd-border: #4a4a4a;
+  --ot-shadow-dialog: 0 18px 48px rgba(0, 0, 0, 0.6), 0 2px 8px rgba(0, 0, 0, 0.4);
+  --ot-shadow-toast: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --ot-z-overlay: 1500;          /* drag-and-drop import overlay */
+  --ot-z-tray: 2500;             /* upload tray */
+  --ot-logo-bg: #0f1410;
+  --ot-logo-border: #2b3a2f;
+}

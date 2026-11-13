@@ -1,0 +1,532 @@
+/*
+ * Generic, dense pro-audio controls. Any panel may use these classes:
+ *   .ot-btn (.is-primary .is-danger .is-small)   .ot-icon-btn (.is-active)
+ *   .ot-input  .ot-select  .ot-seg > button (.is-active)   .ot-check
+ *   .ot-table  .ot-progress  .ot-kbd  .ot-empty  .ot-badge
+ *   .ot-panel  .ot-panel-toolbar  .ot-panel-body  .ot-panel-footer
+ *   .ot-section-head  .ot-kv  .ot-spin  .ot-value
+ * All colours come from tokens.css.
+ */
+
+/* ---- buttons --------------------------------------------------------------- */
+.ot-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ot-space-2);
+  height: var(--ot-control-h);
+  padding: 0 var(--ot-space-5);
+  border: 1px solid var(--ot-border);
+  border-radius: var(--ot-radius);
+  background: var(--ot-bg-control);
+  color: var(--ot-text-strong);
+  font-size: var(--ot-font-size);
+  white-space: nowrap;
+  transition: background var(--ot-transition), border-color var(--ot-transition);
+}
+.ot-btn:hover:not(:disabled) {
+  background: var(--ot-bg-control-hover);
+  border-color: var(--ot-border-strong);
+}
+.ot-btn:active:not(:disabled) {
+  background: var(--ot-bg-control-active);
+}
+.ot-btn:disabled {
+  color: var(--ot-text-faint);
+  border-color: var(--ot-border-subtle);
+}
+.ot-btn.is-primary {
+  background: var(--ot-accent-dim);
+  border-color: var(--ot-accent);
+  color: var(--ot-text-on-accent);
+}
+.ot-btn.is-primary:hover:not(:disabled) {
+  background: var(--ot-accent);
+  border-color: var(--ot-accent-hover);
+}
+.ot-btn.is-danger {
+  border-color: var(--ot-error);
+  color: var(--ot-text-on-accent);
+  background: var(--ot-error-bg);
+}
+.ot-btn.is-danger:hover:not(:disabled) {
+  background: var(--ot-error);
+}
+.ot-btn.is-small {
+  height: var(--ot-control-h-sm);
+  padding: 0 var(--ot-space-3);
+  font-size: var(--ot-font-size-sm);
+}
+.ot-btn svg {
+  flex: none;
+}
+
+.ot-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--ot-control-h);
+  height: var(--ot-control-h);
+  padding: 0;
+  border: 0;
+  border-radius: var(--ot-radius);
+  background: transparent;
+  color: var(--ot-text-dim);
+  flex: none;
+  transition: background var(--ot-transition), color var(--ot-transition);
+}
+.ot-icon-btn:hover:not(:disabled) {
+  background: var(--ot-bg-control-hover);
+  color: var(--ot-text-strong);
+}
+.ot-icon-btn:active:not(:disabled) {
+  background: var(--ot-bg-control-active);
+}
+.ot-icon-btn.is-active {
+  color: var(--ot-accent);
+}
+.ot-icon-btn.is-active:hover:not(:disabled) {
+  color: var(--ot-accent-hover);
+}
+.ot-icon-btn:disabled {
+  color: var(--ot-text-faint);
+  opacity: 0.6;
+}
+
+/* ---- inputs ---------------------------------------------------------------- */
+.ot-input,
+.ot-select {
+  height: var(--ot-control-h);
+  min-width: 0;
+  padding: 0 var(--ot-space-3);
+  border: 1px solid var(--ot-border);
+  border-radius: var(--ot-radius);
+  background: var(--ot-bg-inset);
+  color: var(--ot-text-strong);
+  font-size: var(--ot-font-size);
+  outline: none;
+  user-select: text;
+}
+.ot-input::placeholder {
+  color: var(--ot-text-faint);
+}
+.ot-input:hover,
+.ot-select:hover {
+  border-color: var(--ot-border-strong);
+}
+.ot-input:focus,
+.ot-select:focus,
+.ot-input:focus-visible,
+.ot-select:focus-visible {
+  border-color: var(--ot-accent);
+  outline: none;
+}
+.ot-input.is-invalid {
+  border-color: var(--ot-error);
+}
+.ot-input:disabled,
+.ot-select:disabled {
+  color: var(--ot-text-faint);
+  border-color: var(--ot-border-subtle);
+}
+.ot-select {
+  appearance: none;
+  padding-right: 20px;
+}
+.ot-select-wrap {
+  position: relative;
+  display: inline-flex;
+  min-width: 0;
+}
+.ot-select-wrap > .ot-select {
+  width: 100%;
+}
+.ot-select-wrap > svg {
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--ot-text-dim);
+}
+.ot-select option {
+  background: var(--ot-bg-menu);
+  color: var(--ot-text-strong);
+}
+
+/* ---- segmented control ------------------------------------------------------ */
+.ot-seg {
+  display: inline-flex;
+  border: 1px solid var(--ot-border);
+  border-radius: var(--ot-radius);
+  background: var(--ot-bg-inset);
+  overflow: hidden;
+  flex: none;
+}
+.ot-seg > button {
+  height: calc(var(--ot-control-h) - 2px);
+  padding: 0 var(--ot-space-4);
+  border: 0;
+  border-left: 1px solid var(--ot-border);
+  background: transparent;
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-sm);
+  white-space: nowrap;
+}
+.ot-seg > button:first-child {
+  border-left: 0;
+}
+.ot-seg > button:hover:not(:disabled) {
+  color: var(--ot-text-strong);
+  background: var(--ot-bg-control);
+}
+.ot-seg > button.is-active {
+  color: var(--ot-accent-hover);
+  background: var(--ot-accent-bg);
+}
+
+/* ---- checkbox ---------------------------------------------------------------- */
+.ot-check {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ot-space-3);
+  color: var(--ot-text);
+}
+.ot-check input {
+  accent-color: var(--ot-accent);
+  margin: 0;
+}
+
+/* ---- tables ------------------------------------------------------------------ */
+.ot-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  font-size: var(--ot-font-size);
+}
+.ot-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  height: var(--ot-row-h);
+  padding: 0 var(--ot-space-3);
+  background: var(--ot-bg-panel);
+  border-bottom: 1px solid var(--ot-border-subtle);
+  color: var(--ot-text-dim);
+  font-weight: var(--ot-weight-normal);
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ot-table th.is-sortable:hover {
+  color: var(--ot-text-strong);
+}
+.ot-table th .ot-sort {
+  display: inline-block;
+  margin-left: 2px;
+  vertical-align: -1px;
+  color: var(--ot-text);
+}
+.ot-table td {
+  height: var(--ot-row-h);
+  padding: 0 var(--ot-space-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--ot-text);
+}
+.ot-table .is-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.ot-table tbody tr:hover td {
+  background: var(--ot-bg-hover);
+}
+.ot-table tbody tr.is-selected td {
+  background: var(--ot-bg-selected);
+  color: var(--ot-text-strong);
+}
+.ot-table tbody tr.is-current td {
+  color: var(--ot-text-value);
+}
+.ot-table tbody tr.is-dim td {
+  color: var(--ot-text-faint);
+}
+
+/* ---- progress ----------------------------------------------------------------- */
+.ot-progress {
+  position: relative;
+  height: 4px;
+  min-width: 24px;
+  border-radius: 2px;
+  background: var(--ot-progress-track);
+  overflow: hidden;
+}
+.ot-progress > span {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: var(--ot-progress-fill);
+  border-radius: 2px;
+  transition: width 200ms linear;
+}
+.ot-progress.is-ok > span {
+  background: var(--ot-ok);
+}
+.ot-progress.is-error > span {
+  background: var(--ot-error);
+}
+.ot-progress.is-indeterminate > span {
+  width: 30% !important;
+  animation: ot-indeterminate 1.2s ease-in-out infinite;
+}
+@keyframes ot-indeterminate {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(340%);
+  }
+}
+
+/* ---- keys, badges ------------------------------------------------------------- */
+.ot-kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border: 1px solid var(--ot-kbd-border);
+  border-bottom-width: 2px;
+  border-radius: 3px;
+  background: var(--ot-kbd-bg);
+  color: var(--ot-text-strong);
+  font-family: var(--ot-font);
+  font-size: var(--ot-font-size-xs);
+  line-height: 1;
+}
+.ot-kbd + .ot-kbd {
+  margin-left: 2px;
+}
+.ot-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 16px;
+  padding: 0 5px;
+  border-radius: 8px;
+  background: var(--ot-bg-control);
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-xs);
+  white-space: nowrap;
+}
+.ot-badge.is-ok {
+  background: var(--ot-ok-bg);
+  color: var(--ot-ok);
+}
+.ot-badge.is-warn {
+  background: var(--ot-warn-bg);
+  color: var(--ot-warn);
+}
+.ot-badge.is-error {
+  background: var(--ot-error-bg);
+  color: var(--ot-error);
+}
+.ot-badge.is-info {
+  background: var(--ot-info-bg);
+  color: var(--ot-info);
+}
+
+/* ---- panels ------------------------------------------------------------------- */
+.ot-panel {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  background: var(--ot-bg-panel);
+  color: var(--ot-text);
+  overflow: hidden;
+}
+.ot-panel-toolbar {
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-1);
+  flex: none;
+  height: 28px;
+  padding: 0 var(--ot-space-3);
+}
+.ot-panel-toolbar .ot-spacer {
+  flex: 1;
+}
+.ot-panel-toolbar .ot-divider {
+  width: 1px;
+  height: 16px;
+  margin: 0 var(--ot-space-2);
+  background: var(--ot-border);
+}
+.ot-panel-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+.ot-panel-footer {
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-3);
+  flex: none;
+  height: 24px;
+  padding: 0 var(--ot-space-4);
+  border-top: 1px solid var(--ot-border-subtle);
+  color: var(--ot-text-dim);
+  font-size: var(--ot-font-size-sm);
+}
+.ot-panel-footer .ot-spacer {
+  flex: 1;
+}
+
+.ot-search {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+}
+.ot-search > svg {
+  position: absolute;
+  left: 6px;
+  color: var(--ot-text-dim);
+  pointer-events: none;
+}
+.ot-search > .ot-input {
+  width: 100%;
+  padding-left: 22px;
+}
+
+/* ---- sections and key/value grids --------------------------------------------- */
+.ot-section-head {
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-2);
+  width: 100%;
+  height: 22px;
+  padding: 0 var(--ot-space-3);
+  border: 0;
+  border-top: 1px solid var(--ot-border-subtle);
+  background: var(--ot-bg-panel-alt);
+  color: var(--ot-text-strong);
+  font-weight: var(--ot-weight-medium);
+  text-align: left;
+}
+.ot-section-head:hover {
+  background: var(--ot-bg-hover);
+}
+.ot-section-head .ot-section-extra {
+  margin-left: auto;
+  color: var(--ot-text-dim);
+  font-weight: var(--ot-weight-normal);
+  font-size: var(--ot-font-size-sm);
+}
+.ot-kv {
+  display: grid;
+  grid-template-columns: minmax(84px, max-content) minmax(0, 1fr);
+  align-items: center;
+  column-gap: var(--ot-space-5);
+  row-gap: var(--ot-space-2);
+  margin: 0;
+  padding: var(--ot-space-4) var(--ot-space-5) var(--ot-space-5);
+}
+.ot-kv > dt,
+.ot-kv > .ot-k {
+  margin: 0;
+  color: var(--ot-text-dim);
+  white-space: nowrap;
+}
+.ot-kv > dd,
+.ot-kv > .ot-v {
+  display: flex;
+  align-items: center;
+  gap: var(--ot-space-3);
+  min-width: 0;
+  margin: 0;
+  color: var(--ot-text-strong);
+  overflow: hidden;
+}
+.ot-value {
+  color: var(--ot-text-value);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- empty states --------------------------------------------------------------- */
+.ot-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ot-space-4);
+  height: 100%;
+  min-height: 0;
+  padding: var(--ot-space-6);
+  color: var(--ot-text-dim);
+  text-align: center;
+}
+.ot-empty > svg {
+  color: var(--ot-text-faint);
+}
+.ot-empty-title {
+  color: var(--ot-text-strong);
+  font-size: var(--ot-font-size-lg);
+}
+.ot-empty-text {
+  max-width: 320px;
+  font-size: var(--ot-font-size-sm);
+  line-height: 1.5;
+}
+
+/* ---- misc ------------------------------------------------------------------------ */
+.ot-spin {
+  animation: ot-spin 0.9s linear infinite;
+}
+@keyframes ot-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.ot-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ot-dim {
+  color: var(--ot-text-dim);
+}
+.ot-faint {
+  color: var(--ot-text-faint);
+}
+.ot-ok-text {
+  color: var(--ot-ok);
+}
+.ot-warn-text {
+  color: var(--ot-warn);
+}
+.ot-error-text {
+  color: var(--ot-error);
+}
+.ot-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ot-spin,
+  .ot-progress.is-indeterminate > span {
+    animation-duration: 3s;
+  }
+}

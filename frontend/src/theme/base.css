@@ -1,0 +1,81 @@
+/* Global base styles. Panel- and component-specific styles live next to their components. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+/* The app is a fixed-size workspace: the page itself never scrolls. `overflow`
+   on html/body only reaches the viewport, which stays scrollable from script
+   (even with `clip`); `#root` clips instead, so nothing inside the app can make
+   the page any larger than the window, and there is nothing to scroll. */
+#root {
+  overflow: clip;
+}
+
+body {
+  background: var(--ot-gutter);
+  color: var(--ot-text);
+  font-family: var(--ot-font);
+  font-size: var(--ot-font-size);
+  line-height: var(--ot-line-height);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  user-select: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: default;
+}
+
+a {
+  color: var(--ot-accent);
+}
+
+:focus-visible {
+  outline: 1px solid var(--ot-focus-ring);
+  outline-offset: 1px;
+}
+
+::selection {
+  background: var(--ot-accent-dim);
+}
+
+/* Thin dark scrollbars, like a pro-audio app. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ot-border-strong) transparent;
+}
+*::-webkit-scrollbar {
+  width: var(--ot-scrollbar);
+  height: var(--ot-scrollbar);
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--ot-border-strong);
+  border-radius: 5px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.ot-mono {
+  font-family: var(--ot-font-mono);
+}

@@ -1,0 +1,1181 @@
+[
+ {
+  "full_name": "spotify/basic-pitch",
+  "stars": 6048,
+  "license": "Apache-2.0",
+  "pushed_at": "2025-11-13",
+  "archived": false,
+  "description": "A lightweight yet powerful audio-to-MIDI converter with pitch bend detection",
+  "html_url": "https://github.com/spotify/basic-pitch"
+ },
+ {
+  "full_name": "musescore/MuseScore",
+  "stars": 15408,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": "MuseScore is an open source and free music notation software. For support, contribution, bug reports, visit MuseScore.org. Fork and make pull requests!",
+  "html_url": "https://github.com/musescore/MuseScore"
+ },
+ {
+  "full_name": "KimberleyJensen/Mel-Band-Roformer-Vocal-Model",
+  "stars": 437,
+  "license": null,
+  "pushed_at": "2025-01-12",
+  "archived": false,
+  "description": null,
+  "html_url": "https://github.com/KimberleyJensen/Mel-Band-Roformer-Vocal-Model"
+ },
+ {
+  "full_name": "nomadkaraoke/python-audio-separator",
+  "stars": 1487,
+  "license": "MIT",
+  "pushed_at": "2026-10-29",
+  "archived": false,
+  "description": "Easy to use stem (e.g. instrumental/vocals) separation from CLI or as a python package, using a variety of amazing pre-trained models (primarily from UVR)",
+  "html_url": "https://github.com/nomadkaraoke/python-audio-separator"
+ },
+ {
+  "full_name": "ZFTurbo/Music-Source-Separation-Training",
+  "stars": 1634,
+  "license": "MIT",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": "Repository for training models for music source separation.",
+  "html_url": "https://github.com/ZFTurbo/Music-Source-Separation-Training"
+ },
+ {
+  "full_name": "adefossez/demucs",
+  "stars": 3542,
+  "license": "MIT",
+  "pushed_at": "2026-10-26",
+  "archived": false,
+  "description": "Code for the paper Hybrid Spectrogram and Waveform Source Separation",
+  "html_url": "https://github.com/adefossez/demucs",
+  "requested_as": "adefossez/demucs"
+ },
+ {
+  "full_name": "lucidrains/BS-RoFormer",
+  "stars": 1019,
+  "license": "MIT",
+  "pushed_at": "2026-11-04",
+  "archived": false,
+  "description": "Implementation of Band Split Roformer, SOTA Attention network for music source separation out of ByteDance AI Labs",
+  "html_url": "https://github.com/lucidrains/BS-RoFormer"
+ },
+ {
+  "full_name": "nikhilunni/demucs-rs",
+  "stars": 162,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-10-20",
+  "archived": false,
+  "description": "Rust powered waveform source separation",
+  "html_url": "https://github.com/nikhilunni/demucs-rs"
+ },
+ {
+  "full_name": "starrytong/SCNet",
+  "stars": 167,
+  "license": "MIT",
+  "pushed_at": "2025-09-08",
+  "archived": false,
+  "description": null,
+  "html_url": "https://github.com/starrytong/SCNet"
+ },
+ {
+  "full_name": "Anjok07/ultimatevocalremovergui",
+  "stars": 27125,
+  "license": "MIT",
+  "pushed_at": "2026-10-06",
+  "archived": false,
+  "description": " GUI for a Vocal Remover that uses Deep Neural Networks.",
+  "html_url": "https://github.com/Anjok07/ultimatevocalremovergui"
+ },
+ {
+  "full_name": "facebookresearch/sam-audio",
+  "stars": 3745,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-05-26",
+  "archived": false,
+  "description": "The repository provides code for running inference with the Meta Segment Anything Audio Model (SAM-Audio), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
+  "html_url": "https://github.com/facebookresearch/sam-audio"
+ },
+ {
+  "full_name": "ArchiMickey/SubRoformer",
+  "stars": 39,
+  "license": "MIT",
+  "pushed_at": "2026-11-06",
+  "archived": false,
+  "description": "Official repo of SubRoformer with model training and app with real-time source separation",
+  "html_url": "https://github.com/ArchiMickey/SubRoformer"
+ },
+ {
+  "full_name": "deezer/spleeter",
+  "stars": 28527,
+  "license": "MIT",
+  "pushed_at": "2026-10-28",
+  "archived": false,
+  "description": "Deezer source separation library including pretrained models.",
+  "html_url": "https://github.com/deezer/spleeter"
+ },
+ {
+  "full_name": "sigsep/open-unmix-pytorch",
+  "stars": 1521,
+  "license": "MIT",
+  "pushed_at": "2024-06-17",
+  "archived": false,
+  "description": "Open-Unmix - Music Source Separation for PyTorch",
+  "html_url": "https://github.com/sigsep/open-unmix-pytorch"
+ },
+ {
+  "full_name": "kwatcharasupat/query-bandit",
+  "stars": 112,
+  "license": "MIT",
+  "pushed_at": "2025-07-29",
+  "archived": false,
+  "description": "Banquet: A Stem-Agnostic Single-Decoder System for Music Source Separation Beyond Four Stems",
+  "html_url": "https://github.com/kwatcharasupat/query-bandit"
+ },
+ {
+  "full_name": "ModistAndrew/xlance-msr",
+  "stars": 17,
+  "license": "MIT",
+  "pushed_at": "2026-02-12",
+  "archived": false,
+  "description": null,
+  "html_url": "https://github.com/ModistAndrew/xlance-msr"
+ },
+ {
+  "full_name": "asriverwang/BS-RoFormer",
+  "stars": 10,
+  "license": null,
+  "pushed_at": "2026-04-06",
+  "archived": false,
+  "description": "PyTorch implementations of two transformer-based music source separation models.",
+  "html_url": "https://github.com/asriverwang/BS-RoFormer"
+ },
+ {
+  "full_name": "mimbres/YourMT3",
+  "stars": 255,
+  "license": "GPL-3.0",
+  "pushed_at": "2024-11-29",
+  "archived": false,
+  "description": "multi-task and multi-track music transcription for everyone",
+  "html_url": "https://github.com/mimbres/YourMT3"
+ },
+ {
+  "full_name": "muscriptor/muscriptor",
+  "stars": 1958,
+  "license": "MIT",
+  "pushed_at": "2026-10-20",
+  "archived": false,
+  "description": "A multi-instrument music transcription model developed by Kyutai and Mirelo.",
+  "html_url": "https://github.com/muscriptor/muscriptor"
+ },
+ {
+  "full_name": "Yujia-Yan/Transkun",
+  "stars": 518,
+  "license": "MIT",
+  "pushed_at": "2024-11-22",
+  "archived": false,
+  "description": "A simple yet effective Audio-to-Midi Automatic Piano Transcription system",
+  "html_url": "https://github.com/Yujia-Yan/Transkun"
+ },
+ {
+  "full_name": "CPJKU/beat_this",
+  "stars": 481,
+  "license": "MIT",
+  "pushed_at": "2026-05-28",
+  "archived": false,
+  "description": "Accurate and general beat tracker",
+  "html_url": "https://github.com/CPJKU/beat_this"
+ },
+ {
+  "full_name": "CPJKU/partitura",
+  "stars": 382,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-11-08",
+  "archived": false,
+  "description": "A python package for handling modern staff notation of music",
+  "html_url": "https://github.com/CPJKU/partitura"
+ },
+ {
+  "full_name": "TimFelixBeyer/MIDI2ScoreTransformer",
+  "stars": 107,
+  "license": null,
+  "pushed_at": "2024-10-11",
+  "archived": false,
+  "description": "Code for the ISMIR 2024 paper \"End-to-end Piano Performance-MIDI to Score Conversion with Transformers\"",
+  "html_url": "https://github.com/TimFelixBeyer/MIDI2ScoreTransformer"
+ },
+ {
+  "full_name": "nctamer/rubato-transcription",
+  "stars": 4,
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-11-07",
+  "archived": false,
+  "description": "[NeurIPS 2026 Spotlight] Rubato: Transcribing Piano Music with Timestamps",
+  "html_url": "https://github.com/nctamer/rubato-transcription"
+ },
+ {
+  "full_name": "EleutherAI/aria-amt",
+  "stars": 79,
+  "license": "Apache-2.0",
+  "pushed_at": "2025-12-16",
+  "archived": false,
+  "description": "Efficient and robust implementation of seq-to-seq automatic piano transcription.",
+  "html_url": "https://github.com/EleutherAI/aria-amt"
+ },
+ {
+  "full_name": "RickyL-2000/ROSVOT",
+  "stars": 128,
+  "license": "MIT",
+  "pushed_at": "2024-11-20",
+  "archived": false,
+  "description": "Robust Singing Voice Transcription and MIDI Extraction",
+  "html_url": "https://github.com/RickyL-2000/ROSVOT"
+ },
+ {
+  "full_name": "openvpi/GAME",
+  "stars": 300,
+  "license": "MIT",
+  "pushed_at": "2026-10-24",
+  "archived": false,
+  "description": "Generative Adaptive MIDI Extractor",
+  "html_url": "https://github.com/openvpi/GAME"
+ },
+ {
+  "full_name": "qiuqiangkong/piano_transcription_inference",
+  "stars": 503,
+  "license": "MIT",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": null,
+  "html_url": "https://github.com/qiuqiangkong/piano_transcription_inference"
+ },
+ {
+  "full_name": "sony/hFT-Transformer",
+  "stars": 121,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-10-28",
+  "archived": false,
+  "description": "Pytorch implementation of automatic music transcription method that uses a two-level hierarchical frequency-time Transformer architecture (hFT-Transformer).",
+  "html_url": "https://github.com/sony/hFT-Transformer"
+ },
+ {
+  "full_name": "MZehren/ADTOF",
+  "stars": 108,
+  "license": "NOASSERTION",
+  "pushed_at": "2025-09-18",
+  "archived": false,
+  "description": "Additional material for the paper ADTOF: A large dataset of non-synthetic music for automatic drum transcription",
+  "html_url": "https://github.com/MZehren/ADTOF"
+ },
+ {
+  "full_name": "pier-maker92/ADT_STR",
+  "stars": 20,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-09-19",
+  "archived": false,
+  "description": "Automatic Drum Transcription model trained with synthetic data",
+  "html_url": "https://github.com/pier-maker92/ADT_STR"
+ },
+ {
+  "full_name": "cheriell/PM2S",
+  "stars": 87,
+  "license": "MIT",
+  "pushed_at": "2024-10-10",
+  "archived": false,
+  "description": "Performance MIDI to Score (PM2S)",
+  "html_url": "https://github.com/cheriell/PM2S"
+ },
+ {
+  "full_name": "cuthbertLab/music21",
+  "stars": 2624,
+  "license": "BSD-3-Clause",
+  "pushed_at": "2026-11-11",
+  "archived": false,
+  "description": "music21: a Toolkit for Computer-Aided Musical Analysis and Computational Musicology",
+  "html_url": "https://github.com/cuthbertLab/music21"
+ },
+ {
+  "full_name": "DamRsn/NeuralNote",
+  "stars": 3464,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-11-07",
+  "archived": false,
+  "description": "Audio Plugin for Audio to MIDI transcription using deep learning.",
+  "html_url": "https://github.com/DamRsn/NeuralNote"
+ },
+ {
+  "full_name": "magenta/mt3",
+  "stars": 1772,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-10-27",
+  "archived": false,
+  "description": "MT3: Multi-Task Multitrack Music Transcription",
+  "html_url": "https://github.com/magenta/mt3"
+ },
+ {
+  "full_name": "magenta/magenta",
+  "stars": 19784,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-01-06",
+  "archived": true,
+  "description": "Magenta: Music and Art Generation with Machine Intelligence",
+  "html_url": "https://github.com/magenta/magenta"
+ },
+ {
+  "full_name": "Music-and-Culture-Technology-Lab/omnizart",
+  "stars": 2001,
+  "license": "MIT",
+  "pushed_at": "2026-05-31",
+  "archived": false,
+  "description": "Omniscient Mozart, being able to transcribe everything in the music, including vocal, drum, chord, beat, instruments, and more.",
+  "html_url": "https://github.com/Music-and-Culture-Technology-Lab/omnizart"
+ },
+ {
+  "full_name": "lars76/swift-f0",
+  "stars": 200,
+  "license": "MIT",
+  "pushed_at": "2026-09-25",
+  "archived": false,
+  "description": "Fast and accurate fundamental frequency (F0) detector using convolutional neural networks",
+  "html_url": "https://github.com/lars76/swift-f0"
+ },
+ {
+  "full_name": "SonyCSLParis/pesto",
+  "stars": 305,
+  "license": "LGPL-3.0",
+  "pushed_at": "2025-10-15",
+  "archived": false,
+  "description": "Self-supervised learning for real-time pitch estimation",
+  "html_url": "https://github.com/SonyCSLParis/pesto"
+ },
+ {
+  "full_name": "DamRsn/muscriptor.cpp",
+  "stars": 16,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-11-07",
+  "archived": false,
+  "description": "Convert and run Muscriptor audio-to-midi models locally",
+  "html_url": "https://github.com/DamRsn/muscriptor.cpp"
+ },
+ {
+  "full_name": "multimodal-art-projection/YuE",
+  "stars": 13433,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-11-01",
+  "archived": false,
+  "description": "YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing.",
+  "html_url": "https://github.com/multimodal-art-projection/YuE"
+ },
+ {
+  "full_name": "music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition",
+  "stars": 78,
+  "license": "MIT",
+  "pushed_at": "2024-04-09",
+  "archived": false,
+  "description": "Pre-trained models for ISMIR 2019 Paper Large-Vocabulary Chord Transcription via Chord Structure Decomposition",
+  "html_url": "https://github.com/music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition"
+ },
+ {
+  "full_name": "m-bain/whisperX",
+  "stars": 25236,
+  "license": "BSD-2-Clause",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": "WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)",
+  "html_url": "https://github.com/m-bain/whisperX"
+ },
+ {
+  "full_name": "mir-aidj/all-in-one",
+  "stars": 887,
+  "license": "MIT",
+  "pushed_at": "2024-05-09",
+  "archived": false,
+  "description": "All-In-One Music Structure Analyzer",
+  "html_url": "https://github.com/mir-aidj/all-in-one"
+ },
+ {
+  "full_name": "jayg996/BTC-ISMIR19",
+  "stars": 219,
+  "license": "MIT",
+  "pushed_at": "2020-05-23",
+  "archived": false,
+  "description": "[ISMIR 2019] A Bi-Directional Transformer for Musical Chord Recognition",
+  "html_url": "https://github.com/jayg996/BTC-ISMIR19"
+ },
+ {
+  "full_name": "Dream-High/RMVPE",
+  "stars": 336,
+  "license": "Apache-2.0",
+  "pushed_at": "2024-01-25",
+  "archived": false,
+  "description": null,
+  "html_url": "https://github.com/Dream-High/RMVPE"
+ },
+ {
+  "full_name": "QwenLM/Qwen3-ASR",
+  "stars": 3885,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-06-26",
+  "archived": false,
+  "description": "Qwen3-ASR is an open-source series of ASR models developed by the Qwen team at Alibaba Cloud, supporting stable multilingual speech/music/song recognition, language detection and timestamp prediction.",
+  "html_url": "https://github.com/QwenLM/Qwen3-ASR"
+ },
+ {
+  "full_name": "rakuri255/UltraSinger",
+  "stars": 563,
+  "license": "MIT",
+  "pushed_at": "2026-06-30",
+  "archived": false,
+  "description": "AI based tool to convert vocals lyrics and pitch from music to autogenerate Ultrastar Deluxe, Midi and notes. It automatic tapping, adding text, pitch vocals and creates karaoke files.",
+  "html_url": "https://github.com/rakuri255/UltraSinger"
+ },
+ {
+  "full_name": "librosa/librosa",
+  "stars": 8913,
+  "license": "ISC",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": "Python library for audio and music analysis",
+  "html_url": "https://github.com/librosa/librosa"
+ },
+ {
+  "full_name": "ASLP-lab/SongFormer",
+  "stars": 190,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-05-14",
+  "archived": false,
+  "description": null,
+  "html_url": "https://github.com/ASLP-lab/SongFormer"
+ },
+ {
+  "full_name": "deezer/skey",
+  "stars": 75,
+  "license": "MIT",
+  "pushed_at": "2026-10-27",
+  "archived": false,
+  "description": "Self-supervised key estimation model that matches performance with supervised state-of-the-art model.",
+  "html_url": "https://github.com/deezer/skey"
+ },
+ {
+  "full_name": "MTG/essentia",
+  "stars": 3803,
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-11-05",
+  "archived": false,
+  "description": "C++ library for audio and music analysis, description and synthesis, including Python bindings",
+  "html_url": "https://github.com/MTG/essentia"
+ },
+ {
+  "full_name": "mjhydri/BeatNet",
+  "stars": 531,
+  "license": "CC-BY-4.0",
+  "pushed_at": "2026-04-13",
+  "archived": false,
+  "description": "BeatNet is state-of-the-art (Real-Time) and Offline joint music beat, downbeat, tempo, and meter tracking system using CRNN and particle filtering.  (ISMIR 2021's paper implementation).",
+  "html_url": "https://github.com/mjhydri/BeatNet"
+ },
+ {
+  "full_name": "CPJKU/madmom",
+  "stars": 1738,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-03-20",
+  "archived": false,
+  "description": "Python audio and music signal processing library",
+  "html_url": "https://github.com/CPJKU/madmom"
+ },
+ {
+  "full_name": "chrisdonahue/sheetsage",
+  "stars": 472,
+  "license": "NOASSERTION",
+  "pushed_at": "2025-05-14",
+  "archived": false,
+  "description": "Transcribe music into lead sheets!",
+  "html_url": "https://github.com/chrisdonahue/sheetsage"
+ },
+ {
+  "full_name": "maxrmorrison/torchcrepe",
+  "stars": 525,
+  "license": "MIT",
+  "pushed_at": "2025-05-16",
+  "archived": false,
+  "description": "Pytorch implementation of the CREPE pitch tracker",
+  "html_url": "https://github.com/maxrmorrison/torchcrepe"
+ },
+ {
+  "full_name": "c4dm/nnls-chroma",
+  "stars": 16,
+  "license": "GPL-2.0",
+  "pushed_at": "2020-04-24",
+  "archived": false,
+  "description": "A Vamp plugin library for harmony and chord extraction.",
+  "html_url": "https://github.com/c4dm/nnls-chroma"
+ },
+ {
+  "full_name": "jianfch/stable-ts",
+  "stars": 2282,
+  "license": "MIT",
+  "pushed_at": "2026-05-30",
+  "archived": true,
+  "description": "Transcription, forced alignment, and audio indexing with OpenAI's Whisper",
+  "html_url": "https://github.com/jianfch/stable-ts"
+ },
+ {
+  "full_name": "mwaseemrandhawa/ChordFormer",
+  "stars": 8,
+  "license": null,
+  "pushed_at": "2026-09-18",
+  "archived": false,
+  "description": null,
+  "html_url": "https://github.com/mwaseemrandhawa/ChordFormer"
+ },
+ {
+  "full_name": "jhurliman/jams",
+  "stars": 1,
+  "license": "MIT",
+  "pushed_at": "2026-09-29",
+  "archived": false,
+  "description": "Music information retrieval service",
+  "html_url": "https://github.com/jhurliman/jams"
+ },
+ {
+  "full_name": "zhanh-he/casm-beat-tracking",
+  "stars": 1,
+  "license": null,
+  "pushed_at": "2026-10-22",
+  "archived": false,
+  "description": "Code and interactive listening demo for CASM structured post-processing in beat and downbeat tracking",
+  "html_url": "https://github.com/zhanh-he/casm-beat-tracking"
+ },
+ {
+  "full_name": "jaza-syed/mss-alt",
+  "stars": 3,
+  "license": null,
+  "pushed_at": "2025-11-24",
+  "archived": true,
+  "description": null,
+  "html_url": "https://github.com/jaza-syed/mss-alt"
+ },
+ {
+  "full_name": "natecdr/tuttut",
+  "stars": 145,
+  "license": "MIT",
+  "pushed_at": "2026-11-04",
+  "archived": false,
+  "description": "Converts a midi file to guitar tabs (or any fretted string instrument)",
+  "html_url": "https://github.com/natecdr/tuttut"
+ },
+ {
+  "full_name": "tonaljs/tonal",
+  "stars": 4275,
+  "license": null,
+  "pushed_at": "2026-10-14",
+  "archived": false,
+  "description": "A music theory library for Javascript",
+  "html_url": "https://github.com/tonaljs/tonal"
+ },
+ {
+  "full_name": "tombatossals/chords-db",
+  "stars": 592,
+  "license": "MIT",
+  "pushed_at": "2026-05-09",
+  "archived": false,
+  "description": "String Instruments Chords Database. ",
+  "html_url": "https://github.com/tombatossals/chords-db"
+ },
+ {
+  "full_name": "omnibrain/svguitar",
+  "stars": 827,
+  "license": "MIT",
+  "pushed_at": "2026-10-17",
+  "archived": false,
+  "description": "Create beautiful SVG guitar chord charts",
+  "html_url": "https://github.com/omnibrain/svguitar"
+ },
+ {
+  "full_name": "Xiugapurin/Etude",
+  "stars": 20,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-05-02",
+  "archived": false,
+  "description": "Automatic Piano Cover Generation with a Three-Stage Approach \u2014 Extract, strucTUralize, and DEcode.",
+  "html_url": "https://github.com/Xiugapurin/Etude"
+ },
+ {
+  "full_name": "misya11p/amt-apc",
+  "error": "Moved Permanently"
+ },
+ {
+  "full_name": "tanchihpin0517/PiCoGen",
+  "stars": 55,
+  "license": null,
+  "pushed_at": "2025-12-04",
+  "archived": false,
+  "description": "PiCoGen (Piano Cover Generation) is an academic project aimed at developing an automatic piano cover generation system.",
+  "html_url": "https://github.com/tanchihpin0517/PiCoGen"
+ },
+ {
+  "full_name": "sweetcocoa/pop2piano",
+  "stars": 498,
+  "license": null,
+  "pushed_at": "2023-07-11",
+  "archived": false,
+  "description": "Official Repo of the paper \"Pop2Piano : Pop Audio-based Piano Cover Generation\"",
+  "html_url": "https://github.com/sweetcocoa/pop2piano"
+ },
+ {
+  "full_name": "jthickstun/anticipation",
+  "stars": 205,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-07-19",
+  "archived": false,
+  "description": "Anticipatory Autoregressive Models",
+  "html_url": "https://github.com/jthickstun/anticipation"
+ },
+ {
+  "full_name": "PRamoneda/difficulty-prediction-CIPI",
+  "stars": 13,
+  "license": "NOASSERTION",
+  "pushed_at": "2023-10-25",
+  "archived": false,
+  "description": null,
+  "html_url": "https://github.com/PRamoneda/difficulty-prediction-CIPI"
+ },
+ {
+  "full_name": "marcomusy/pianoplayer",
+  "stars": 905,
+  "license": "MIT",
+  "pushed_at": "2026-06-21",
+  "archived": false,
+  "description": "Automatic fingering generator for piano scores",
+  "html_url": "https://github.com/marcomusy/pianoplayer"
+ },
+ {
+  "full_name": "craffel/pretty-midi",
+  "stars": 1050,
+  "license": "MIT",
+  "pushed_at": "2026-11-08",
+  "archived": false,
+  "description": "Utility functions for handling MIDI data in a nice/intuitive way.",
+  "html_url": "https://github.com/craffel/pretty-midi"
+ },
+ {
+  "full_name": "Natooz/MidiTok",
+  "stars": 907,
+  "license": "MIT",
+  "pushed_at": "2026-11-05",
+  "archived": false,
+  "description": "MIDI / symbolic music tokenizers for Deep Learning models \ud83c\udfb6",
+  "html_url": "https://github.com/Natooz/MidiTok"
+ },
+ {
+  "full_name": "andywiggins/tab-cnn",
+  "stars": 86,
+  "license": null,
+  "pushed_at": "2021-10-24",
+  "archived": false,
+  "description": "Guitar Tablature Estimation with a Convolutional Neural Network",
+  "html_url": "https://github.com/andywiggins/tab-cnn"
+ },
+ {
+  "full_name": "Sonata165/music2music_code",
+  "stars": 1,
+  "license": null,
+  "pushed_at": "2025-11-10",
+  "archived": false,
+  "description": null,
+  "html_url": "https://github.com/Sonata165/music2music_code"
+ },
+ {
+  "full_name": "zhaojw1998/AccoMontage-3",
+  "error": "Moved Permanently"
+ },
+ {
+  "full_name": "ElectricAlexis/NotaGen",
+  "stars": 1247,
+  "license": "MIT",
+  "pushed_at": "2025-04-21",
+  "archived": false,
+  "description": "NotaGen: Advancing Musicality in Symbolic Music Generation with Large Language Model Training Paradigms",
+  "html_url": "https://github.com/ElectricAlexis/NotaGen"
+ },
+ {
+  "full_name": "EleutherAI/aria",
+  "stars": 123,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-05-12",
+  "archived": false,
+  "description": "Official repository for the paper: Scaling Self-Supervised Representation Learning for Symbolic Piano Performance (ISMIR 2025)",
+  "html_url": "https://github.com/EleutherAI/aria"
+ },
+ {
+  "full_name": "keshavbhandari/text2score",
+  "stars": 18,
+  "license": null,
+  "pushed_at": "2026-07-22",
+  "archived": false,
+  "description": null,
+  "html_url": "https://github.com/keshavbhandari/text2score"
+ },
+ {
+  "full_name": "Oh-Sheet-Team/oh-sheet",
+  "stars": 396,
+  "license": "MIT",
+  "pushed_at": "2026-05-18",
+  "archived": false,
+  "description": "Turn any song into playable piano sheet music. Paste a YouTube link or upload audio \u2014 get a PDF score. Open-source pipeline: Basic Pitch transcription, two-hand arrangement, RL-trained engraving.",
+  "html_url": "https://github.com/Oh-Sheet-Team/oh-sheet"
+ },
+ {
+  "full_name": "PRamoneda/rubricnet",
+  "stars": 3,
+  "license": "MIT",
+  "pushed_at": "2025-12-02",
+  "archived": false,
+  "description": null,
+  "html_url": "https://github.com/PRamoneda/rubricnet"
+ },
+ {
+  "full_name": "pnlong/PDMX",
+  "stars": 178,
+  "license": "MIT",
+  "pushed_at": "2026-08-04",
+  "archived": false,
+  "description": "PDMX: A Large-Scale Public Domain MusicXML Dataset for Symbolic Music Processing",
+  "html_url": "https://github.com/pnlong/PDMX"
+ },
+ {
+  "full_name": "martijnversluis/ChordSheetJS",
+  "stars": 449,
+  "license": "GPL-2.0",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": "A JavaScript library for parsing and formatting chords and chord sheets",
+  "html_url": "https://github.com/martijnversluis/ChordSheetJS"
+ },
+ {
+  "full_name": "madisonrickert/tutts",
+  "stars": 2,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-06-09",
+  "archived": false,
+  "description": "MIDI to playable guitar tablature in TypeScript: HMM/Viterbi fingering engine (a port of tuttut) plus an alphaTex adapter",
+  "html_url": "https://github.com/madisonrickert/tutts"
+ },
+ {
+  "full_name": "paulrosen/abcjs",
+  "stars": 2373,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-10-16",
+  "archived": false,
+  "description": "javascript for rendering abc music notation",
+  "html_url": "https://github.com/paulrosen/abcjs"
+ },
+ {
+  "full_name": "00sapo/OpenEWLD",
+  "stars": 42,
+  "license": "MIT",
+  "pushed_at": "2020-12-17",
+  "archived": false,
+  "description": "A Public Domain Leadsheet Dataset",
+  "html_url": "https://github.com/00sapo/OpenEWLD"
+ },
+ {
+  "full_name": "CoderLine/alphaTab",
+  "stars": 1924,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": "alphaTab is a cross platform music notation and guitar tablature rendering library.",
+  "html_url": "https://github.com/CoderLine/alphaTab"
+ },
+ {
+  "full_name": "opensheetmusicdisplay/opensheetmusicdisplay",
+  "stars": 2016,
+  "license": "BSD-3-Clause",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": "OpenSheetMusicDisplay renders sheet music in MusicXML format in browsers and headless with NodeJS. Based on VexFlow, OSMD is brought to you by PhonicScore.com.",
+  "html_url": "https://github.com/opensheetmusicdisplay/opensheetmusicdisplay"
+ },
+ {
+  "full_name": "rism-digital/verovio",
+  "stars": 975,
+  "license": "LGPL-3.0",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": "\ud83c\udfb5 Music notation engraving library for MEI with MusicXML and Humdrum support and various toolkits (JavaScript, Python)",
+  "html_url": "https://github.com/rism-digital/verovio"
+ },
+ {
+  "full_name": "djipco/webmidi",
+  "stars": 1723,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-11-11",
+  "archived": false,
+  "description": "Tame the Web MIDI API. Send and receive MIDI messages with ease. Control instruments with user-friendly functions (playNote, sendPitchBend, etc.). React to MIDI input with simple event listeners (noteon, pitchbend, controlchange, etc.).",
+  "html_url": "https://github.com/djipco/webmidi"
+ },
+ {
+  "full_name": "ianprime0509/pitchy",
+  "stars": 139,
+  "license": "0BSD",
+  "pushed_at": "2026-11-05",
+  "archived": false,
+  "description": "A simple pitch detection module for Node.js and the browser.",
+  "html_url": "https://github.com/ianprime0509/pitchy"
+ },
+ {
+  "full_name": "Signalsmith-Audio/signalsmith-stretch",
+  "stars": 580,
+  "license": "MIT",
+  "pushed_at": "2026-10-22",
+  "archived": false,
+  "description": "C++ polyphonic pitch/time library (GitHub mirror)",
+  "html_url": "https://github.com/Signalsmith-Audio/signalsmith-stretch"
+ },
+ {
+  "full_name": "spessasus/spessasynth_lib",
+  "stars": 54,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-11-11",
+  "archived": false,
+  "description": "SoundFont/DLS MIDI Library for web browsers",
+  "html_url": "https://github.com/spessasus/spessasynth_lib"
+ },
+ {
+  "full_name": "danigb/smplr",
+  "stars": 328,
+  "license": null,
+  "pushed_at": "2026-11-06",
+  "archived": false,
+  "description": "A web audio sampler instrument",
+  "html_url": "https://github.com/danigb/smplr"
+ },
+ {
+  "full_name": "Tonejs/Tone.js",
+  "stars": 14897,
+  "license": "MIT",
+  "pushed_at": "2026-11-01",
+  "archived": false,
+  "description": "A Web Audio framework for making interactive music in the browser.",
+  "html_url": "https://github.com/Tonejs/Tone.js"
+ },
+ {
+  "full_name": "pymatchmaker/matchmaker",
+  "stars": 94,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-11-11",
+  "archived": false,
+  "description": "A Python library for Real-time Music Alignment",
+  "html_url": "https://github.com/pymatchmaker/matchmaker"
+ },
+ {
+  "full_name": "bungee-audio-stretch/bungee",
+  "stars": 363,
+  "license": "MPL-2.0",
+  "pushed_at": "2026-10-30",
+  "archived": false,
+  "description": "A C++ library for time-stretching and pitch-shifting audio with high quality in realtime or offline. ",
+  "html_url": "https://github.com/bungee-audio-stretch/bungee"
+ },
+ {
+  "full_name": "MTG/essentia.js",
+  "stars": 872,
+  "license": "AGPL-3.0",
+  "pushed_at": "2025-12-10",
+  "archived": false,
+  "description": "JavaScript library for music/audio analysis and processing powered by Essentia WebAssembly",
+  "html_url": "https://github.com/MTG/essentia.js"
+ },
+ {
+  "full_name": "UltraStar-Deluxe/Play",
+  "stars": 511,
+  "license": "MIT",
+  "pushed_at": "2026-10-21",
+  "archived": false,
+  "description": "Free and open source singing game with song editor for desktop and mobile",
+  "html_url": "https://github.com/UltraStar-Deluxe/Play"
+ },
+ {
+  "full_name": "UltraStar-Deluxe/USDX",
+  "stars": 1313,
+  "license": "GPL-2.0",
+  "pushed_at": "2026-11-07",
+  "archived": false,
+  "description": "The free and open source karaoke singing game UltraStar Deluxe, inspired by Sony SingStar\u2122",
+  "html_url": "https://github.com/UltraStar-Deluxe/USDX"
+ },
+ {
+  "full_name": "YARC-Official/YARG",
+  "stars": 1157,
+  "license": "LGPL-3.0",
+  "pushed_at": "2026-11-08",
+  "archived": false,
+  "description": "YARG (a.k.a. Yet Another Rhythm Game) is a free, open-source, plastic guitar game that is still in development. It supports guitar (five fret), drums (plastic or e-kit), vocals, pro-keys, and more!",
+  "html_url": "https://github.com/YARC-Official/YARG"
+ },
+ {
+  "full_name": "got-feedBack/feedBack",
+  "stars": 195,
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-09-20",
+  "archived": false,
+  "description": null,
+  "html_url": "https://github.com/got-feedBack/feedBack"
+ },
+ {
+  "full_name": "PolyMeilex/Neothesia",
+  "stars": 1607,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-11-02",
+  "archived": false,
+  "description": "Flashy Synthesia Like Software For Linux, Windows and MacOs",
+  "html_url": "https://github.com/PolyMeilex/Neothesia"
+ },
+ {
+  "full_name": "kishormorol/song2sheet",
+  "stars": 0,
+  "license": "MIT",
+  "pushed_at": "2026-10-30",
+  "archived": false,
+  "description": "Any song \u2192 readable sheet music, MIDI and playable guitar tab. Built on open models.",
+  "html_url": "https://github.com/kishormorol/song2sheet"
+ },
+ {
+  "full_name": "MindrLabs/song-to-sheet-music",
+  "stars": 1,
+  "license": "MIT",
+  "pushed_at": "2026-10-16",
+  "archived": false,
+  "description": "A part for every instrument from one song \u2014 drums, bass, guitar, piano, vocals with lyrics \u2014 on NVIDIA RTX 4090, DGX Spark and an 8GB Mac: quick start, speed, and a hands-on report of what works.",
+  "html_url": "https://github.com/MindrLabs/song-to-sheet-music"
+ },
+ {
+  "full_name": "AudioKit/AudioKit",
+  "stars": 11499,
+  "license": "MIT",
+  "pushed_at": "2026-07-26",
+  "archived": false,
+  "description": "Audio synthesis, processing, & analysis platform for iOS, macOS and tvOS",
+  "html_url": "https://github.com/AudioKit/AudioKit"
+ },
+ {
+  "full_name": "google/oboe",
+  "stars": 4135,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-11-11",
+  "archived": false,
+  "description": "Oboe is a C++ library that makes it easy to build high-performance audio apps on Android.",
+  "html_url": "https://github.com/google/oboe"
+ },
+ {
+  "full_name": "yt-dlp/yt-dlp",
+  "stars": 207266,
+  "license": "Unlicense",
+  "pushed_at": "2026-11-04",
+  "archived": false,
+  "description": "A feature-rich command-line audio/video downloader",
+  "html_url": "https://github.com/yt-dlp/yt-dlp"
+ },
+ {
+  "full_name": "moises-ai/moises-db",
+  "stars": 198,
+  "license": "NOASSERTION",
+  "pushed_at": "2025-02-05",
+  "archived": false,
+  "description": "Moises Source Separation Public Dataset",
+  "html_url": "https://github.com/moises-ai/moises-db"
+ },
+ {
+  "full_name": "york135/singing_transcription_ICASSP2021",
+  "stars": 71,
+  "license": null,
+  "pushed_at": "2026-03-05",
+  "archived": false,
+  "description": "The source code and pre-trained model of the paper \"On the Preparation and Validation of a Large-scale Dataset\"",
+  "html_url": "https://github.com/york135/singing_transcription_ICASSP2021"
+ },
+ {
+  "full_name": "ben2002chou/Polytune",
+  "stars": 24,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-07-27",
+  "archived": false,
+  "description": null,
+  "html_url": "https://github.com/ben2002chou/Polytune"
+ },
+ {
+  "full_name": "xiph/speexdsp",
+  "stars": 747,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-10-08",
+  "archived": false,
+  "description": "Speex audio processing library - THIS IS A MIRROR, DEVELOPMENT HAPPENS AT https://gitlab.xiph.org/xiph/speexdsp",
+  "html_url": "https://github.com/xiph/speexdsp"
+ },
+ {
+  "full_name": "meyda/meyda",
+  "stars": 1675,
+  "license": "MIT",
+  "pushed_at": "2024-07-15",
+  "archived": false,
+  "description": "Audio feature extraction for JavaScript.",
+  "html_url": "https://github.com/meyda/meyda"
+ },
+ {
+  "full_name": "cycfi/q",
+  "stars": 1454,
+  "license": "MIT",
+  "pushed_at": "2026-11-09",
+  "archived": false,
+  "description": "C++ Library for Audio Digital Signal Processing",
+  "html_url": "https://github.com/cycfi/q"
+ },
+ {
+  "full_name": "cwitkowitz/guitar-transcription-continuous",
+  "stars": 40,
+  "license": "MIT",
+  "pushed_at": "2023-06-03",
+  "archived": false,
+  "description": "Code for the paper \"FretNet: Continuous-Valued Pitch Contour Streaming for Polyphonic Guitar Tablature Transcription\".",
+  "html_url": "https://github.com/cwitkowitz/guitar-transcription-continuous"
+ },
+ {
+  "full_name": "aubio/aubio",
+  "stars": 3787,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-04-10",
+  "archived": false,
+  "description": "a library for audio and music analysis",
+  "html_url": "https://github.com/aubio/aubio"
+ },
+ {
+  "full_name": "ethman/slakh-utils",
+  "stars": 77,
+  "license": "MIT",
+  "pushed_at": "2024-03-24",
+  "archived": false,
+  "description": "Utilities for interfacing with Slakh2100",
+  "html_url": "https://github.com/ethman/slakh-utils"
+ },
+ {
+  "full_name": "marl/GuitarSet",
+  "stars": 177,
+  "license": "MIT",
+  "pushed_at": "2023-10-10",
+  "archived": false,
+  "description": "GuitarSet: a dataset for guitar transcription",
+  "html_url": "https://github.com/marl/GuitarSet"
+ },
+ {
+  "full_name": "ionic-team/capacitor",
+  "stars": 17074,
+  "license": "MIT",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": "Build cross-platform Native Progressive Web Apps for iOS, Android, and the Web \u26a1\ufe0f",
+  "html_url": "https://github.com/ionic-team/capacitor"
+ },
+ {
+  "full_name": "electron/electron",
+  "stars": 123873,
+  "license": "MIT",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+  "html_url": "https://github.com/electron/electron"
+ },
+ {
+  "full_name": "tauri-apps/tauri",
+  "stars": 112841,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+  "html_url": "https://github.com/tauri-apps/tauri"
+ },
+ {
+  "full_name": "juce-framework/JUCE",
+  "stars": 9142,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-11-06",
+  "archived": false,
+  "description": "JUCE is an open-source cross-platform C++ application framework for desktop and mobile applications, including VST, VST3, AU, AUv3, LV2 and AAX audio plug-ins.",
+  "html_url": "https://github.com/juce-framework/JUCE"
+ },
+ {
+  "full_name": "software-mansion/react-native-audio-api",
+  "stars": 860,
+  "license": "MIT",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": "High-performance audio engine for react-native",
+  "html_url": "https://github.com/software-mansion/react-native-audio-api"
+ },
+ {
+  "full_name": "flutter/flutter",
+  "stars": 181250,
+  "license": "BSD-3-Clause",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
+  "html_url": "https://github.com/flutter/flutter"
+ },
+ {
+  "full_name": "apple/coremltools",
+  "stars": 5451,
+  "license": "BSD-3-Clause",
+  "pushed_at": "2026-09-30",
+  "archived": false,
+  "description": "Core ML tools contain supporting tools for Core ML model conversion, editing, and validation.",
+  "html_url": "https://github.com/apple/coremltools"
+ },
+ {
+  "full_name": "microsoft/onnxruntime",
+  "stars": 22296,
+  "license": "MIT",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
+  "html_url": "https://github.com/microsoft/onnxruntime"
+ },
+ {
+  "full_name": "astral-sh/python-build-standalone",
+  "stars": 4555,
+  "license": "MPL-2.0",
+  "pushed_at": "2026-11-11",
+  "archived": false,
+  "description": "Produce redistributable builds of Python",
+  "html_url": "https://github.com/astral-sh/python-build-standalone"
+ },
+ {
+  "full_name": "ml-explore/mlx-swift",
+  "stars": 2090,
+  "license": "MIT",
+  "pushed_at": "2026-11-09",
+  "archived": false,
+  "description": "Swift API for MLX",
+  "html_url": "https://github.com/ml-explore/mlx-swift"
+ },
+ {
+  "full_name": "pytorch/executorch",
+  "stars": 5173,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": "On-device AI across mobile, embedded and edge for PyTorch",
+  "html_url": "https://github.com/pytorch/executorch"
+ },
+ {
+  "full_name": "google-ai-edge/LiteRT",
+  "stars": 3591,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-11-12",
+  "archived": false,
+  "description": "LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization",
+  "html_url": "https://github.com/google-ai-edge/LiteRT"
+ }
+]

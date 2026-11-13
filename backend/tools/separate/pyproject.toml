@@ -1,0 +1,41 @@
+[project]
+name = "overtone-separate"
+version = "0.1.0"
+description = "Overtone ML tool: stem separation (BS-RoFormer SW 6-stem, Demucs htdemucs)"
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = [
+    "torch>=2.6",
+    "numpy>=2",
+    "soundfile>=0.12",
+    "einops>=0.8",
+    "demucs==4.1.0",
+    "soxr>=0.5",
+]
+
+[dependency-groups]
+# pydantic: the contract tests validate separation.json against backend/overtone/schema.py.
+# rotary-embedding-torch: the reference the vendored rotary embedding is tested against.
+# psutil: the slow tests detect whether pytest already holds the ML lock (scripts/mlrun).
+dev = ["pytest>=8", "pydantic>=2.7", "rotary-embedding-torch>=0.6.5,<0.9", "psutil>=5.9"]
+
+[tool.uv]
+# Run as `python -m overtone_separate` from this folder; the project itself is not installed.
+package = false
+# Overtone targets Apple Silicon Macs (PyTorch MPS); resolve for that platform only.
+environments = ["sys_platform == 'darwin' and platform_machine == 'arm64'"]
+# sympy is only used by torch.compile / torch.fx symbolic shapes, which this tool never
+# touches. Its wheel ships a man page in a `.data` folder, and on the exFAT project volume
+# macOS writes a "._isympy.1" AppleDouble file next to it while uv installs it, which makes
+# uv abort with "RECORD file doesn't match wheel contents". Leave it out.
+override-dependencies = ["sympy; sys_platform == 'never'"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+# exFAT: macOS writes "._*" AppleDouble files next to every file; never collect them.
+addopts = "-p no:cacheprovider --ignore-glob=**/._*"
+markers = [
+    "slow: runs a real separation model (minutes); deselect with -m 'not slow'",
+    "benchmark: full-song benchmark on data/test-songs (opt in with OVERTONE_SEPARATE_BENCH=1)",
+]

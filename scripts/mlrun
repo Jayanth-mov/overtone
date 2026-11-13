@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Run a heavy ML command while holding the machine-wide ML lock.
+#
+#   scripts/mlrun uv run --project backend/tools/separate python -m overtone_separate ...
+#
+# Only one model should run at a time on this Mac: 32 GB of RAM and a nearly
+# full internal disk leave no room for swap. The lock file lives in /tmp because
+# file locks are unreliable on the exFAT project volume.
+set -euo pipefail
+exec /usr/bin/lockf -k /tmp/overtone-ml.lock "$@"

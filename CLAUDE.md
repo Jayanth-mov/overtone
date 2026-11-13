@@ -34,4 +34,5 @@ Overtone turns any song into stems, readable notation (sheet, chords + lyrics, t
 ## Style
 - UI: dark pro-audio look defined in `frontend/src/theme/tokens.css`; components use tokens, never hard-coded colours. Inspired by Adobe Audition's workspace, but never use Adobe names, logos or assets.
 - Personal, non-commercial build: non-commercial model weights are allowed but must be flagged in the spec.
-- No git commits unless the user asks.
+- No git commits unless the user asks. Remote: private GitHub repo `Jayanth-mov/overtone` (SSH, branch `main`).
+- Git on this exFAT drive: macOS drops `._*` files into `.git/objects`, which git reports as "garbage found" or "non-monotonic index". Run `scripts/clean-appledouble.sh -q .git` after commits, `git gc` and pulls. Scripts must be marked executable in git (`git update-index --chmod=+x`), because exFAT has no reliable mode bits (`core.fileMode=false`).

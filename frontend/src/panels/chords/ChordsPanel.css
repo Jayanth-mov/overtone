@@ -228,6 +228,13 @@
   color: var(--ot-text-strong);
   text-decoration: underline;
 }
+.ot-chart-chord.is-carry {
+  color: var(--ot-text-dim);
+  font-weight: var(--ot-weight-normal);
+}
+.ot-chart-chord.is-carry:hover {
+  text-decoration: none;
+}
 .ot-chart-chord.is-nc {
   color: var(--ot-text-dim);
   font-weight: var(--ot-weight-normal);

@@ -225,11 +225,17 @@ function Row({ row, onSeek }: { row: ChartRow; onSeek: (s: number) => void }) {
       </div>
     );
   }
+  const carryAt = row.carry ? row.tokens.findIndex((t) => !t.gap) : -1;
   return (
     <div className="ot-chart-row ot-chart-line" data-row={row.key} data-testid="chart-row" onClick={() => onSeek(row.start_s)}>
       {row.tokens.map((t, i) => (
         <span key={i} className={clsx('ot-chart-tok', t.join && 'is-joined', t.gap && 'is-gap', t.join && needsHyphen(t.text, t.chords.map((c) => prettyChord(c.name))) && 'is-stretched')}>
           <span className="ot-chart-tok-chords">
+            {i === carryAt && row.carry && (
+              <span className="ot-chart-chord is-carry" title="Still sounding from before this line" data-testid="chart-carry">
+                {prettyChord(row.carry.name)}
+              </span>
+            )}
             {t.chords.map((c) => (
               <span
                 key={c.tick}

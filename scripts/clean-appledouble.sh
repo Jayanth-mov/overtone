@@ -3,7 +3,8 @@
 #
 #   scripts/clean-appledouble.sh [-n|--dry-run] [-q|--quiet] [DIR ...]
 #
-# Default folders: every backend/tools/*/.venv, backend/.venv and frontend/node_modules.
+# Default folders: every backend/tools/*/.venv, backend/.venv, frontend/node_modules and .git
+# (git reads "._pack-*.idx" in .git/objects/pack as a broken pack index).
 # On this exFAT volume macOS keeps each file's extended attributes in a "._name" companion that
 # takes a full 1 MB cluster (one tool environment had 23,498 of them: 23 GB).  Inside environments
 # and node_modules they are pure waste, and they make `uv sync` fail ("Directory not empty").
@@ -26,7 +27,7 @@ while [ $# -gt 0 ]; do
   shift
 done
 if [ ${#DIRS[@]} -eq 0 ]; then
-  for d in "$ROOT"/backend/tools/*/.venv "$ROOT/backend/.venv" "$ROOT/frontend/node_modules"; do
+  for d in "$ROOT"/backend/tools/*/.venv "$ROOT/backend/.venv" "$ROOT/frontend/node_modules" "$ROOT/.git"; do
     DIRS+=("$d")
   done
 fi

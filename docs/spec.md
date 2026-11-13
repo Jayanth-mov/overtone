@@ -450,7 +450,7 @@ Input: `Score` + settings `{instrument, level, transpose, capo, range}`. Output:
 - Levels are defined by checkable limits (notes per beat, simultaneous notes, span, max fret) and each arrangement is validated against them. Limits are checked against the meter's felt pulse (`levelLimits(level, meter?)`).
 - "Fit to my range" picks, in order: fewest semitones outside the range, then the smallest key change, then the most centred melody.
 - Tab frets are capo-relative. `ArrNote.confidence?` carries melody confidence (practice uses it to skip unsure notes).
-- Sheet and Chords & Lyrics follow seeks as well as playback; the Sheet redraws when its tab is shown. Chords & Lyrics places a lyric line in the section holding most of its words. A client-side "ChordPro as shown" export matches the chart's transpose/capo.
+- Sheet and Chords & Lyrics follow seeks as well as playback; the Sheet redraws when its tab is shown. Chords & Lyrics places a lyric line in the section holding most of its words. A line that opens without a chord change shows the chord still sounding, dimmed, over its first word (`LyricRow.carry`; N.C. is never restated). A client-side "ChordPro as shown" export matches the chart's transpose/capo.
 - alphaTab renders with its scroll mode off (our panels scroll themselves); its "alphaTab.net" credit must stay (MPL-2.0).
 
 ---
@@ -492,7 +492,8 @@ Input: `Score` + settings `{instrument, level, transpose, capo, range}`. Output:
 | Chords & lyrics chart | ✅ done (reviewed) | |
 | Practice (sing · piano · guitar) | ✅ done (reviewed) | 8/8 e2e in harness and in the app; real-hardware session (mic, MIDI keyboard, Bluetooth) still to do |
 | Integration fixes (2026-11-13) | ✅ done | 1202 frontend unit tests, `tsc` clean, 21 shell/editor/sheet e2e against a real backend |
-| End-to-end test on real songs | 🟡 in progress | full pipeline through the running app |
+| End-to-end test on real songs | ✅ done | 2026-11-13, "Is It Right?" (3:00) through the running app at best quality in 5 min 30 s (separation 4 min 40 s): G♯ minor, 135 BPM, 8 named sections, 48 chords, 302 melody notes, 33 lyric lines, guitar and bass parts; every view checked in Chrome with no console errors |
+| Real-hardware practice session (mic, MIDI keyboard, Bluetooth latency) | ⬜ not started | needs the user |
 
 ## 12. Decision log
 | Date | Decision | Why |

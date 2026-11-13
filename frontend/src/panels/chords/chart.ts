@@ -52,6 +52,12 @@ interface RowBase {
 export interface LyricRow extends RowBase {
   kind: 'lyrics';
   tokens: ChartToken[];
+  /**
+   * The chord still sounding from before the line when no chord change lands on
+   * or before its first sung word; shown dimmed over that word, so every line
+   * says which chord it starts in (null: a change opens the line, or N.C.).
+   */
+  carry: ChartChord | null;
 }
 
 export interface BarCell {
@@ -244,6 +250,9 @@ export function buildChart(score: Score, arr: Arrangement, tm: TimeMap = buildTi
       }
     });
     placeChords(tokens, chords.filter((c) => c.tick >= l.spanStart && c.tick < l.spanEnd), beat);
+    const firstSung = tokens.findIndex((t) => !t.gap);
+    const opensWithChange = tokens.slice(0, firstSung + 1).some((t) => t.chords.length > 0);
+    const sounding = opensWithChange ? undefined : [...chords].reverse().find((c) => c.tick < l.spanStart);
     rows.push({
       kind: 'lyrics',
       key: `l${li}`,
@@ -254,6 +263,7 @@ export function buildChart(score: Score, arr: Arrangement, tm: TimeMap = buildTi
       bar: l.firstBar,
       section: l.section,
       tokens,
+      carry: sounding && sounding.name !== 'N.C.' ? sounding : null,
     });
   });
 

@@ -162,6 +162,32 @@ describe('buildChart', () => {
     chart.rows.forEach((r, i) => expect(rowAt(chart.rows, r.start_s + 0.01)).toBe(i));
   });
 
+  it('restates the chord still sounding at the start of a line that opens without a change', () => {
+    // One chord for the whole song: no lyric line has a change of its own.
+    const held: Score = { ...score, chords: [{ ...score.chords[0], tick: 0, start_s: 0 }] };
+    const chart = buildChart(held, arrange(held, settings('voice')));
+    const lines = chart.rows.filter((r) => r.kind === 'lyrics');
+    expect(lines.length).toBeGreaterThan(1);
+    for (const r of lines) expect(r.kind === 'lyrics' && r.carry?.tick).toBe(0);
+
+    // With a chord change on every bar, a line that opens on a change carries nothing,
+    // and a carried chord is always the last change before the line.
+    const arr = arrange(score, settings('voice'));
+    const busy = buildChart(score, arr);
+    for (const r of busy.rows) {
+      if (r.kind !== 'lyrics') continue;
+      const first = r.tokens.findIndex((t) => !t.gap);
+      const opens = r.tokens.slice(0, first + 1).some((t) => t.chords.length > 0);
+      if (opens) expect(r.carry).toBeNull();
+      else if (r.carry) expect(r.carry.tick).toBe(Math.max(...arr.chords.filter((c) => c.tick < r.startTick).map((c) => c.tick)));
+    }
+
+    // N.C. is never restated.
+    const stopped: Score = { ...held, chords: [{ ...held.chords[0], quality: 'N', root: null, bass: null, symbol: 'N.C.' } as Score['chords'][number]] };
+    const quiet = buildChart(stopped, arrange(stopped, settings('voice')));
+    for (const r of quiet.rows) if (r.kind === 'lyrics') expect(r.carry).toBeNull();
+  });
+
   it('shows capo shapes on guitar and sounding chords elsewhere', () => {
     const flat = makeScore({ tonic: 'Bb', progression: ['Bb', 'Eb', 'F', 'Gm'], seed: 2 });
     const guitar = buildChart(flat, arrange(flat, settings('guitar', { level: 'easy' })));

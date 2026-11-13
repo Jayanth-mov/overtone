@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Overtone listens while you sing or play guitar in Practice mode to score your pitch and timing. Audio is analysed on this Mac and never recorded or sent anywhere.</string>
+  <key>LSApplicationCategoryType</key>
+  <string>public.app-category.music</string>
+  <key>NSHumanReadableCopyright</key>
+  <string>Overtone — personal, non-commercial build</string>
+  <key>CFBundleDocumentTypes</key>
+  <array>
+    <dict>
+      <key>CFBundleTypeName</key>
+      <string>Audio File</string>
+      <key>CFBundleTypeRole</key>
+      <string>Viewer</string>
+      <key>LSHandlerRank</key>
+      <string>Alternate</string>
+      <key>LSItemContentTypes</key>
+      <array>
+        <string>public.audio</string>
+        <string>public.mp3</string>
+        <string>com.microsoft.waveform-audio</string>
+        <string>org.xiph.flac</string>
+        <string>public.mpeg-4-audio</string>
+        <string>public.aiff-audio</string>
+        <string>public.aifc-audio</string>
+        <string>org.xiph.ogg-audio</string>
+      </array>
+    </dict>
+  </array>
+</dict>
+</plist>

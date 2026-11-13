@@ -8,6 +8,16 @@ Everything runs locally on this Mac. The workspace is a dark, dockable pro-audio
 
 ## Run it
 
+**As a Mac app:** open **Overtone** from Applications, Launchpad or Spotlight. The app starts the engine itself, shows its progress, and stops the engine when you quit. Keep the SSD connected: the engine, models and song library live on it.
+
+Build or rebuild the app with:
+
+```bash
+desktop/build-mac.sh     # installs /Applications/Overtone.app (see desktop/README.md)
+```
+
+**In Chrome instead:**
+
 ```bash
 cd "/Volumes/Jayanth SSD/Etc/App"
 ./run.sh            # builds the web app if needed, serves http://127.0.0.1:8765 and opens Chrome
@@ -15,7 +25,7 @@ cd "/Volumes/Jayanth SSD/Etc/App"
 
 Then drag an audio file (mp3, wav, flac, m4a, ogg…) onto the **Files** panel or press **⌘I**. Stages fill in as they finish, so the beat grid appears first, then stems, chords, melody, lyrics and parts. A 3–4 minute song takes a few minutes at **best** quality.
 
-- Use **Chrome**: practice mode needs Web MIDI and the microphone.
+- In a browser, use **Chrome**: practice mode needs Web MIDI and the microphone. The Mac app has both built in.
 - First time on a new machine, or after deleting `models/`, run `scripts/setup.sh` to download and verify the model weights (about 3 GB). `scripts/setup.sh --check` shows what is installed.
 - `./run.sh --no-open --port 8765 --data-dir DIR` for other options. `scripts/dev.sh` runs the Vite dev server with hot reload.
 

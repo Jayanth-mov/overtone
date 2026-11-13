@@ -1,0 +1,20 @@
+{
+  "name": "overtone-desktop",
+  "productName": "Overtone",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Overtone as a Mac app: a native window around the local Overtone engine.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "bash build-mac.sh"
+  },
+  "overtone": {
+    "root": "/Volumes/Jayanth SSD/Etc/App",
+    "port": 8765
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.0",
+    "electron": "44.10.0"
+  }
+}

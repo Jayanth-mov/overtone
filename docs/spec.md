@@ -63,7 +63,7 @@ Why isolated tool environments: ML packages pin conflicting dependencies, a cras
 ```
 CLAUDE.md  README.md  run.sh
 docs/        spec.md · research-brief.md · research.md · research-data/
-scripts/     env.sh (source first) · mlrun (one-model-at-a-time lock) · setup.sh · dev.sh
+scripts/     env.sh (source first) · mlrun (one-model-at-a-time lock) · setup.sh · dev.sh · clean-appledouble.sh
 backend/
   pyproject.toml        core service env
   overtone/             schema.py (data contract) · api/ · library.py · jobs.py · media.py · score/
@@ -73,6 +73,7 @@ backend/
 frontend/
   src/ theme/ ui/ shell/ panels/ audio/ score/ practice/ api/ state/
   tests/ e2e/
+desktop/                Mac app (Electron): main.js · preload.js · splash.html · build/ (icon, Info.plist extras) · build-mac.sh
 fixtures/               small test audio + ground truth (tracked)
 data/                   song library and pipeline output (git-ignored)
 models/                 model weights (git-ignored)
@@ -494,6 +495,8 @@ Input: `Score` + settings `{instrument, level, transpose, capo, range}`. Output:
 | Integration fixes (2026-11-13) | ✅ done | 1202 frontend unit tests, `tsc` clean, 21 shell/editor/sheet e2e against a real backend |
 | End-to-end test on real songs | ✅ done | 2026-11-13, "Is It Right?" (3:00) through the running app at best quality in 5 min 30 s (separation 4 min 40 s): G♯ minor, 135 BPM, 8 named sections, 48 chords, 302 melody notes, 33 lyric lines, guitar and bass parts; every view checked in Chrome with no console errors |
 | Real-hardware practice session (mic, MIDI keyboard, Bluetooth latency) | ⬜ not started | needs the user |
+| Mac app (desktop/, Electron) | ✅ done (this Mac) | `desktop/build-mac.sh` → /Applications/Overtone.app; self-test passes (engine start/stop, title bar, MIDI, Open With); ad-hoc signed |
+| Public release (installer for other Macs, Publik listing) | ⬜ later | see §13 |
 
 ## 12. Decision log
 | Date | Decision | Why |
@@ -522,13 +525,16 @@ Input: `Score` + settings `{instrument, level, transpose, capo, range}`. Output:
 | 2026-11-13 | The PATCH alone rebuilds the score (no follow-up `/process`) | avoided a second rebuild and a queued/processing flicker |
 | 2026-11-13 | Practice wait mode pauses on the engine's rendered position | `getTime()` is latency-compensated; pausing on it overshot the chord by the output latency (~170 ms) |
 | 2026-11-13 | Playwright artifacts go to a folder per run | concurrent runs wiped each other's artifacts |
+| 2026-11-13 | Mac app = Electron shell around the unchanged engine and web UI (desktop/) | same Chromium engine as Chrome (Web MIDI, AudioWorklet); Tauri's WebKit has no Web MIDI; a native rewrite would gain only a few ms of audio latency |
+| 2026-11-13 | The app starts/stops its own engine via run.sh and reuses one already running | one code path for app and browser; ./run.sh keeps working |
 
 ## 13. Open questions / backlog
 - Is SheetSage2 usable on this Mac, and is it better than our pipeline for melody and chords?
 - Real-room accuracy of microphone guitar-chord checking.
 - Drum notation; multi-meter songs; triplet-heavy and swung material.
 - A proper editing layer (move bar lines, edit notes).
-- Native shell (Tauri/Capacitor) and iPhone/iPad.
+- iPhone/iPad.
+- **Public release** (for Publik, publikhq.com): bundle the engine in the app or install it on first launch; one shared Python environment instead of five; models downloaded on first launch with progress; Developer ID signing + notarization; GitHub releases with a .dmg; "Sign in with publik" module (Electron main, TypeScript) and its self-test; make the repo public with a licence. Apple Silicon only at first (MLX Whisper).
 - An optional assistant that turns "easy jazzy version in a lower key" into interpretation settings.
 - User markers ("M add marker"): needs a markers field in Song or Score.
 - Known limits carried from the reviews: Basic Pitch window-seam splits every 1.64 s (a cross-faded windowing draft exists); ~15 missing bass whole notes on "Feel (Stripped)"; other-part pads start ~200 ms late; lyrics can overlap under dense 16th-note syllables (~5 %, alphaTab spacing); harmony's key table leans toward minor (~0.37 nats; normalisation fix designed); BTC frames may be ~46 ms early; harmony's chunked path for > 12-min songs never run on real audio; re-running `rhythm` renumbers ticks without moving saved edits; a CJK word spread over several notes isn't split per character.

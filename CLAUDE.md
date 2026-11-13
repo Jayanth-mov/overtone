@@ -26,6 +26,7 @@ Overtone turns any song into stems, readable notation (sheet, chords + lyrics, t
 - Frontend: `cd frontend && npm run typecheck && npm test && npm run build`
 - Run the app: `./run.sh` (backend on 127.0.0.1:8765, opens Chrome; flags `--no-open --no-build --port N --data-dir DIR`). Dev: `scripts/dev.sh`.
 - Models: `scripts/setup.sh [--check] [--tools a,b] [--quality best|fast|all]`.
+- Mac app: `desktop/build-mac.sh` (→ /Applications/Overtone.app); check it with `/Applications/Overtone.app/Contents/MacOS/Overtone --self-test` (see desktop/README.md). Rebuild it after changing desktop/; frontend changes are picked up by run.sh on the next app launch.
 - Tool tests (one at a time; tests that run models go under mlrun and must never call it themselves):
   `. scripts/env.sh && cd backend/tools/<tool> && "$OVERTONE_ROOT/scripts/mlrun" uv run --project . pytest -q` (add `-m 'not slow'` to skip model runs for separate/harmony/vocals/notes).
 - Reclaim AppleDouble space: `scripts/clean-appledouble.sh` (each `._*` file costs 1 MB on this exFAT volume).

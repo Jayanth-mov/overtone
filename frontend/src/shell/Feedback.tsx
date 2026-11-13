@@ -6,6 +6,7 @@ import { useState } from 'react';
 import clsx from 'clsx';
 import { CircleAlert, CircleCheck, Info, LoaderCircle, RotateCw, ServerOff, TriangleAlert, Upload, X } from 'lucide-react';
 import { useLibrary } from '../state/library';
+import { engineStartHint } from './engineHint';
 import { formatBytes } from './format';
 import { useToasts, type NotifyKind } from './notify';
 
@@ -20,7 +21,7 @@ export function OfflineBanner() {
       <div className="ot-banner-text">
         <strong>Can't reach the Overtone backend.</strong>
         <span className="ot-dim">
-          Start it with <code>./run.sh</code>. Overtone keeps retrying in the background.
+          {engineStartHint()} Overtone keeps retrying in the background.
         </span>
         {error && (
           <span className="ot-dim" title={error}>

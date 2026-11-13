@@ -28,6 +28,7 @@ import { useLibrary } from '../../state/library';
 import { useUi } from '../../state/ui';
 import { formatBytes, formatChannels, formatSampleRate } from '../../shell/format';
 import { ACCEPTED_LABEL, openImportDialog } from '../../shell/importer';
+import { engineStartHint } from '../../shell/engineHint';
 import { openContextMenu } from '../../shell/menus/menuStore';
 import { deleteSong, rerunAll, songMenuEntries } from '../../shell/songActions';
 import { isBusy, songProgress } from '../../shell/songStatus';
@@ -225,7 +226,7 @@ export default function FilesPanel() {
     body =
       backend === 'offline' ? (
         <EmptyState icon={<ServerOff size={22} strokeWidth={1.5} />} title="Backend offline">
-          The song library lives in the backend. Start it with ./run.sh; Overtone reconnects by itself.
+          The song library lives in the backend. {engineStartHint()} Overtone reconnects by itself.
         </EmptyState>
       ) : backend === 'connecting' ? (
         <EmptyState icon={<LoaderCircle size={20} className="ot-spin" />} title="Loading library…" />

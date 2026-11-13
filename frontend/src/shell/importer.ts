@@ -6,6 +6,7 @@
  */
 import { useLibrary } from '../state/library';
 import { useUi } from '../state/ui';
+import { engineStartHint } from './engineHint';
 import { notify } from './notify';
 
 /** Extensions the pipeline ingests (spec §1.2), plus common aliases. */
@@ -44,7 +45,7 @@ export function importFiles(files: File[]): void {
     notify({
       kind: 'error',
       title: 'The Overtone backend is offline',
-      message: 'Start it with ./run.sh, then import again.',
+      message: `${engineStartHint()} Then import again.`,
     });
     return;
   }

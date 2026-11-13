@@ -88,6 +88,24 @@
   font-weight: var(--ot-weight-medium);
 }
 
+/* ---- Mac app (desktop/): the menu bar is the window's title bar ------------------ */
+/* The window has no title bar of its own (hiddenInset): its buttons sit in the menu
+   bar's left end, the bar is a drag handle (double-click zooms), and its items stay
+   clickable. Full screen hides the buttons, so the gap closes there. */
+:root[data-desktop='darwin'] {
+  --ot-menubar-h: 28px;
+}
+:root[data-desktop='darwin'] .ot-menubar {
+  padding-left: 78px;
+  -webkit-app-region: drag;
+}
+:root[data-desktop='darwin'][data-fullscreen] .ot-menubar {
+  padding-left: var(--ot-space-2);
+}
+:root[data-desktop='darwin'] .ot-menubar-item {
+  -webkit-app-region: no-drag;
+}
+
 /* ---- menus ---------------------------------------------------------------------- */
 .ot-menu {
   position: fixed;

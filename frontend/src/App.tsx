@@ -6,6 +6,7 @@
 import { useEffect } from 'react';
 import { installViewSync } from './editor/viewSync';
 import { installShortcutHandler } from './shell/commands';
+import { installDesktopBridge } from './shell/desktop';
 import { Shell } from './shell/Shell';
 import { registerShellCommands } from './shell/shellCommands';
 import { startSystemPolling } from './shell/system';
@@ -36,11 +37,14 @@ export default function App() {
     const unregisterCommands = registerShellCommands();
     const stopSystemPolling = startSystemPolling();
     preloadCommandModules();
+    // Mac app only: files opened from Finder or dropped on the Dock icon.
+    const removeDesktopBridge = installDesktopBridge();
     return () => {
       removeShortcuts();
       unregisterCommands();
       stopSystemPolling();
       stopViewSync();
+      removeDesktopBridge();
     };
   }, []);
 

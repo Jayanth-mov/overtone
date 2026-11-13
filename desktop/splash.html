@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:" />
+    <title>Overtone</title>
+    <style>
+      :root {
+        --bg: #0e0e0e;
+        --panel: #1a1a1a;
+        --text: #d6d6d6;
+        --dim: #8a8a8a;
+        --accent: #2d8ceb;
+        --wave: #2fe07a;
+      }
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: var(--bg);
+        color: var(--text);
+        font: 13px/1.4 -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif;
+        -webkit-user-select: none;
+        user-select: none;
+        overflow: hidden;
+      }
+      .drag {
+        position: fixed;
+        inset: 0 0 auto 0;
+        height: 28px;
+        -webkit-app-region: drag;
+      }
+      main {
+        height: 100%;
+        display: grid;
+        place-items: center;
+      }
+      .card {
+        display: grid;
+        justify-items: center;
+        gap: 18px;
+      }
+      .bars {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        height: 64px;
+      }
+      .bars span {
+        width: 7px;
+        border-radius: 4px;
+        background: linear-gradient(180deg, var(--wave), var(--accent));
+        animation: pulse 1.1s ease-in-out infinite;
+      }
+      .bars span:nth-child(1) { height: 22px; animation-delay: 0s; }
+      .bars span:nth-child(2) { height: 44px; animation-delay: 0.1s; }
+      .bars span:nth-child(3) { height: 64px; animation-delay: 0.2s; }
+      .bars span:nth-child(4) { height: 36px; animation-delay: 0.3s; }
+      .bars span:nth-child(5) { height: 54px; animation-delay: 0.4s; }
+      .bars span:nth-child(6) { height: 28px; animation-delay: 0.5s; }
+      .bars span:nth-child(7) { height: 16px; animation-delay: 0.6s; }
+      @keyframes pulse {
+        0%, 100% { transform: scaleY(1); opacity: 1; }
+        50% { transform: scaleY(0.55); opacity: 0.7; }
+      }
+      h1 {
+        margin: 0;
+        font-size: 22px;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+      }
+      #status {
+        min-height: 1.4em;
+        color: var(--dim);
+        max-width: 520px;
+        text-align: center;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .bars span { animation: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="drag"></div>
+    <main>
+      <div class="card">
+        <div class="bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <h1>Overtone</h1>
+        <div id="status" role="status">Starting…</div>
+      </div>
+    </main>
+    <script>
+      const el = document.getElementById('status');
+      if (window.overtoneDesktop) window.overtoneDesktop.onStatus((text) => (el.textContent = text));
+    </script>
+  </body>
+</html>
